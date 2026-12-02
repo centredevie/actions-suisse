@@ -434,15 +434,6 @@
  {
   "store": "migros",
   "cat": "Épicerie",
-  "name": "Migros Tortiglionis",
-  "qty": "1 kg · 20x",
-  "price": 1.4,
-  "old": null,
-  "valid": "26.11–09.12"
- },
- {
-  "store": "migros",
-  "cat": "Épicerie",
   "name": "Alnatura Vinaigre de pomme Bio, non filtré",
   "qty": "500 ml · 20x",
   "price": 2.4,
@@ -632,7 +623,7 @@
  {
   "store": "migros",
   "cat": "Boissons et vins",
-  "name": "CoffeeB Pluto Black",
+  "name": "CoffeeB CoffeeB Pluto Black",
   "qty": "1 pièce",
   "price": 39.95,
   "old": 139.95,
@@ -812,20 +803,74 @@
  {
   "store": "migros",
   "cat": "Bazar et loisirs",
+  "name": "Migros Essentials Gants pour femme, lot de 2 paires",
+  "qty": "Hit",
+  "price": 9.95,
+  "old": null,
+  "valid": "12.11–06.01"
+ },
+ {
+  "store": "migros",
+  "cat": "Bazar et loisirs",
   "name": "Migros Essentials Set polaire pour homme",
-  "qty": "",
-  "price": 8.97,
-  "old": 14.95,
-  "valid": "26.11–29.11"
+  "qty": "Hit",
+  "price": 14.95,
+  "old": null,
+  "valid": "12.11–06.01"
+ },
+ {
+  "store": "migros",
+  "cat": "Bazar et loisirs",
+  "name": "Migros Essentials Pyjama pour femme Bio Better Cotton",
+  "qty": "Hit",
+  "price": 24.95,
+  "old": null,
+  "valid": "26.11–20.01"
+ },
+ {
+  "store": "migros",
+  "cat": "Bazar et loisirs",
+  "name": "Migros Essentials Set polaire pour femme",
+  "qty": "Hit",
+  "price": 14.95,
+  "old": null,
+  "valid": "12.11–06.01"
+ },
+ {
+  "store": "migros",
+  "cat": "Bazar et loisirs",
+  "name": "Migros Essentials Pyjama pour homme Better Cotton",
+  "qty": "Hit",
+  "price": 29.95,
+  "old": null,
+  "valid": "29.10–23.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Bazar et loisirs",
+  "name": "Sloggi Culottes Midi",
+  "qty": "Hit",
+  "price": 25.9,
+  "old": null,
+  "valid": "12.11–06.01"
+ },
+ {
+  "store": "migros",
+  "cat": "Bazar et loisirs",
+  "name": "Migros Essentials Pyjama pour homme Better Cotton",
+  "qty": "Hit",
+  "price": 29.95,
+  "old": null,
+  "valid": "26.11–20.01"
  },
  {
   "store": "migros",
   "cat": "Bazar et loisirs",
   "name": "Migros Essentials Gants pour homme, lot de 2 paires",
-  "qty": "",
-  "price": 5.97,
-  "old": 9.95,
-  "valid": "26.11–29.11"
+  "qty": "Hit",
+  "price": 9.95,
+  "old": null,
+  "valid": "12.11–06.01"
  },
  {
   "store": "migros",
@@ -835,6 +880,15 @@
   "price": 5.6,
   "old": 7.05,
   "valid": "26.11–09.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Épicerie",
+  "name": "Migros Essentials Ensemble de pantoufles invités",
+  "qty": "Hit",
+  "price": 14.95,
+  "old": null,
+  "valid": "26.11–20.01"
  },
  {
   "store": "migros",

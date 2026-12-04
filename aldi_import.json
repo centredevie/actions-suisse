@@ -757,15 +757,6 @@
   },
   {
     "store": "aldi",
-    "cat": "Épicerie",
-    "name": "GARNIER - Soins des cheveux",
-    "qty": "",
-    "price": 4.99,
-    "old": null,
-    "valid": "Disponible à partir du 07.12.2026"
-  },
-  {
-    "store": "aldi",
     "cat": "Fruits et légumes",
     "name": "FRUCHTBAR - Fruits BIO, mangue - pêche - banane",
     "qty": "",
@@ -802,11 +793,11 @@
   },
   {
     "store": "aldi",
-    "cat": "Fruits et légumes",
-    "name": "FRUCHTBAR - Fruits BIO, pomme - fruits des bois",
-    "qty": "",
-    "price": 1.49,
-    "old": null,
+    "cat": "Boissons et vins",
+    "name": "COCA-COLA - Zéro",
+    "qty": "2 l",
+    "price": 0.78,
+    "old": 1.55,
     "valid": "Disponible à partir du 07.12.2026"
   },
   {
@@ -897,6 +888,42 @@
     "qty": "140 g",
     "price": 1.78,
     "old": 2.49,
+    "valid": "Disponible à partir du 07.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "WERTHER'S - Popcorn, caramel salé",
+    "qty": "140 g",
+    "price": 1.78,
+    "old": 2.49,
+    "valid": "Disponible à partir du 07.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "POWER FORCE - Gants jetables en nitrile",
+    "qty": "100 Pièce",
+    "price": 0.05,
+    "old": 4.99,
+    "valid": "Disponible à partir du 07.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "TADIM - Graines salées, maïs BBQ",
+    "qty": "150 g",
+    "price": 1.19,
+    "old": 1.79,
+    "valid": "Disponible à partir du 07.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "TADIM - Graines salées, graines de courge",
+    "qty": "150 g",
+    "price": 1.19,
+    "old": 1.79,
     "valid": "Disponible à partir du 07.12.2026"
   }
 ]

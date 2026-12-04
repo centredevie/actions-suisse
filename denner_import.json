@@ -2,43 +2,322 @@
   {
     "store": "denner",
     "cat": "Viande et poisson",
-    "name": "Filet de canard Pierre Guéraçade",
+    "name": "Jambon cru Grischuna",
     "qty": "",
-    "price": 6.45,
+    "price": 5.5,
     "old": null,
     "valid": ""
   },
   {
     "store": "denner",
     "cat": "Viande et poisson",
-    "name": "Bloc de Foie Gras de Canard Pierre Guéraçague",
+    "name": "Lard du Tyrol du Sud IGP",
     "qty": "",
-    "price": 17.95,
+    "price": 7.5,
     "old": null,
     "valid": ""
   },
   {
     "store": "denner",
     "cat": "Viande et poisson",
-    "name": "Bloc de foie gras de canard Pierre Guéraçague",
+    "name": "Jambon Forêt-Noire IGP Familie Wein",
     "qty": "",
-    "price": 10.45,
+    "price": 5.0,
     "old": null,
     "valid": ""
   },
   {
     "store": "denner",
     "cat": "Viande et poisson",
-    "name": "Foie fin de Canard Pierre Guéraçague",
+    "name": "Côtelettes de porc Denner",
     "qty": "",
-    "price": 6.95,
+    "price": 8.9,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Viande et poisson",
+    "name": "Crevettes Torpedo Traiteur Seiler",
+    "qty": "",
+    "price": 6.5,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Produits laitiers",
+    "name": "Fondue Appenzeller",
+    "qty": "",
+    "price": 8.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Produits laitiers",
+    "name": "Demi-crème Denner",
+    "qty": "",
+    "price": 4.1,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Produits laitiers",
+    "name": "Fromage râpé Le Gruyère AOP et Emmental AOP",
+    "qty": "",
+    "price": 3.45,
     "old": null,
     "valid": ""
   },
   {
     "store": "denner",
     "cat": "Épicerie",
-    "name": "Chorizo en chiffonnade Serrano",
+    "name": "Caffè Latte Macchiato Emmi",
+    "qty": "",
+    "price": 4.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Caffè Latte Balance Emmi",
+    "qty": "",
+    "price": 4.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Caffè Latte Cappuccino Emmi",
+    "qty": "",
+    "price": 4.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Produits laitiers",
+    "name": "Fromage Fol Epi",
+    "qty": "",
+    "price": 4.65,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Burrata Galbani",
+    "qty": "",
+    "price": 3.85,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Cottage Cheese Nature Hirz",
+    "qty": "",
+    "price": 3.9,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Nestlé I Love Kéfir",
+    "qty": "",
+    "price": 3.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Jean-Louis Tomme au Four",
+    "qty": "",
+    "price": 6.9,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Boissons et vins",
+    "name": "Boisson à l’avoine Oatly",
+    "qty": "",
+    "price": 2.7,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Produits laitiers",
+    "name": "Original Swiss Raclette-Trio",
+    "qty": "",
+    "price": 9.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Fruits et légumes",
+    "name": "Fromage de chèvre Soignon",
+    "qty": "",
+    "price": 3.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Viande et poisson",
+    "name": "Saumon en croûte feuilletée Escal",
+    "qty": "",
+    "price": 11.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Churros Lazo Chulaz",
+    "qty": "",
+    "price": 2.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Produits laitiers",
+    "name": "Délices Fromage Findus",
+    "qty": "",
+    "price": 10.6,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Fruits et légumes",
+    "name": "Délices Champignons Findus",
+    "qty": "",
+    "price": 10.6,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Délices Épinards Findus",
+    "qty": "",
+    "price": 10.6,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Sandwiches Biscoff Lotus",
+    "qty": "",
+    "price": 9.6,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Boissons et vins",
+    "name": "Glace Viennetta Vanille The Original Lusso",
+    "qty": "",
+    "price": 7.4,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Asia Snacks Selection",
+    "qty": "",
+    "price": 7.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Plat bernois Bigler",
+    "qty": "",
+    "price": 1.55,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Exquisa Cheesecake Lemon",
+    "qty": "",
+    "price": 1.0,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Cappelletti Rana",
+    "qty": "",
+    "price": 9.5,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Tortelloni Rana",
+    "qty": "",
+    "price": 9.5,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Huile d’olive à rôtir Bertolli",
+    "qty": "",
+    "price": 5.2,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Boissons et vins",
+    "name": "Huile d’olive Extra Vergine Originale Bertolli",
+    "qty": "",
+    "price": 6.8,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Passata della Maremma Toscana Cirio",
+    "qty": "",
+    "price": 9.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Olives Kalamata Dumet",
+    "qty": "",
+    "price": 3.0,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Olives espagnoles Dumet",
     "qty": "",
     "price": 2.15,
     "old": null,
@@ -46,107 +325,80 @@
   },
   {
     "store": "denner",
+    "cat": "Épicerie",
+    "name": "Olives Chalkidiki Dumet",
+    "qty": "",
+    "price": 2.15,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Olives espagnoles Dumet",
+    "qty": "",
+    "price": 2.3,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Muesli croquant Baies des bois c.m. plus familia",
+    "qty": "",
+    "price": 11.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Fruits et légumes",
+    "name": "Muesli croquant Pommes & Miel Original c.m. plus familia",
+    "qty": "",
+    "price": 8.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Produits laitiers",
+    "name": "Raviolis aux œufs Hero",
+    "qty": "",
+    "price": 2.75,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Nissin Instant Noodle Soup Demae Ramen",
+    "qty": "",
+    "price": 4.15,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
     "cat": "Viande et poisson",
-    "name": "Swiss Black Angus Salami entier IP-SUISSE",
+    "name": "Viande de bœuf pour le petit-déjeuner Podravka",
     "qty": "",
-    "price": 8.9,
+    "price": 2.7,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Viande et poisson",
+    "name": "Goulache de bœuf Podravka",
+    "qty": "",
+    "price": 5.3,
     "old": null,
     "valid": ""
   },
   {
     "store": "denner",
     "cat": "Épicerie",
-    "name": "Coulommiers Cœur de Lion",
-    "qty": "",
-    "price": 4.5,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "Yogourt Fraise Oikos Danone",
-    "qty": "",
-    "price": 2.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "Yogourt Fruit de la passion Oikos Danone",
-    "qty": "",
-    "price": 2.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Produits laitiers",
-    "name": "Lait drink Denner",
-    "qty": "",
-    "price": 7.4,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Produits laitiers",
-    "name": "Raclette Nature Denner",
-    "qty": "",
-    "price": 1.04,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Produits laitiers",
-    "name": "Fromage à pâte dure Emmentaler AOP",
-    "qty": "",
-    "price": 1.59,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Birchermuesli Classic Hirz",
-    "qty": "",
-    "price": 4.3,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Produits laitiers",
-    "name": "Le Gruyère AOP Vieux-Fribourg Fromagerie Moléson",
-    "qty": "",
-    "price": 2.76,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Papillon Roquefort AOP",
-    "qty": "",
-    "price": 3.4,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Cottage Cheese Philadelphia",
-    "qty": "",
-    "price": 1.75,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Produits laitiers",
-    "name": "Œufs suisses pour pique-nique de Noël",
+    "name": "Mélange d’épices Vegeta Podravka",
     "qty": "",
     "price": 3.6,
     "old": null,
@@ -154,8 +406,368 @@
   },
   {
     "store": "denner",
+    "cat": "Épicerie",
+    "name": "Gourdes Pom’Potes Materne",
+    "qty": "",
+    "price": 9.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Huile végétale Sabo",
+    "qty": "",
+    "price": 7.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
     "cat": "Produits laitiers",
-    "name": "Rama au beurre",
+    "name": "Sauce Curry Fondue Chinoise Thomy",
+    "qty": "",
+    "price": 2.6,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Fruits et légumes",
+    "name": "Sauce Ail Fondue Chinoise Thomy",
+    "qty": "",
+    "price": 2.6,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Produits laitiers",
+    "name": "Sauce Tartare Fondue Chinoise Thomy",
+    "qty": "",
+    "price": 2.6,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Mayonnaise à la française Thomy",
+    "qty": "",
+    "price": 4.7,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Thomynaise light Thomy",
+    "qty": "",
+    "price": 4.7,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Sauce Béarnaise Thomy",
+    "qty": "",
+    "price": 3.0,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Fruits et légumes",
+    "name": "Sauce Champignons de Paris Thomy",
+    "qty": "",
+    "price": 3.0,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Sauce Curry oriental Thomy",
+    "qty": "",
+    "price": 3.0,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Sauce Mélange de poivres Thomy",
+    "qty": "",
+    "price": 3.0,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Sauce Émincé Zurichois Thomy",
+    "qty": "",
+    "price": 3.0,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Moutarde mi-forte Thomy",
+    "qty": "",
+    "price": 3.1,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Donut Biscoff Lotus",
+    "qty": "",
+    "price": 0.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Boulangerie",
+    "name": "Pain multicéréales Rustico IP-SUISSE",
+    "qty": "",
+    "price": 2.2,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Produits laitiers",
+    "name": "Croissant de Sils au beurre avec farine IP-SUISSE",
+    "qty": "",
+    "price": 0.65,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Boissons et vins",
+    "name": "Gâteau Cacao Yes Nestlé",
+    "qty": "",
+    "price": 7.2,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Boissons et vins",
+    "name": "Gâteau Cannelle Yes Nestlé",
+    "qty": "",
+    "price": 7.2,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Produits laitiers",
+    "name": "Croissant fourré à la crème de cacao 7 Days",
+    "qty": "",
+    "price": 5.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Boulangerie",
+    "name": "Croissant fourré aux abricots 7 Days",
+    "qty": "",
+    "price": 5.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Fruits et légumes",
+    "name": "Chocolat de ménage Noir Cailler",
+    "qty": "",
+    "price": 6.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Fruits et légumes",
+    "name": "Tablette de chocolat Lait-Noisettes entières Cailler",
+    "qty": "",
+    "price": 18.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Fruits et légumes",
+    "name": "Tablette de chocolat Lait Cailler",
+    "qty": "",
+    "price": 18.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Kinder Bueno Ferrero",
+    "qty": "",
+    "price": 7.7,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Assortiment de biscuits Kambly",
+    "qty": "",
+    "price": 9.9,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Bretzeli Kambly",
+    "qty": "",
+    "price": 12.5,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Assortiment de biscuits Kambly",
+    "qty": "",
+    "price": 6.8,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Assortiment de biscuits Kambly",
+    "qty": "",
+    "price": 12.7,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Assortiment de biscuits Rose de Luxe Kambly",
+    "qty": "",
+    "price": 14.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Kinder Kinderini Ferrero",
+    "qty": "",
+    "price": 4.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Bâtons Kirsch Lindt",
+    "qty": "",
+    "price": 35.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Produits laitiers",
+    "name": "Mélange de Noël Napolitains Lait Lindt",
+    "qty": "",
+    "price": 9.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Produits laitiers",
+    "name": "Mélange de Noël Napolitains Lait Lindt",
+    "qty": "",
+    "price": 16.6,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Pick Up! Choco & Milk",
+    "qty": "",
+    "price": 5.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Boissons et vins",
+    "name": "Pick Up! Original",
+    "qty": "",
+    "price": 5.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Pick Up! Salted Caramel",
+    "qty": "",
+    "price": 5.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Sucre aux herbes Ricola",
+    "qty": "",
+    "price": 5.9,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Chewing-gum Stimorol",
+    "qty": "",
+    "price": 3.3,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Chips Paprika Denner",
+    "qty": "",
+    "price": 3.35,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Chips Nature Denner",
+    "qty": "",
+    "price": 3.35,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Pom-Bär Chips",
     "qty": "",
     "price": 3.7,
     "old": null,
@@ -163,487 +775,46 @@
   },
   {
     "store": "denner",
-    "cat": "Produits laitiers",
-    "name": "Fromage à pâte mi-dure Wildberger",
+    "cat": "Épicerie",
+    "name": "Zweifel Cractiv Chips Paprika",
     "qty": "",
-    "price": 3.95,
+    "price": 3.0,
     "old": null,
     "valid": ""
   },
   {
     "store": "denner",
     "cat": "Épicerie",
-    "name": "Cevapcici",
+    "name": "Zweifel Vaya Bean Salt Snack",
     "qty": "",
-    "price": 8.95,
+    "price": 5.25,
     "old": null,
     "valid": ""
   },
   {
     "store": "denner",
-    "cat": "Surgelés",
-    "name": "Frites ondulées Denner",
+    "cat": "Boissons et vins",
+    "name": "Bio Château La Boutignane Rouge Corbières AOP",
     "qty": "",
-    "price": 3.25,
+    "price": 47.7,
     "old": null,
     "valid": ""
   },
   {
     "store": "denner",
-    "cat": "Surgelés",
-    "name": "Pizza Speciale Casa di Mama Dr. Oetker",
+    "cat": "Boissons et vins",
+    "name": "Bio Vin chaud Glühbock",
     "qty": "",
-    "price": 8.9,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Surgelés",
-    "name": "Pizza Caprese Forno di Pietra Buitoni",
-    "qty": "",
-    "price": 8.25,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Surgelés",
-    "name": "Pizza Diavola Forno Di Pietra Buitoni",
-    "qty": "",
-    "price": 8.25,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Surgelés",
-    "name": "Pizza Prosciutto e Pesto Forno di Pietra Buitoni",
-    "qty": "",
-    "price": 8.25,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Surgelés",
-    "name": "Glace Cinnamon Magic Mövenpick",
-    "qty": "",
-    "price": 9.45,
+    "price": 23.7,
     "old": null,
     "valid": ""
   },
   {
     "store": "denner",
     "cat": "Épicerie",
-    "name": "Galettes de blé noir Bernard Jarnoux",
+    "name": "Cantine Due Palme Sedotto Primitivo di Puglia IGP",
     "qty": "",
-    "price": 4.85,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Asia Snacks",
-    "qty": "",
-    "price": 10.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Produits laitiers",
-    "name": "Spätzle aux œufs Frisch & Fertig",
-    "qty": "",
-    "price": 2.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Blinis Apéritif à l’aneth Labeyrie",
-    "qty": "",
-    "price": 3.75,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Surgelés",
-    "name": "Pizza Crust Cheesy Sodebo",
-    "qty": "",
-    "price": 6.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Surgelés",
-    "name": "Pizza Crust Spicy Sodebo",
-    "qty": "",
-    "price": 6.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Pesto alla Genovese Barilla",
-    "qty": "",
-    "price": 8.0,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Spaghetti N° 5 Barilla",
-    "qty": "",
-    "price": 4.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Spaghettoni N° 7 Barilla",
-    "qty": "",
-    "price": 4.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Viande et poisson",
-    "name": "Thon rosé Denner",
-    "qty": "",
-    "price": 6.45,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Bolets Denner",
-    "qty": "",
-    "price": 10.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Farfalle 85 tricolores Divella",
-    "qty": "",
-    "price": 3.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Rösti bernois Hero",
-    "qty": "",
-    "price": 9.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Sauce Barbecue Hot Hero",
-    "qty": "",
-    "price": 3.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "Sauce Cocktail Hero",
-    "qty": "",
-    "price": 3.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Sauce Curry Hero",
-    "qty": "",
-    "price": 3.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "Sauce Ail Hero",
-    "qty": "",
-    "price": 3.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Sauce Tartare Hero",
-    "qty": "",
-    "price": 3.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "Oignons blancs Hugo Reitzel",
-    "qty": "",
-    "price": 6.6,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "Pickels d’oignons rouges Hugo",
-    "qty": "",
-    "price": 4.1,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Cornichons suisses Hugo",
-    "qty": "",
-    "price": 8.9,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Concombres suisses Hugo",
-    "qty": "",
-    "price": 8.4,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Kellogg’s Trésor",
-    "qty": "",
-    "price": 10.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Aromat Knorr",
-    "qty": "",
-    "price": 12.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Sauce de rôti liée Knorr",
-    "qty": "",
-    "price": 15.8,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Viande et poisson",
-    "name": "Bouillon de bœuf Knorr",
-    "qty": "",
-    "price": 9.6,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Viande et poisson",
-    "name": "Bouillon de bœuf Spécial Knorr",
-    "qty": "",
-    "price": 19.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "Bouillon de légumes Knorr",
-    "qty": "",
-    "price": 9.6,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "Bouillon de légumes Knorr",
-    "qty": "",
-    "price": 11.85,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "Bouillon de légumes Knorr",
-    "qty": "",
-    "price": 16.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "Fond de légumes Knorr",
-    "qty": "",
-    "price": 19.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Bouillon de poule Knorr",
-    "qty": "",
-    "price": 9.6,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Bouillon de poule Knorr",
-    "qty": "",
-    "price": 15.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Viande et poisson",
-    "name": "Bouillon de bœuf Knorr",
-    "qty": "",
-    "price": 15.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Confiture de figues Labeyrie",
-    "qty": "",
-    "price": 3.75,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Riz Siam Jasmin parfumé Le Dragon",
-    "qty": "",
-    "price": 8.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Ovomaltine Crisp Müesli Wander",
-    "qty": "",
-    "price": 10.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Pâte à tartiner Ovomaltine Crunchy Cream Wander",
-    "qty": "",
-    "price": 7.8,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Courge Spreewaldhof",
-    "qty": "",
-    "price": 2.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Chou rouge Spreewaldhof",
-    "qty": "",
-    "price": 2.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Mélanges d’épices gourmet Stedy",
-    "qty": "",
-    "price": 9.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Produits laitiers",
-    "name": "Croissant au beurre avec farine IP-SUISSE",
-    "qty": "",
-    "price": 0.55,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Boulangerie",
-    "name": "Croissant",
-    "qty": "",
-    "price": 0.45,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Boulangerie",
-    "name": "Petits pains grillés aux figues Labeyrie",
-    "qty": "",
-    "price": 3.75,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Couronne de Sils avec farine IP-SUISSE",
-    "qty": "",
-    "price": 1.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Boulangerie",
-    "name": "Pain d’épices St-Nicolas",
-    "qty": "",
-    "price": 1.25,
+    "price": 29.7,
     "old": null,
     "valid": ""
   },
@@ -651,135 +822,45 @@
     "store": "denner",
     "cat": "Épicerie",
     "name": "Home - Actions actuelles",
-    "qty": "150 g",
-    "price": 1.75,
-    "old": 2.12,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "Clémentines - Espagne, le kg",
-    "qty": "150 g",
-    "price": 1.75,
-    "old": 2.3,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Produits laitiers",
-    "name": "Plateau apéritif Spécialités de Gruyères - * Comparaison concurrentielle | Uniquement en Suisse romande",
-    "qty": "150 g",
-    "price": 8.95,
-    "old": 9.95,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Schüblig de Tannenberg Suttero - * Comparaison concurrentielle | Uniquement en Suisse alémanique et italienne",
-    "qty": "4 x 105 g",
-    "price": 9.9,
-    "old": 16.9,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "Yogourt à boire Fraise Actimel Danone",
-    "qty": "probiotiques, 12 x 100 g",
-    "price": 6.95,
-    "old": 9.6,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "Yogourt à boire Multifruits Actimel Danone",
-    "qty": "probiotique, 12 x 100 g",
-    "price": 6.95,
-    "old": 9.6,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "Yogourt à boire Fraise-Banane Actimel Danone",
-    "qty": "probiotique, 12 x 100 g",
-    "price": 6.95,
-    "old": 9.6,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Boissons et vins",
-    "name": "Rösti Original Hero - 500 g",
-    "qty": "dès 3 pièces",
-    "price": 2.65,
-    "old": 3.8,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Pane Maggia",
-    "qty": "360 g",
-    "price": 1.95,
-    "old": 2.95,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Rivella Bleu",
-    "qty": "6 x 50 cl",
-    "price": 6.5,
-    "old": 9.3,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Rivella Jaune",
-    "qty": "6 x 50 cl",
-    "price": 6.5,
-    "old": 9.3,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Rivella Rouge",
-    "qty": "6 x 50 cl",
-    "price": 6.5,
-    "old": 9.3,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Courge Hokkaido IP-SUISSE - le kg",
-    "qty": "6 x 1,5 litre",
-    "price": 1.95,
-    "old": 2.85,
+    "qty": "Fromage à pâte molle, 300 g",
+    "price": 3.12,
+    "old": 6.12,
     "valid": ""
   },
   {
     "store": "denner",
     "cat": "Viande et poisson",
-    "name": "Filet de bœuf Black Angus - Pièce entière, Uruguay/Argentine, env. 750 g, les 100 g",
+    "name": "20% sur tous les champagnes et les vins mousseux - Filet d’agneau Denner",
+    "qty": "Fromage à pâte molle, 300 g",
+    "price": 2.95,
+    "old": 3.69,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Viande et poisson",
+    "name": "Filet d’agneau Denner - nature, Australie/Nouvelle-Zélande/Uruguay/Royaume-Uni, env. 400 g, les 100 g",
     "qty": "",
-    "price": 4.79,
-    "old": 7.7,
+    "price": 2.95,
+    "old": 3.69,
     "valid": ""
   },
   {
     "store": "denner",
     "cat": "Épicerie",
-    "name": "½ PRIX - Bouteille: 7.90 au lieu de 15.80*",
+    "name": "Caprice des Dieux",
+    "qty": "Fromage à pâte molle, 300 g",
+    "price": 4.5,
+    "old": 6.75,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "½ PRIX - Bouteille: 12.45 au lieu de 24.95*",
     "qty": "",
-    "price": 47.4,
-    "old": 94.8,
+    "price": 74.7,
+    "old": 149.7,
     "valid": ""
   },
   {
@@ -787,935 +868,1088 @@
     "cat": "Épicerie",
     "name": "½ PRIX",
     "qty": "",
-    "price": 47.4,
-    "old": 94.8,
+    "price": 74.7,
+    "old": 149.7,
     "valid": ""
   },
   {
     "store": "denner",
     "cat": "Boissons et vins",
-    "name": "Coca-Cola Classic",
-    "qty": "6 x 1,5 litre",
-    "price": 6.95,
-    "old": 14.35,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Boissons et vins",
-    "name": "Coca-Cola Zéro",
-    "qty": "6 x 1,5 litre",
-    "price": 6.95,
-    "old": 14.35,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Boissons et vins",
-    "name": "Coca-Cola Zéro caféine",
-    "qty": "6 x 1,5 litre",
-    "price": 6.95,
-    "old": 14.35,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Noix",
-    "qty": "France, 500 g",
-    "price": 1.99,
-    "old": 2.95,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "Poires - le kg",
-    "qty": "",
-    "price": 1.95,
-    "old": 2.95,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "Tomates cerises en grappe - Provenance indiquée sur l’emballage, 500 g",
-    "qty": "",
-    "price": 2.99,
-    "old": 3.95,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Produits laitiers",
-    "name": "au lieu de 2.– - Laitue iceberg Mmmh",
-    "qty": "",
-    "price": 1.5,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "au lieu de 2.–",
-    "qty": "",
-    "price": 1.5,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL - Asia Gourmet Crispy Shrimps",
-    "qty": "Thaïlande, 200 g",
-    "price": 4.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL",
-    "qty": "",
-    "price": 4.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Viande et poisson",
-    "name": "au lieu de 9.– - Saumon fumé bio Seafood 4 You",
-    "qty": "en tranches, Norvège, 2 x 100 g",
-    "price": 7.2,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "au lieu de 9.–",
-    "qty": "",
-    "price": 7.2,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Viande et poisson",
-    "name": "SPECIAL - Cordon-bleu de poulet Carna Gallo",
-    "qty": "5 pièces, 500 g",
-    "price": 6.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL",
-    "qty": "",
-    "price": 6.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Viande et poisson",
-    "name": "Jambon supérieur essentiel Del Maître - * Uniquement en Suisse romande",
-    "qty": "en tranches, 2 x 130 g",
-    "price": 7.9,
-    "old": 9.9,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Viande et poisson",
-    "name": "Saucisses paysannes Denner - * Comparaison concurrentielle",
-    "qty": "aux herbes, porc, 3 x 130 g",
-    "price": 4.9,
-    "old": 9.15,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "SPECIAL - Médaillons de veau Denner",
-    "qty": "",
-    "price": 62.5,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL",
-    "qty": "",
-    "price": 62.5,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL - Schüblig Olma Denner",
-    "qty": "Porc et bœuf, 4 x 280 g",
-    "price": 9.9,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL",
-    "qty": "",
-    "price": 9.9,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Viande et poisson",
-    "name": "au lieu de 8.– - Émincé de blanc de poulet Denner",
-    "qty": "Hongrie, 2 x 250 g",
-    "price": 6.8,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "au lieu de 8.–",
-    "qty": "",
-    "price": 6.8,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL - Escalopes de sanglier Denner",
-    "qty": "",
-    "price": 2.99,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL",
-    "qty": "",
-    "price": 2.99,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Viande et poisson",
-    "name": "Noix de jambon Fürstenländer - Porc, Suisse, env. 900 g, les 100 g",
-    "qty": "",
-    "price": 1.59,
-    "old": 2.15,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Viande et poisson",
-    "name": "Viande des Grisons Grischuna - en tranches, en tranches, Uruguay/Paraguay, 100 g",
-    "qty": "",
-    "price": 6.2,
-    "old": 7.8,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Viande et poisson",
-    "name": "SPECIAL - Plateau de viande pour raclette Grischuna",
-    "qty": "en tranches, Suisse, 100 g",
-    "price": 4.9,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL",
-    "qty": "",
-    "price": 4.9,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Viande et poisson",
-    "name": "Jambon supérieur IP-SUISSE - * Uniquement en Suisse alémanique et italienne",
-    "qty": "en tranches, 2 x 150 g",
-    "price": 7.9,
-    "old": 9.9,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Viande et poisson",
-    "name": "Filet de canard Pierre Guéraçade - fumé au bois de hêtre, en tranches, 90 g",
-    "qty": "",
-    "price": 6.45,
+    "name": "½ PRIX - Eau minérale Vittel",
+    "qty": "non gazeuse, 6 x 1,5 litre",
+    "price": 3.25,
     "old": 6.5,
     "valid": ""
   },
   {
     "store": "denner",
-    "cat": "Viande et poisson",
-    "name": "SPECIAL - Bloc de Foie Gras de Canard Pierre Guéraçague",
-    "qty": "4 parts, 150 g",
-    "price": 17.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
     "cat": "Épicerie",
-    "name": "SPECIAL",
+    "name": "½ PRIX",
     "qty": "",
-    "price": 17.95,
-    "old": null,
+    "price": 3.25,
+    "old": 6.5,
     "valid": ""
   },
   {
     "store": "denner",
-    "cat": "Viande et poisson",
-    "name": "Bloc de foie gras de canard Pierre Guéraçague - * Uniquement en Suisse romande",
-    "qty": "Le Duo, 2 x 40 g",
-    "price": 10.45,
-    "old": 10.95,
+    "cat": "Hygiène et maison",
+    "name": "Papier hygiénique Propreté incroyable Blanc Hakle - * Comparaison concurrentielle",
+    "qty": "3 couches, 30 x 150 feuilles",
+    "price": 14.9,
+    "old": 33.15,
     "valid": ""
   },
   {
     "store": "denner",
-    "cat": "Viande et poisson",
-    "name": "SPECIAL - Foie fin de Canard Pierre Guéraçague",
-    "qty": "2 x 35 g",
-    "price": 6.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Viande et poisson",
-    "name": "SPECIAL - Swiss Black Angus Salami entier IP-SUISSE",
-    "qty": "200 g",
-    "price": 8.9,
-    "old": null,
+    "cat": "Hygiène et maison",
+    "name": "Papier hygiénique Propreté incroyable Bleu Hakle - * Comparaison concurrentielle",
+    "qty": "3 couches, 30 x 150 feuilles",
+    "price": 14.9,
+    "old": 33.15,
     "valid": ""
   },
   {
     "store": "denner",
     "cat": "Épicerie",
-    "name": "SPECIAL",
+    "name": "Bouteille: 6.95 au lieu de 11.95* - Vache d’Automne Cabernet/Syrah Pays d’Oc IGP",
     "qty": "",
-    "price": 8.9,
-    "old": null,
+    "price": 41.7,
+    "old": 71.7,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Viande et poisson",
+    "name": "Blancs de poulet Denner - ½ PRIX",
+    "qty": "env. 500 g, les 100 g",
+    "price": 1.59,
+    "old": 2.25,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Viande et poisson",
+    "name": "Blancs de poulet Denner",
+    "qty": "env. 500 g, les 100 g",
+    "price": 1.59,
+    "old": 2.25,
     "valid": ""
   },
   {
     "store": "denner",
     "cat": "Épicerie",
-    "name": "SPECIAL - Coulommiers Cœur de Lion",
-    "qty": "Extra Crémeux, 385 g",
-    "price": 4.5,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL",
+    "name": "½ PRIX - Bouteille: 6.– au lieu de 11.95",
     "qty": "",
-    "price": 4.5,
+    "price": 35.85,
+    "old": 71.7,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "½ PRIX",
+    "qty": "",
+    "price": 35.85,
+    "old": 71.7,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Boissons et vins",
+    "name": "au lieu de 46.– - Bière Original Feldschlösschen",
+    "qty": "24 x 50 cl",
+    "price": 27.6,
     "old": null,
     "valid": ""
   },
   {
     "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "Yogourt Fraise Oikos Danone - * Comparaison concurrentielle",
-    "qty": "à la grecque, 4 x 115 g",
-    "price": 2.95,
-    "old": 4.15,
+    "cat": "Épicerie",
+    "name": "au lieu de 46.–",
+    "qty": "",
+    "price": 27.6,
+    "old": null,
     "valid": ""
   },
   {
     "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "Yogourt Fruit de la passion Oikos Danone - * Comparaison concurrentielle",
-    "qty": "à la grecque, 4 x 115 g",
-    "price": 2.95,
-    "old": 4.15,
+    "cat": "Épicerie",
+    "name": "au lieu de 36.– - Spezi Paulaner",
+    "qty": "24 x 33 cl",
+    "price": 19.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "au lieu de 36.–",
+    "qty": "",
+    "price": 19.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Haricots - Provenance indiquée sur l’emballage, 500 g",
+    "qty": "",
+    "price": 1.79,
+    "old": 2.3,
     "valid": ""
   },
   {
     "store": "denner",
     "cat": "Produits laitiers",
-    "name": "Lait drink Denner - UHT, 2,5% de matière grasse, 6 x 1 litre",
+    "name": "–.89 - Laitue iceberg",
+    "qty": "",
+    "price": 1.5,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "–.89",
+    "qty": "",
+    "price": 1.5,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL - Mini-sapin de Noël",
+    "qty": "",
+    "price": 9.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL",
+    "qty": "",
+    "price": 9.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Fruits et légumes",
+    "name": "Salade du jardinier Mmmh - prête à consommer, provenance indiquée sur l’emballage, 250 g",
+    "qty": "",
+    "price": 1.25,
+    "old": 1.6,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Fruits et légumes",
+    "name": "Oranges blondes - Espagne, le kg",
+    "qty": "",
+    "price": 1.4,
+    "old": 1.95,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Fruits et légumes",
+    "name": "Poivrons Kapija - Provenance indiquée sur l’emballage, 500 g",
+    "qty": "",
+    "price": 1.39,
+    "old": 1.8,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Fruits et légumes",
+    "name": "Tomates en grappe - Espagne, le kg",
+    "qty": "",
+    "price": 2.35,
+    "old": 2.95,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Viande et poisson",
+    "name": "SPECIAL - Salami Strolghino Bigler",
+    "qty": "Suisse, 200 g",
+    "price": 4.9,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL",
+    "qty": "",
+    "price": 4.9,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Viande et poisson",
+    "name": "Salami Camembert Suttero - * Comparaison concurrentielle | Uniquement en Suisse alémanique et italienne",
+    "qty": "en tranches ultrafines, 150 g",
+    "price": 5.5,
+    "old": 8.1,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Dorades Royales Denner - Turquie/Grèce, 2 x env. 320 g, les 100 g",
+    "qty": "",
+    "price": 1.19,
+    "old": 1.79,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Viande et poisson",
+    "name": "–.99 - Lard à cuire Denner",
+    "qty": "",
+    "price": 1.49,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "–.99",
+    "qty": "",
+    "price": 1.49,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL - Mini-brochettes Satay Denner",
+    "qty": "Porc, 5 x 40 g, les 100 g",
+    "price": 2.49,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL",
+    "qty": "",
+    "price": 2.49,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Viande et poisson",
+    "name": "SPECIAL - Viande hachée de bœuf Denner",
+    "qty": "Uruguay, 2 x 350 g",
+    "price": 9.9,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL",
+    "qty": "",
+    "price": 9.9,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Viande et poisson",
+    "name": "SPECIAL - Lard Gennari Carlo",
+    "qty": "en tranches, Europe, 90 g",
+    "price": 5.5,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL",
+    "qty": "",
+    "price": 5.5,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Viande et poisson",
+    "name": "Cœur de filet de saumon de l'Atlantique Arctic Fish - fumé à froid, en tranches, Norvège, 150 g",
+    "qty": "",
+    "price": 6.95,
+    "old": 11.6,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Viande et poisson",
+    "name": "SPECIAL - Jambon ibérique Navidul",
+    "qty": "en tranches, 104 g",
+    "price": 5.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL",
+    "qty": "",
+    "price": 5.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "9.– - Pâtés apéro Rapelli",
+    "qty": "Suisse, 290 g",
+    "price": 12.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "9.–",
+    "qty": "",
+    "price": 12.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Viande et poisson",
+    "name": "Jambon cuit Vivaldi Rapelli - * Comparaison concurrentielle",
+    "qty": "Suisse, en tranches, 2 x 160 g",
+    "price": 6.95,
+    "old": 11.3,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Viande et poisson",
+    "name": "Jambon cru Grischuna - * Comparaison concurrentielle",
+    "qty": "coupé très fin, 150 g",
+    "price": 5.5,
+    "old": 7.7,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Viande et poisson",
+    "name": "Lard du Tyrol du Sud IGP - * Comparaison concurrentielle",
+    "qty": "Porc, pièce entière, Italie, 300 g",
+    "price": 7.5,
+    "old": 10.65,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Viande et poisson",
+    "name": "5.– - Jambon Forêt-Noire IGP Familie Wein",
+    "qty": "en tranches, Allemagne, 2 x 100 g",
+    "price": 9.8,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "5.–",
+    "qty": "",
+    "price": 9.8,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Produits laitiers",
+    "name": "SPECIAL - Fondue Appenzeller",
+    "qty": "prête à l'emploi, 800 g",
+    "price": 8.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL",
+    "qty": "",
+    "price": 8.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Produits laitiers",
+    "name": "Demi-crème Denner - UHT, 25% de matière grasse, 2 x 500 ml",
+    "qty": "",
+    "price": 4.1,
+    "old": 5.3,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Produits laitiers",
+    "name": "au lieu de 7.– - Fromage Fol Epi",
+    "qty": "Classic, en tranches, 300 g",
+    "price": 4.65,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "au lieu de 7.–",
+    "qty": "",
+    "price": 4.65,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL - Burrata Galbani",
+    "qty": "",
+    "price": 3.85,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL",
+    "qty": "",
+    "price": 3.85,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Jean-Louis Tomme au Four - * Comparaison concurrentielle",
+    "qty": "2 x 200 g",
+    "price": 6.9,
+    "old": 9.9,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Boissons et vins",
+    "name": "Boisson à l’avoine Oatly - 1 litre",
+    "qty": "dès 2 pièces",
+    "price": 2.7,
+    "old": 3.4,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Produits laitiers",
+    "name": "SPECIAL - Original Swiss Raclette-Trio",
+    "qty": "",
+    "price": 9.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Fruits et légumes",
+    "name": "Fromage de chèvre Soignon - * Comparaison concurrentielle | Uniquement en Suisse romande",
+    "qty": "200 g",
+    "price": 3.95,
+    "old": 5.65,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Viande et poisson",
+    "name": "SPECIAL - Saumon en croûte feuilletée Escal",
+    "qty": "",
+    "price": 11.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL",
+    "qty": "",
+    "price": 11.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL - Churros Lazo Chulaz",
+    "qty": "500 g",
+    "price": 2.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL",
+    "qty": "",
+    "price": 2.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Boissons et vins",
+    "name": "SPECIAL - Glace Viennetta Vanille The Original Lusso",
+    "qty": "XXL Pack, 1000 ml",
+    "price": 7.4,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL",
     "qty": "",
     "price": 7.4,
-    "old": 9.3,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Produits laitiers",
-    "name": "Fromage à pâte dure Emmentaler AOP - Réserve, 11 mois d’affinage, env. 400 g, les 100 g",
-    "qty": "",
-    "price": 1.59,
-    "old": 2.4,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "au lieu de 6.– - Birchermuesli Classic Hirz",
-    "qty": "3 x 190 g",
-    "price": 4.3,
     "old": null,
     "valid": ""
   },
   {
     "store": "denner",
     "cat": "Épicerie",
-    "name": "au lieu de 6.–",
+    "name": "SPECIAL - Asia Snacks Selection",
     "qty": "",
-    "price": 4.3,
+    "price": 7.95,
     "old": null,
     "valid": ""
   },
   {
     "store": "denner",
-    "cat": "Produits laitiers",
-    "name": "Le Gruyère AOP Vieux-Fribourg Fromagerie Moléson - 15 mois d’affinage, env. 225 g, les 100 g",
+    "cat": "Épicerie",
+    "name": "SPECIAL",
     "qty": "",
-    "price": 2.76,
-    "old": 3.25,
+    "price": 7.95,
+    "old": null,
     "valid": ""
   },
   {
     "store": "denner",
     "cat": "Épicerie",
-    "name": "Papillon Roquefort AOP - Affinage en caves naturelles, 100 g",
-    "qty": "",
-    "price": 3.4,
-    "old": 4.3,
+    "name": "Plat bernois Bigler - * Comparaison concurrentielle",
+    "qty": "env. 640 g, les 100 g",
+    "price": 1.55,
+    "old": 2.2,
     "valid": ""
   },
   {
     "store": "denner",
-    "cat": "Produits laitiers",
-    "name": "Œufs suisses pour pique-nique de Noël - cuits et teints, d’élevage en plein air, 6 x 53 g+",
+    "cat": "Épicerie",
+    "name": "1.– - Exquisa Cheesecake Lemon",
+    "qty": "70 g",
+    "price": 1.3,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "1.–",
     "qty": "",
+    "price": 1.3,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Cappelletti Rana - * Comparaison concurrentielle",
+    "qty": "Jambon cru, 800 g",
+    "price": 9.5,
+    "old": 14.2,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Tortelloni Rana - * Comparaison concurrentielle",
+    "qty": "Bolets, 800 g",
+    "price": 9.5,
+    "old": 14.2,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "3.– - Olives Kalamata Dumet",
+    "qty": "dès 2 pièces",
+    "price": 3.8,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "3.–",
+    "qty": "dès 2 pièces",
+    "price": 3.8,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Olives espagnoles Dumet - noires, dénoyautées, 150 g",
+    "qty": "dès 2 pièces",
+    "price": 2.15,
+    "old": 2.7,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Olives Chalkidiki Dumet - vertes, dénoyautées, 150 g",
+    "qty": "dès 2 pièces",
+    "price": 2.15,
+    "old": 2.7,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Fruits et légumes",
+    "name": "Olives espagnoles Dumet - vertes, farcies à la pâte de poivron, 200 g",
+    "qty": "dès 2 pièces",
+    "price": 2.3,
+    "old": 2.9,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Viande et poisson",
+    "name": "Raviolis aux œufs Hero - avec de la viande suisse et des œufs d’élevage en plein air, 430 g",
+    "qty": "dès 3 pièces",
+    "price": 2.75,
+    "old": 3.95,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Viande et poisson",
+    "name": "Viande de bœuf pour le petit-déjeuner Podravka - 200 g",
+    "qty": "dès 2 pièces",
+    "price": 2.7,
+    "old": 3.4,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Viande et poisson",
+    "name": "Goulache de bœuf Podravka - 400 g",
+    "qty": "dès 2 pièces",
+    "price": 5.3,
+    "old": 6.65,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Fruits et légumes",
+    "name": "Mélange d’épices Vegeta Podravka - aux légumes, 500 g",
+    "qty": "dès 2 pièces",
     "price": 3.6,
-    "old": 4.8,
+    "old": 4.5,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "½ PRIX - Gourdes Pom’Potes Materne",
+    "qty": "",
+    "price": 9.95,
+    "old": 19.95,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "½ PRIX",
+    "qty": "",
+    "price": 9.95,
+    "old": 19.95,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL - Huile végétale Sabo",
+    "qty": "",
+    "price": 7.95,
+    "old": null,
     "valid": ""
   },
   {
     "store": "denner",
     "cat": "Produits laitiers",
-    "name": "Fromage à pâte mi-dure Wildberger - * Comparaison concurrentielle | Uniquement en Suisse alémanique et italienne",
-    "qty": "oncteux et corsé, 260 g",
-    "price": 3.95,
+    "name": "Sauce Curry Fondue Chinoise Thomy - * Comparaison concurrentielle",
+    "qty": "175 g",
+    "price": 2.6,
+    "old": 3.3,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Fruits et légumes",
+    "name": "Sauce Ail Fondue Chinoise Thomy - * Comparaison concurrentielle",
+    "qty": "175 g",
+    "price": 2.6,
+    "old": 3.3,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Produits laitiers",
+    "name": "Sauce Tartare Fondue Chinoise Thomy - * Comparaison concurrentielle",
+    "qty": "175 g",
+    "price": 2.6,
+    "old": 3.3,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "3.– - Sauce Béarnaise Thomy",
+    "qty": "Estragon aromatique, 250 ml",
+    "price": 3.8,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Fruits et légumes",
+    "name": "3.– - Sauce Champignons de Paris Thomy",
+    "qty": "250 ml",
+    "price": 3.8,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "3.– - Sauce Curry oriental Thomy",
+    "qty": "250 ml",
+    "price": 3.8,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "3.– - Sauce Mélange de poivres Thomy",
+    "qty": "250 ml",
+    "price": 3.8,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "3.– - Sauce Émincé Zurichois Thomy",
+    "qty": "avec demi-crème, 250 ml",
+    "price": 3.8,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "–.95 - Donut Biscoff Lotus",
+    "qty": "71 g",
+    "price": 1.5,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "–.95",
+    "qty": "",
+    "price": 1.5,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Produits laitiers",
+    "name": "SPECIAL - Croissant fourré à la crème de cacao 7 Days",
+    "qty": "2 x 240 g",
+    "price": 5.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Boulangerie",
+    "name": "SPECIAL - Croissant fourré aux abricots 7 Days",
+    "qty": "2 x 240 g",
+    "price": 5.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Fruits et légumes",
+    "name": "Chocolat de ménage Noir Cailler - * Uniquement en Suisse romande",
+    "qty": "80% de cacao, 2 x 200 g",
+    "price": 6.95,
+    "old": 9.9,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Fruits et légumes",
+    "name": "Chocolat de ménage Noir Cailler - * Comparaison concurrentielle | Uniquement en Suisse romande",
+    "qty": "64% de cacao, 2 x 200 g",
+    "price": 6.95,
+    "old": 9.9,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Fruits et légumes",
+    "name": "au lieu de 32.–* - Tablette de chocolat Lait-Noisettes entières Cailler",
+    "qty": "10 x 100 g",
+    "price": 18.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "au lieu de 32.–*",
+    "qty": "",
+    "price": 18.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Fruits et légumes",
+    "name": "au lieu de 32.– - Tablette de chocolat Lait Cailler",
+    "qty": "2 x 10 x 100 g",
+    "price": 18.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "au lieu de 32.–",
+    "qty": "",
+    "price": 18.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL - Assortiment de biscuits Kambly",
+    "qty": "Christmas Delight, 250 g",
+    "price": 9.9,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL - Bretzeli Kambly",
+    "qty": "Boîte d'or, 250 g",
+    "price": 12.5,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL",
+    "qty": "",
+    "price": 12.5,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL - Assortiment de biscuits Kambly",
+    "qty": "Primavera Noël, 175 g",
+    "price": 6.8,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL",
+    "qty": "",
+    "price": 6.8,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL - Assortiment de biscuits Kambly",
+    "qty": "Printemps Noël, 350 g",
+    "price": 12.7,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL",
+    "qty": "",
+    "price": 12.7,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Assortiment de biscuits Rose de Luxe Kambly - * Comparaison concurrentielle",
+    "qty": "350 g",
+    "price": 14.95,
+    "old": 19.95,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL - Kinder Kinderini Ferrero",
+    "qty": "250 g",
+    "price": 4.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL",
+    "qty": "",
+    "price": 4.95,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Bâtons Kirsch Lindt - * Comparaison concurrentielle",
+    "qty": "2 x 250 g",
+    "price": 35.95,
+    "old": 49.9,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Chewing-gum Stimorol - Wild Cherry, 7 x 14 g",
+    "qty": "dès 3 pièces",
+    "price": 3.3,
+    "old": 4.95,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Chewing-gum Stimorol - Peppermint, 7 x 14 g",
+    "qty": "dès 3 pièces",
+    "price": 3.3,
+    "old": 4.95,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Chewing-gum Stimorol - Spearmint, 7 x 14 g",
+    "qty": "dès 3 pièces",
+    "price": 3.3,
+    "old": 4.95,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL - Chips Paprika Denner",
+    "qty": "XXL Big Pack, 400 g",
+    "price": 3.35,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL",
+    "qty": "",
+    "price": 3.35,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL - Chips Nature Denner",
+    "qty": "",
+    "price": 3.35,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Pom-Bär Chips - * Comparaison concurrentielle",
+    "qty": "Ketchup Style, 2 x 100 g",
+    "price": 3.7,
     "old": 5.3,
     "valid": ""
   },
   {
     "store": "denner",
     "cat": "Épicerie",
-    "name": "SPECIAL - Cevapcici",
+    "name": "3.– - Zweifel Cractiv Chips Paprika",
+    "qty": "dès 2 pièces",
+    "price": 3.8,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Boissons et vins",
+    "name": "Bouteille: 7.95 au lieu de 11.85* - Bio Château La Boutignane Rouge Corbières AOP",
     "qty": "",
-    "price": 8.95,
-    "old": null,
+    "price": 47.7,
+    "old": 71.1,
     "valid": ""
   },
   {
     "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL",
-    "qty": "",
-    "price": 8.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Surgelés",
-    "name": "SPECIAL - Frites ondulées Denner",
-    "qty": "à l’huile de tournesol, 750 g",
-    "price": 3.25,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL",
-    "qty": "",
-    "price": 3.25,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Surgelés",
-    "name": "au lieu de 11.– - Pizza Caprese Forno di Pietra Buitoni",
-    "qty": "2 x 350 g",
-    "price": 8.25,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "au lieu de 11.–",
-    "qty": "",
-    "price": 8.25,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Surgelés",
-    "name": "au lieu de 11.– - Pizza Diavola Forno Di Pietra Buitoni",
-    "qty": "2 x 350 g",
-    "price": 8.25,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Surgelés",
-    "name": "au lieu de 11.– - Pizza Prosciutto e Pesto Forno di Pietra Buitoni",
-    "qty": "2 x 350 g",
-    "price": 8.25,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL - Galettes de blé noir Bernard Jarnoux",
-    "qty": "",
-    "price": 4.85,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL",
-    "qty": "",
-    "price": 4.85,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "au lieu de 15.–* - Asia Snacks",
-    "qty": "640 g",
-    "price": 10.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "au lieu de 15.–*",
-    "qty": "",
-    "price": 10.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Produits laitiers",
-    "name": "au lieu de 5.–* - Spätzle aux œufs Frisch & Fertig",
-    "qty": "1 kg",
-    "price": 2.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "au lieu de 5.–*",
-    "qty": "",
-    "price": 2.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Blinis Apéritif à l’aneth Labeyrie - * Comparaison concurrentielle | Uniquement en Suisse romande",
-    "qty": "pour saumon fumé, 200 g",
-    "price": 3.75,
-    "old": 6.3,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Surgelés",
-    "name": "Pizza Crust Cheesy Sodebo - * Comparaison concurrentielle",
-    "qty": "4 Fromages, 580 g",
-    "price": 6.95,
-    "old": 8.9,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Surgelés",
-    "name": "Pizza Crust Spicy Sodebo - * Comparaison concurrentielle",
-    "qty": "Poivrons grillés et chorizo, 600 g",
-    "price": 6.95,
-    "old": 8.9,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "8.– - Pesto alla Genovese Barilla",
-    "qty": "3 x 190 g",
-    "price": 11.7,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "8.–",
-    "qty": "",
-    "price": 11.7,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "au lieu de 19.– - Bolets Denner",
-    "qty": "séchés, 150 g",
-    "price": 10.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "au lieu de 19.–",
-    "qty": "",
-    "price": 10.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL - Farfalle 85 tricolores Divella",
-    "qty": "aux tomates et épinards, 2 x 500 g",
-    "price": 3.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL",
+    "cat": "Boissons et vins",
+    "name": "Bio Vin chaud Glühbock",
     "qty": "",
     "price": 3.95,
-    "old": null,
+    "old": 23.7,
     "valid": ""
   },
   {
     "store": "denner",
     "cat": "Épicerie",
-    "name": "Rösti bernois Hero - * Comparaison concurrentielle",
-    "qty": "avec lard épicé, 3 x 500 g",
-    "price": 9.95,
-    "old": 14.4,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL - Sauce Barbecue Hot Hero",
-    "qty": "250 g",
-    "price": 3.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "SPECIAL - Sauce Cocktail Hero",
-    "qty": "250 g",
-    "price": 3.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL - Sauce Curry Hero",
-    "qty": "250 g",
-    "price": 3.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "SPECIAL - Sauce Ail Hero",
-    "qty": "250 g",
-    "price": 3.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL - Sauce Tartare Hero",
-    "qty": "250 g",
-    "price": 3.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "Pickels d’oignons rouges Hugo - * Comparaison concurrentielle",
-    "qty": "2 x 85 g",
-    "price": 4.1,
-    "old": 5.5,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Cornichons suisses Hugo - * Comparaison concurrentielle",
-    "qty": "2 x 200 g",
-    "price": 8.9,
-    "old": 11.9,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Concombres suisses Hugo - * Comparaison concurrentielle",
-    "qty": "2 x 430 g",
-    "price": 8.4,
-    "old": 11.2,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Aromat Knorr - * Comparaison concurrentielle",
-    "qty": "1 kg",
-    "price": 12.95,
-    "old": 16.5,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Sauce de rôti liée Knorr - * Comparaison concurrentielle",
-    "qty": "en granulés, 850 g",
-    "price": 15.8,
-    "old": 19.85,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Viande et poisson",
-    "name": "au lieu de 12.– - Bouillon de bœuf Knorr",
-    "qty": "Cubes, 3 x 109 g",
-    "price": 9.6,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "au lieu de 12.–",
+    "name": "Bouteille: 4.95 au lieu de 6.95 - Cantine Due Palme Sedotto Primitivo di Puglia IGP",
     "qty": "",
-    "price": 9.6,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Viande et poisson",
-    "name": "Bouillon de bœuf Spécial Knorr - * Comparaison concurrentielle",
-    "qty": "en pâte, 850 g",
-    "price": 19.95,
-    "old": 24.95,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "au lieu de 12.– - Bouillon de légumes Knorr",
-    "qty": "Cubes, 3 x 109 g",
-    "price": 9.6,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "Bouillon de légumes Knorr - Ingrédients 100% naturels, cubes, 3 x 109 g",
-    "qty": "",
-    "price": 11.85,
-    "old": 14.85,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "Bouillon de légumes Knorr - Ingrédients 100% naturels, en poudre, 600 g",
-    "qty": "",
-    "price": 16.95,
-    "old": 24.95,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "Fond de légumes Knorr - en granulés, pauvre en graisse, 850 g",
-    "qty": "",
-    "price": 19.95,
-    "old": 24.95,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "au lieu de 12.– - Bouillon de poule Knorr",
-    "qty": "Cubes, 3 x 113 g",
-    "price": 9.6,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Bouillon de poule Knorr - * Comparaison concurrentielle",
-    "qty": "en pâte, 500 g",
-    "price": 15.95,
-    "old": 19.95,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Viande et poisson",
-    "name": "Bouillon de bœuf Knorr - en granulés, pauvre en graisse, 600 g",
-    "qty": "",
-    "price": 15.95,
-    "old": 19.95,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL - Confiture de figues Labeyrie",
-    "qty": "110 g",
-    "price": 3.75,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL",
-    "qty": "",
-    "price": 3.75,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL - Riz Siam Jasmin parfumé Le Dragon",
-    "qty": "5 kg",
-    "price": 8.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL - Courge Spreewaldhof",
-    "qty": "aigre-doux, en morceaux, 720 ml",
-    "price": 2.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL",
-    "qty": "",
-    "price": 2.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL - Chou rouge Spreewaldhof",
-    "qty": "prêt à servir, 720 ml",
-    "price": 2.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL - Mélanges d’épices gourmet Stedy",
-    "qty": "",
-    "price": 9.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL",
-    "qty": "",
-    "price": 9.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Boulangerie",
-    "name": "SPECIAL - Petits pains grillés aux figues Labeyrie",
-    "qty": "Instant Foie Gras, 100 g",
-    "price": 3.75,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Boulangerie",
-    "name": "SPECIAL - Pain d’épices St-Nicolas",
-    "qty": "90 g",
-    "price": 1.25,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "SPECIAL",
-    "qty": "",
-    "price": 1.25,
-    "old": null,
+    "price": 29.7,
+    "old": 41.7,
     "valid": ""
   }
 ]

@@ -1,507 +1,480 @@
 [
   {
     "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Kaki",
+    "cat": "Boulangerie",
+    "name": "Cœurs de pain d’épices fourrés pour 2.45 CHF - FAVORINA",
     "qty": "",
-    "price": 1.89,
-    "old": 2.49,
-    "valid": "26.11. - 2.12."
+    "price": 2.45,
+    "old": 2.89,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Boulangerie",
+    "name": "Cœurs de pain d’épices fourrés pour 2.02 - FAVORINA",
+    "qty": "",
+    "price": 2.02,
+    "old": 2.89,
+    "valid": ""
   },
   {
     "store": "lidl",
     "cat": "Épicerie",
-    "name": "Kaki - Avec Lidl Plus",
+    "name": "Boules croustillantes fourrées pour 1.69 CHF - FAVORINA",
     "qty": "",
     "price": 1.69,
-    "old": 2.49,
-    "valid": "26.11. - 2.12."
+    "old": 1.99,
+    "valid": ""
   },
   {
     "store": "lidl",
     "cat": "Épicerie",
-    "name": "Pomelo",
+    "name": "Boules croustillantes fourrées pour 1.39 - FAVORINA",
     "qty": "",
     "price": 1.39,
-    "old": 1.79,
-    "valid": "26.11. - 2.12."
+    "old": 1.99,
+    "valid": ""
   },
   {
     "store": "lidl",
     "cat": "Épicerie",
-    "name": "Pomelo - Avec Lidl Plus",
+    "name": "Sucettes au chocolat de Noël pour 1.69 CHF - FAVORINA",
     "qty": "",
-    "price": 1.19,
-    "old": 1.79,
-    "valid": "26.11. - 2.12."
+    "price": 1.69,
+    "old": 1.99,
+    "valid": ""
   },
   {
     "store": "lidl",
-    "cat": "Fruits et légumes",
-    "name": "Clémentines avec feuilles pour 1.99 CHF - Clémentines avec feuilles",
+    "cat": "Épicerie",
+    "name": "Sucettes au chocolat de Noël pour 1.39 - FAVORINA",
     "qty": "",
-    "price": 1.99,
-    "old": 2.99,
-    "valid": "26.11. - 2.12."
+    "price": 1.39,
+    "old": 1.99,
+    "valid": ""
   },
   {
     "store": "lidl",
-    "cat": "Fruits et légumes",
-    "name": "Clémentines avec feuilles pour 1.79 - Clémentines avec feuilles",
+    "cat": "Épicerie",
+    "name": "Cannes en sucre d’orge pour 0.84 CHF - FAVORINA",
     "qty": "",
-    "price": 1.79,
-    "old": 2.99,
-    "valid": "26.11. - 2.12."
+    "price": 3.12,
+    "old": 9.12,
+    "valid": ""
   },
   {
     "store": "lidl",
-    "cat": "Fruits et légumes",
-    "name": "Pommes vertes suisses pour 2.99 CHF - Pommes vertes suisses",
+    "cat": "Épicerie",
+    "name": "Cannes en sucre d’orge pour 0.69 - FAVORINA",
     "qty": "",
-    "price": 2.99,
-    "old": null,
-    "valid": "dès le 26.11."
+    "price": 3.12,
+    "old": 9.12,
+    "valid": ""
   },
   {
     "store": "lidl",
-    "cat": "Fruits et légumes",
-    "name": "Poires suisses pour 2.29 CHF - QUALITÉ SUISSE",
+    "cat": "Épicerie",
+    "name": "FAVORINA - Pandoro",
     "qty": "",
-    "price": 2.29,
-    "old": 2.95,
-    "valid": "26.11. - 2.12."
+    "price": 5.85,
+    "old": 6.89,
+    "valid": ""
   },
   {
     "store": "lidl",
-    "cat": "Viande et poisson",
-    "name": "Cou de porc à la pièce pour 1.19 CHF - QUALITÉ SUISSE",
+    "cat": "Épicerie",
+    "name": "FAVORINA - Pandoro",
     "qty": "",
-    "price": 1.19,
-    "old": null,
-    "valid": "dès le 26.11."
+    "price": 4.82,
+    "old": 6.89,
+    "valid": ""
   },
   {
     "store": "lidl",
-    "cat": "Viande et poisson",
-    "name": "QUALITÉ SUISSE - Poulet Délice",
+    "cat": "Épicerie",
+    "name": "Pandoro Classico pour 5.94 CHF - FAVORINA",
     "qty": "",
-    "price": 4.19,
+    "price": 5.94,
+    "old": 6.99,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Pandoro Classico pour 4.89 - FAVORINA",
+    "qty": "",
+    "price": 4.89,
+    "old": 6.99,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Boulangerie",
+    "name": "Bouchées au massepain pour 1.86 CHF - FAVORINA",
+    "qty": "",
+    "price": 1.86,
+    "old": 2.19,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Boulangerie",
+    "name": "Bouchées au massepain pour 1.53 - FAVORINA",
+    "qty": "",
+    "price": 1.53,
+    "old": 2.19,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Boulangerie",
+    "name": "Stollen avec massepain pour 3.81 CHF - FAVORINA",
+    "qty": "",
+    "price": 3.81,
+    "old": 4.49,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Boulangerie",
+    "name": "Stollen avec massepain pour 3.14 - FAVORINA",
+    "qty": "",
+    "price": 3.14,
+    "old": 4.49,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Boulangerie",
+    "name": "Pain d’épices pour 1.35 CHF - FAVORINA",
+    "qty": "",
+    "price": 1.35,
+    "old": 1.59,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Boulangerie",
+    "name": "FAVORINA - Pain d’épices",
+    "qty": "",
+    "price": 1.11,
+    "old": 1.59,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Marrons glacés pour 4.24 CHF - FAVORINA",
+    "qty": "",
+    "price": 4.24,
     "old": 4.99,
-    "valid": "26.11. - 2.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Viande et poisson",
-    "name": "Poitrine de poulet pour 6.49 CHF - CARNESI",
-    "qty": "",
-    "price": 6.49,
-    "old": 7.49,
-    "valid": "26.11. - 2.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Fruits et légumes",
-    "name": "Rumsteck de bœuf de pâturage bio à la pièce pour 4.99 CHF - QUALITÉ SUISSE",
-    "qty": "",
-    "price": 4.99,
-    "old": null,
-    "valid": "dès le 26.11."
+    "valid": ""
   },
   {
     "store": "lidl",
     "cat": "Épicerie",
-    "name": "QUALITÉ SUISSE",
+    "name": "FAVORINA - Marrons glacés",
     "qty": "",
-    "price": 10.99,
-    "old": 12.49,
-    "valid": "26.11. - 2.12."
+    "price": 3.49,
+    "old": 4.99,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Boulangerie",
+    "name": "Pain d’épices pour 3.3 CHF - FAVORINA",
+    "qty": "",
+    "price": 3.3,
+    "old": 3.89,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Boulangerie",
+    "name": "FAVORINA - Pain d’épices",
+    "qty": "",
+    "price": 2.72,
+    "old": 3.89,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Boulangerie",
+    "name": "Palets au massepain pour 4.24 CHF - FAVORINA",
+    "qty": "",
+    "price": 4.24,
+    "old": 4.99,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Boulangerie",
+    "name": "Palets au massepain pour 3.49 - FAVORINA",
+    "qty": "",
+    "price": 3.49,
+    "old": 4.99,
+    "valid": ""
   },
   {
     "store": "lidl",
     "cat": "Épicerie",
-    "name": "Cannelloni Fiorentina pour 5.49 CHF - FINDUS",
+    "name": "Confiseries au Stollen pour 2.88 CHF - FAVORINA",
     "qty": "",
-    "price": 5.49,
-    "old": null,
-    "valid": "dès le 26.11."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "CHEF SELECT",
-    "qty": "",
-    "price": 1.09,
-    "old": 1.39,
-    "valid": "26.11. - 2.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Fruits et légumes",
-    "name": "Bâtonnets glacés fraise croustillante pour 2.55 CHF - BON GELATI",
-    "qty": "",
-    "price": 2.55,
-    "old": 3.69,
-    "valid": "26.11. - 2.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Produits laitiers",
-    "name": "Yogourt Toni pour 6.59 CHF - EMMI",
-    "qty": "",
-    "price": 6.59,
-    "old": null,
-    "valid": "dès le 26.11."
-  },
-  {
-    "store": "lidl",
-    "cat": "Boissons et vins",
-    "name": "Boisson L. Casei pour 2.39 - MILBONA",
-    "qty": "1 kg",
-    "price": 2.39,
-    "old": 2.99,
-    "valid": "26.11. - 2.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Fruits et légumes",
-    "name": "Aktifit à la fraise pour 6.39 CHF - EMMI",
-    "qty": "",
-    "price": 6.39,
-    "old": null,
-    "valid": "dès le 26.11."
-  },
-  {
-    "store": "lidl",
-    "cat": "Produits laitiers",
-    "name": "Yogourt Kéfir nature pour 2.05 CHF - EMMI",
-    "qty": "",
-    "price": 2.05,
-    "old": 2.59,
-    "valid": "26.11. - 2.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Boissons et vins",
-    "name": "Boisson Kéfir nature pour 2.69 CHF - EMMI",
-    "qty": "",
-    "price": 2.69,
+    "price": 2.88,
     "old": 3.39,
-    "valid": "26.11. - 2.12."
+    "valid": ""
   },
   {
     "store": "lidl",
     "cat": "Épicerie",
-    "name": "Cremefine déjà fouettée pour 3.65 CHF - RAMA",
+    "name": "Confiseries au Stollen pour 2.37 - FAVORINA",
     "qty": "",
-    "price": 3.65,
-    "old": null,
-    "valid": "dès le 26.11."
+    "price": 2.37,
+    "old": 3.39,
+    "valid": ""
   },
   {
     "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Muesli riche en protéines pour 2.39 CHF - JOLLY OATS",
-    "qty": "",
-    "price": 2.39,
-    "old": 2.95,
-    "valid": "26.11. - 2.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "COMBINO - Spaghetti",
-    "qty": "",
-    "price": 0.89,
-    "old": null,
-    "valid": "dès le 26.11."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Penne Rigate pour 1.49 CHF - LA MOLISANA",
-    "qty": "",
-    "price": 1.49,
-    "old": null,
-    "valid": "dès le 26.11."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Canneberges séchées pour 1.45 CHF - ALESTO",
-    "qty": "",
-    "price": 1.45,
-    "old": 2.15,
-    "valid": "26.11. - 2.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Coffret de têtes au chocolat pour 8.95 CHF - AMMANN'S",
-    "qty": "",
-    "price": 8.95,
-    "old": null,
-    "valid": "dès le 26.11."
-  },
-  {
-    "store": "lidl",
-    "cat": "Produits laitiers",
-    "name": "Caramels à la crème pour 6.69 CHF - LÄCKERLI HUUS",
-    "qty": "",
-    "price": 6.69,
-    "old": null,
-    "valid": "dès le 26.11."
-  },
-  {
-    "store": "lidl",
-    "cat": "Fruits et légumes",
-    "name": "Läckerli aux Pommes pour 15.89 CHF - LÄCKERLI HUUS",
-    "qty": "",
-    "price": 15.89,
-    "old": null,
-    "valid": "dès le 26.11."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Chocolat Kinder pour 6.19 CHF - FERRERO",
-    "qty": "",
-    "price": 6.19,
-    "old": null,
-    "valid": "dès le 26.11."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "VILLARS",
-    "qty": "",
-    "price": 3.15,
-    "old": 3.95,
-    "valid": "26.11. - 2.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "VITA D’OR",
-    "qty": "",
-    "price": 2.99,
-    "old": 3.49,
-    "valid": "26.11. - 2.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Spray pour friteuse à air chaud pour 3.59 CHF - VITA D'OR",
-    "qty": "",
-    "price": 3.59,
-    "old": null,
-    "valid": "dès le 26.11."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Matcha Latte pour 2.55 CHF - EMMI",
-    "qty": "",
-    "price": 2.55,
-    "old": null,
-    "valid": "dès le 26.11."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Energy Milk riche en protéines pour 2.25 CHF - EMMI",
+    "cat": "Boulangerie",
+    "name": "Pain au massepain pour 2.25 CHF - FAVORINA",
     "qty": "",
     "price": 2.25,
+    "old": 2.65,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Boulangerie",
+    "name": "Pain au massepain pour 1.85 - FAVORINA",
+    "qty": "",
+    "price": 1.85,
+    "old": 2.65,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Bazar et loisirs",
+    "name": "Jouet en bois pour 6.79 CHF - FAVORINA",
+    "qty": "",
+    "price": 6.79,
+    "old": 7.99,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Bazar et loisirs",
+    "name": "FAVORINA - Jouet en bois",
+    "qty": "",
+    "price": 5.59,
+    "old": 7.99,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Boulangerie",
+    "name": "Coeurs en pain d’épices fourrés pour 2.45 CHF - FAVORINA",
+    "qty": "",
+    "price": 2.45,
     "old": 2.89,
-    "valid": "26.11. - 2.12."
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Boulangerie",
+    "name": "Coeurs en pain d’épices fourrés pour 2.02 - FAVORINA",
+    "qty": "",
+    "price": 2.02,
+    "old": 2.89,
+    "valid": ""
   },
   {
     "store": "lidl",
     "cat": "Épicerie",
-    "name": "Energy Milk riche en rotéines pour 2.49 CHF - EMMI",
+    "name": "Pandoro/panettone classico pour 4.24 CHF - FAVORINA",
     "qty": "",
-    "price": 2.49,
-    "old": 3.15,
-    "valid": "26.11. - 2.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Boissons et vins",
-    "name": "Eau minérale pour 3.89 CHF - VALSER",
-    "qty": "",
-    "price": 3.89,
-    "old": 6.9,
-    "valid": "26.11. - 2.12."
+    "price": 4.24,
+    "old": 4.99,
+    "valid": ""
   },
   {
     "store": "lidl",
     "cat": "Épicerie",
-    "name": "DETTOL",
+    "name": "Pandoro/panettone classico pour 3.49 - FAVORINA",
     "qty": "",
-    "price": 6.95,
-    "old": null,
-    "valid": "dès le 26.11."
-  },
-  {
-    "store": "lidl",
-    "cat": "Hygiène et maison",
-    "name": "Capsules pour lave-vaisselle pour 8.99 CHF - FINISH",
-    "qty": "",
-    "price": 8.99,
-    "old": null,
-    "valid": "dès le 26.11."
-  },
-  {
-    "store": "lidl",
-    "cat": "Hygiène et maison",
-    "name": "Lessive liquide pour 26.99 CHF - ARIEL",
-    "qty": "",
-    "price": 26.99,
-    "old": null,
-    "valid": "dès le 26.11."
+    "price": 3.49,
+    "old": 4.99,
+    "valid": ""
   },
   {
     "store": "lidl",
     "cat": "Épicerie",
-    "name": "Couches Premium Protection pour 28.95 CHF - PAMPERS",
+    "name": "Gaufrettes de Noël pour 1.69 CHF - FAVORINA",
     "qty": "",
-    "price": 28.95,
-    "old": null,
-    "valid": "dès le 26.11."
-  },
-  {
-    "store": "lidl",
-    "cat": "Hygiène et maison",
-    "name": "Papier toilette pour 15.95 CHF - HAKLE",
-    "qty": "",
-    "price": 15.95,
-    "old": null,
-    "valid": "dès le 26.11."
-  },
-  {
-    "store": "lidl",
-    "cat": "Hygiène et maison",
-    "name": "Dosettes de lessive Max Power Color pour 26.99 CHF - ARIEL",
-    "qty": "",
-    "price": 26.99,
-    "old": null,
-    "valid": "dès le 26.11."
-  },
-  {
-    "store": "lidl",
-    "cat": "Hygiène et maison",
-    "name": "TEMPO - Mouchoirs",
-    "qty": "",
-    "price": 8.89,
-    "old": null,
-    "valid": "dès le 26.11."
+    "price": 1.69,
+    "old": 1.99,
+    "valid": ""
   },
   {
     "store": "lidl",
     "cat": "Épicerie",
-    "name": "DETTOL",
+    "name": "Gaufrettes de Noël pour 1.39 - FAVORINA",
     "qty": "",
-    "price": 7.95,
-    "old": null,
-    "valid": "dès le 26.11."
+    "price": 1.39,
+    "old": 1.99,
+    "valid": ""
   },
   {
     "store": "lidl",
     "cat": "Épicerie",
-    "name": "DETTOL",
+    "name": "FAVORINA - Panettone",
     "qty": "",
-    "price": 11.95,
-    "old": null,
-    "valid": "dès le 26.11."
+    "price": 5.85,
+    "old": 6.89,
+    "valid": ""
   },
   {
     "store": "lidl",
     "cat": "Épicerie",
-    "name": "DETTOL",
+    "name": "FAVORINA - Panettone",
     "qty": "",
-    "price": 9.95,
-    "old": null,
-    "valid": "dès le 26.11."
+    "price": 4.82,
+    "old": 6.89,
+    "valid": ""
   },
   {
     "store": "lidl",
-    "cat": "Hygiène et maison",
-    "name": "Lessive en poudre pour 26.99 CHF - ARIEL",
+    "cat": "Boulangerie",
+    "name": "Mini pains d’épices pour 3.13 CHF - FAVORINA",
     "qty": "",
-    "price": 26.99,
-    "old": null,
-    "valid": "dès le 26.11."
+    "price": 3.13,
+    "old": 3.69,
+    "valid": ""
   },
   {
     "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Adoucissant pour 10.95 CHF - LENOR",
+    "cat": "Boulangerie",
+    "name": "Mini pains d’épices pour 2.58 - FAVORINA",
     "qty": "",
-    "price": 10.95,
-    "old": null,
-    "valid": "dès le 26.11."
-  },
-  {
-    "store": "lidl",
-    "cat": "Hygiène et maison",
-    "name": "FELCE AZZURRA - Gel douche",
-    "qty": "",
-    "price": 2.99,
-    "old": null,
-    "valid": "dès le 26.11."
-  },
-  {
-    "store": "lidl",
-    "cat": "Hygiène et maison",
-    "name": "Papier ménage XXL pour 6.99 CHF - FLORALYS",
-    "qty": "",
-    "price": 6.99,
-    "old": null,
-    "valid": "dès le 26.11."
-  },
-  {
-    "store": "lidl",
-    "cat": "Animaux",
-    "name": "Friandises pour chats Party Mix pour 11.7 CHF - FELIX",
-    "qty": "",
-    "price": 11.7,
-    "old": 17.55,
-    "valid": "26.11. - 2.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Animaux",
-    "name": "Aliments humides pour chat pour 15.85 CHF - GOURMET PERLE",
-    "qty": "",
-    "price": 15.85,
-    "old": null,
-    "valid": "dès le 26.11."
+    "price": 2.58,
+    "old": 3.69,
+    "valid": ""
   },
   {
     "store": "lidl",
     "cat": "Épicerie",
-    "name": "Calendrier de l’Avent pour 89.9 CHF - AMORANA",
+    "name": "Panettone mini pour 1.4 CHF - FAVORINA",
     "qty": "",
-    "price": 89.9,
-    "old": null,
-    "valid": "dès le 9.11."
+    "price": 1.4,
+    "old": 1.65,
+    "valid": ""
   },
   {
     "store": "lidl",
     "cat": "Épicerie",
-    "name": "FREEWAY - Mate",
+    "name": "FAVORINA - Panettone mini",
     "qty": "",
-    "price": 0.55,
-    "old": null,
-    "valid": "30.11. - 2.12."
+    "price": 1.15,
+    "old": 1.65,
+    "valid": ""
   },
   {
     "store": "lidl",
     "cat": "Épicerie",
-    "name": "LINDT - Lindor",
+    "name": "Mini Pandoro pour 1.26 CHF - FAVORINA",
     "qty": "",
-    "price": 14.95,
-    "old": null,
-    "valid": "30.11. - 2.12."
+    "price": 1.26,
+    "old": 1.49,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "FAVORINA - Mini Pandoro",
+    "qty": "",
+    "price": 1.04,
+    "old": 1.49,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Spéculoos aux amandes pour 2.37 CHF - FAVORINA",
+    "qty": "",
+    "price": 2.37,
+    "old": 2.79,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Spéculoos aux amandes pour 1.95 - FAVORINA",
+    "qty": "",
+    "price": 1.95,
+    "old": 2.79,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Boulangerie",
+    "name": "Stollen végan avec massepain pour 4.24 CHF - FAVORINA",
+    "qty": "",
+    "price": 4.24,
+    "old": 4.99,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Boulangerie",
+    "name": "Stollen végan avec massepain pour 3.49 - FAVORINA",
+    "qty": "",
+    "price": 3.49,
+    "old": 4.99,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Boules fourrées pour 1.69 CHF - FAVORINA",
+    "qty": "",
+    "price": 1.69,
+    "old": 1.99,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Boules fourrées pour 1.39 - FAVORINA",
+    "qty": "",
+    "price": 1.39,
+    "old": 1.99,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Mini Pandoro pour 1.18 CHF - FAVORINA",
+    "qty": "",
+    "price": 1.18,
+    "old": 1.39,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "FAVORINA - Mini Pandoro",
+    "qty": "",
+    "price": 0.97,
+    "old": 1.39,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Sachet du Père Noël garni en jute pour 7.99 CHF - Sachet du Père Noël garni en jute",
+    "qty": "",
+    "price": 3.12,
+    "old": 7.99,
+    "valid": ""
   },
   {
     "store": "lidl",

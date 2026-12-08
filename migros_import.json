@@ -92,15 +92,6 @@
  {
   "store": "migros",
   "cat": "Viande et poisson",
-  "name": "Migros Nuggets de poulet",
-  "qty": "500 g",
-  "price": 4.85,
-  "old": 7.3,
-  "valid": "03.12–06.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
   "name": "Mini-palette Quick fumée, cuite",
   "qty": "100 g",
   "price": 1.65,
@@ -367,6 +358,15 @@
   "price": 2.95,
   "old": null,
   "valid": "03.12–09.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Épicerie",
+  "name": "Migros Tortiglionis",
+  "qty": "1 kg · 20x",
+  "price": 1.4,
+  "old": null,
+  "valid": "26.11–09.12"
  },
  {
   "store": "migros",

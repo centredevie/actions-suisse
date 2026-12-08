@@ -1,480 +1,12 @@
 [
   {
     "store": "aldi",
-    "cat": "Épicerie",
-    "name": "FERRERO - Ferrero Collection",
-    "qty": "359 g",
-    "price": 4.18,
-    "old": null,
-    "valid": "CHF 14.99¹"
-  },
-  {
-    "store": "aldi",
-    "cat": "Hygiène et maison",
-    "name": "PLENTY - Papier ménage",
-    "qty": "",
-    "price": 9.49,
-    "old": null,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "I COLORI DEL SAPORE - Huile d'olive extra vierge non filtrée",
-    "qty": "750 ml",
-    "price": 9.99,
-    "old": null,
-    "valid": "(CHF 13.32/1 l)"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "OVOMALTINE - Plaques de chocolat",
-    "qty": "500 g",
-    "price": 2.39,
-    "old": null,
-    "valid": "CHF 11.95¹"
-  },
-  {
-    "store": "aldi",
-    "cat": "Boissons et vins",
-    "name": "SUPER BOCK - Bière",
-    "qty": "7,92 l",
-    "price": 2.27,
-    "old": null,
-    "valid": "CHF 17.95¹"
-  },
-  {
-    "store": "aldi",
-    "cat": "Produits laitiers",
-    "name": "Au rayon frais - Fromage râpé",
-    "qty": "400 g",
-    "price": 1.12,
-    "old": 4.49,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Boissons et vins",
-    "name": "SANBITTER - Boisson bitter sans alcool",
-    "qty": "",
-    "price": 5.49,
-    "old": null,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Boissons et vins",
-    "name": "FERRERO - Coffret cadeau Mon Chéri",
-    "qty": "283 g",
-    "price": 3.18,
-    "old": 8.99,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "GRANDE ALBERONE - GRANDE ALBERONE La Mia Anima",
-    "qty": "750 ml",
-    "price": 8.89,
-    "old": null,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "Nero d’Avola DOC",
-    "qty": "750 ml",
-    "price": 3.32,
-    "old": null,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "Végan - GOURMET FINEST CUISINE",
-    "qty": "125 g",
-    "price": 1.99,
-    "old": 2.49,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Hygiène et maison",
-    "name": "SIGNAL - Dentifrice, White Now",
-    "qty": "225 ml",
-    "price": 4.42,
-    "old": 9.95,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "Végan - HARIBO",
-    "qty": "900 g",
-    "price": 6.66,
-    "old": null,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "CUCINA - Christmas Pasta",
-    "qty": "500 g",
-    "price": 0.4,
-    "old": 1.99,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "KAMBLY - Goldfish",
-    "qty": "480 g",
-    "price": 1.35,
-    "old": 6.49,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "SIGNAL - Brosse à dents Junior",
-    "qty": "3 Pièce",
-    "price": 1.66,
-    "old": 4.99,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "SIGNAL - Brosse à dents Kids",
-    "qty": "3 Pièce",
-    "price": 1.66,
-    "old": 4.99,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Boissons et vins",
-    "name": "EVIAN - Eau minérale, plate",
-    "qty": "330 ml",
-    "price": 1.39,
-    "old": null,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Hygiène et maison",
-    "name": "SIGNAL - Dentifrice, Kids",
-    "qty": "225 ml",
-    "price": 2.22,
-    "old": 4.99,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Hygiène et maison",
-    "name": "SIGNAL - Dentifrice, Junior",
-    "qty": "225 ml",
-    "price": 2.22,
-    "old": 4.99,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Produits laitiers",
-    "name": "LINDT - Boules Lindor lait",
-    "qty": "200 g",
-    "price": 3.48,
-    "old": 6.95,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "LINDT - Boules Lindor assorties",
-    "qty": "200 g",
-    "price": 3.48,
-    "old": 6.95,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Boissons et vins",
-    "name": "MOSER ROTH - Chocolats en boîte cadeau",
-    "qty": "200 g",
-    "price": 2.0,
-    "old": 3.99,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Produits laitiers",
-    "name": "Au rayon surgelés - Rösti Snack, Le Gruyère",
-    "qty": "270 g",
-    "price": 1.48,
-    "old": 3.99,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Fruits et légumes",
-    "name": "HAPPY HARVEST - Fruits secs dans un ravier en bois",
-    "qty": "350 g",
-    "price": 1.37,
-    "old": 4.79,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "HARIBO - HARIBO Mélange de Noël",
-    "qty": "500 g",
-    "price": 0.8,
-    "old": 3.99,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Boissons et vins",
-    "name": "VOLVIC - VOLVIC Eau aromatisée à la pêche",
-    "qty": "",
-    "price": 1.25,
-    "old": null,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Bazar et loisirs",
-    "name": "FERRERO - Nutella chaussette de Noël",
-    "qty": "209 g",
-    "price": 4.78,
-    "old": 9.99,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Hygiène et maison",
-    "name": "SURF - Lessive liquide, jasmin printanier",
-    "qty": "",
-    "price": 0.14,
-    "old": null,
-    "valid": "CHF 13.95¹"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "Végan - CUCINA",
-    "qty": "500 g",
-    "price": 0.3,
-    "old": 1.49,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "GOURMET FINEST CUISINE - Riz long grain noir",
-    "qty": "500 g",
-    "price": 0.5,
-    "old": 2.49,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "GOURMET FINEST CUISINE - Riz long grain rouge",
-    "qty": "500 g",
-    "price": 0.5,
-    "old": 2.49,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "RED BULL - Sans sucre",
-    "qty": "1,5 l",
-    "price": 3.99,
-    "old": 5.99,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "RED BULL - Regular",
-    "qty": "1,5 l",
-    "price": 3.99,
-    "old": 5.99,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Viande et poisson",
-    "name": "GOURMET FINEST CUISINE - Thon, à l’huile de colza avec piment",
-    "qty": "104 g",
-    "price": 3.36,
-    "old": 3.49,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Fruits et légumes",
-    "name": "GOURMET FINEST CUISINE - Thon, à l’huile de colza avec poivre noir et citron",
-    "qty": "104 g",
-    "price": 3.36,
-    "old": 3.49,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Viande et poisson",
-    "name": "GOURMET FINEST CUISINE - Thon, à l’huile de colza",
-    "qty": "104 g",
-    "price": 3.36,
-    "old": 3.49,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "Végan - MOSER ROTH",
-    "qty": "125 g",
-    "price": 1.59,
-    "old": 1.99,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Hygiène et maison",
-    "name": "SIGNAL - Dentifrice",
-    "qty": "400 ml",
-    "price": 1.75,
-    "old": 6.99,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "SIGNAL - Brosses à dents, medium",
-    "qty": "4 Pièce",
-    "price": 1.5,
-    "old": 5.99,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "GOURMET FINEST CUISINE - Cantuccini, pistache",
-    "qty": "",
-    "price": 2.79,
-    "old": null,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Fruits et légumes",
-    "name": "GOURMET FINEST CUISINE - Cantuccini, chocolat et orange",
-    "qty": "",
-    "price": 2.79,
-    "old": null,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Fruits et légumes",
-    "name": "GOURMET FINEST CUISINE - Crème de raifort, pomme",
-    "qty": "135 g",
-    "price": 1.1,
-    "old": 1.49,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Fruits et légumes",
-    "name": "GOURMET FINEST CUISINE - Crème de raifort, orange",
-    "qty": "135 g",
-    "price": 1.1,
-    "old": 1.49,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Produits laitiers",
-    "name": "GOURMET FINEST CUISINE - Crème de raifort, canneberges",
-    "qty": "135 g",
-    "price": 1.1,
-    "old": 1.49,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Fruits et légumes",
-    "name": "CUCINA NOBILE - Antipasti di mare, salade de fruits de mer",
-    "qty": "190 g",
-    "price": 1.57,
-    "old": 2.99,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Fruits et légumes",
-    "name": "CUCINA NOBILE - Antipasti di mare, fruits de mer/légumes",
-    "qty": "190 g",
-    "price": 1.57,
-    "old": 2.99,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "CUCINA NOBILE - Antipasti di mare, calamar géant",
-    "qty": "190 g",
-    "price": 1.57,
-    "old": 2.99,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "MARS - Mini Mars",
-    "qty": "333 g",
-    "price": 1.29,
-    "old": 4.29,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "MARS - Mini Twix",
-    "qty": "333 g",
-    "price": 1.29,
-    "old": 4.29,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "MARS - Mini Snickers",
-    "qty": "333 g",
-    "price": 1.29,
-    "old": 4.29,
-    "valid": "Disponible depuis 30.11.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Surgelés",
-    "name": "Au rayon surgelés - BUITONI",
-    "qty": "720 g",
-    "price": 9.89,
-    "old": null,
-    "valid": "(CHF 13.74/1 kg)"
-  },
-  {
-    "store": "aldi",
     "cat": "Boissons et vins",
     "name": "FERRERO - Rocher boîte cadeau diamant",
     "qty": "300 g",
     "price": 2.66,
     "old": 7.99,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -483,7 +15,7 @@
     "qty": "160 ml",
     "price": 4.99,
     "old": 7.99,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -492,7 +24,7 @@
     "qty": "750 ml",
     "price": 8.89,
     "old": null,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -501,7 +33,7 @@
     "qty": "750 ml",
     "price": 6.65,
     "old": null,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -519,7 +51,7 @@
     "qty": "",
     "price": 7.99,
     "old": null,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -528,7 +60,7 @@
     "qty": "750 ml",
     "price": 7.99,
     "old": null,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -537,7 +69,7 @@
     "qty": "750 ml",
     "price": 6.65,
     "old": null,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -555,7 +87,7 @@
     "qty": "300 g",
     "price": 1.6,
     "old": 4.79,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -582,7 +114,7 @@
     "qty": "330 ml",
     "price": 3.0,
     "old": null,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -591,7 +123,7 @@
     "qty": "460 g",
     "price": 1.63,
     "old": 7.49,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -609,7 +141,7 @@
     "qty": "1,5 l",
     "price": 0.93,
     "old": 1.39,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -618,7 +150,7 @@
     "qty": "1,5 l",
     "price": 1.23,
     "old": 1.85,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -627,7 +159,7 @@
     "qty": "500 ml",
     "price": 0.4,
     "old": 1.99,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -645,7 +177,7 @@
     "qty": "9,6 g",
     "price": 3.22,
     "old": null,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -654,12 +186,12 @@
     "qty": "150 g",
     "price": 1.86,
     "old": 2.79,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
-    "cat": "Épicerie",
-    "name": "Spécialités indiennes",
+    "cat": "Surgelés",
+    "name": "Au rayon surgelés - Spécialités indiennes",
     "qty": "510 g",
     "price": 5.99,
     "old": null,
@@ -672,7 +204,7 @@
     "qty": "15 g",
     "price": 1.93,
     "old": 2.89,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -681,7 +213,7 @@
     "qty": "",
     "price": 8.99,
     "old": null,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -690,7 +222,7 @@
     "qty": "",
     "price": 8.99,
     "old": null,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -699,7 +231,7 @@
     "qty": "2 l",
     "price": 0.78,
     "old": 1.55,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -708,7 +240,7 @@
     "qty": "500 g",
     "price": 0.46,
     "old": 2.29,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -717,7 +249,7 @@
     "qty": "330 ml",
     "price": 0.27,
     "old": 0.89,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -726,7 +258,7 @@
     "qty": "330 ml",
     "price": 0.27,
     "old": 0.89,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -735,7 +267,7 @@
     "qty": "330 ml",
     "price": 0.27,
     "old": 0.89,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -744,7 +276,7 @@
     "qty": "330 ml",
     "price": 0.27,
     "old": 0.89,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -762,7 +294,7 @@
     "qty": "",
     "price": 1.49,
     "old": null,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -771,7 +303,7 @@
     "qty": "",
     "price": 1.49,
     "old": null,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -780,7 +312,7 @@
     "qty": "",
     "price": 1.49,
     "old": null,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -789,7 +321,7 @@
     "qty": "",
     "price": 1.49,
     "old": null,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -798,7 +330,7 @@
     "qty": "2 l",
     "price": 0.78,
     "old": 1.55,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -807,7 +339,7 @@
     "qty": "280 g",
     "price": 1.35,
     "old": 3.79,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -816,7 +348,7 @@
     "qty": "280 g",
     "price": 1.35,
     "old": 3.79,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -825,7 +357,7 @@
     "qty": "900 g",
     "price": 6.1,
     "old": null,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -834,7 +366,7 @@
     "qty": "900 g",
     "price": 6.1,
     "old": null,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -843,7 +375,7 @@
     "qty": "900 g",
     "price": 6.1,
     "old": null,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -852,7 +384,7 @@
     "qty": "",
     "price": 8.49,
     "old": null,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -861,7 +393,7 @@
     "qty": "",
     "price": 1.99,
     "old": null,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -870,7 +402,7 @@
     "qty": "",
     "price": 6.99,
     "old": null,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -879,7 +411,7 @@
     "qty": "",
     "price": 9.49,
     "old": null,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -888,7 +420,7 @@
     "qty": "140 g",
     "price": 1.78,
     "old": 2.49,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -897,7 +429,7 @@
     "qty": "140 g",
     "price": 1.78,
     "old": 2.49,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -906,7 +438,7 @@
     "qty": "100 Pièce",
     "price": 0.05,
     "old": 4.99,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -915,7 +447,7 @@
     "qty": "150 g",
     "price": 1.19,
     "old": 1.79,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
   },
   {
     "store": "aldi",
@@ -924,6 +456,456 @@
     "qty": "150 g",
     "price": 1.19,
     "old": 1.79,
-    "valid": "Disponible à partir du 07.12.2026"
+    "valid": "Disponible depuis 07.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Hygiène et maison",
+    "name": "HERBAL ESSENCES - Shampoing ou après-shampoing",
+    "qty": "350 ml",
+    "price": 1.0,
+    "old": 3.49,
+    "valid": "Disponible depuis 07.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Fruits et légumes",
+    "name": "FRUCHTBAR - BIO Mix croustillant de sils, mini-pains de sils",
+    "qty": "90 g",
+    "price": 2.21,
+    "old": null,
+    "valid": "Disponible depuis 07.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "STORCK - Grande sélection de chocolats Merci",
+    "qty": "400 g",
+    "price": 2.25,
+    "old": 8.99,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "GOURMET FINEST CUISINE - Pâte en bocal",
+    "qty": "500 g",
+    "price": 1.0,
+    "old": 4.99,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Boissons et vins",
+    "name": "GOURMET FINEST CUISINE - Gâteau de Noël Chinois",
+    "qty": "550 g",
+    "price": 5.99,
+    "old": null,
+    "valid": "(CHF 10.89/1 kg)"
+  },
+  {
+    "store": "aldi",
+    "cat": "Boissons et vins",
+    "name": "SAN PELLEGRINO - Eau minérale naturelle, gazeuse",
+    "qty": "500 ml",
+    "price": 0.2,
+    "old": 0.99,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "LE GUSTO - Spätzle souabes",
+    "qty": "500 g",
+    "price": 0.4,
+    "old": 1.99,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Surgelés",
+    "name": "Au rayon surgelés - FINDUS",
+    "qty": "750 g",
+    "price": 6.39,
+    "old": null,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Surgelés",
+    "name": "Au rayon surgelés - FINDUS",
+    "qty": "600 g",
+    "price": 4.83,
+    "old": 5.79,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "VITTEL",
+    "qty": "1,5 l",
+    "price": 0.33,
+    "old": 0.5,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Surgelés",
+    "name": "Au rayon surgelés - GOURMET FINEST CUISINE",
+    "qty": "800 g",
+    "price": 8.99,
+    "old": null,
+    "valid": "(CHF 11.24/1 kg)"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "GOURMET FINEST CUISINE - Châtaignes en sachet, cuites",
+    "qty": "200 g",
+    "price": 1.0,
+    "old": 1.99,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Boissons et vins",
+    "name": "BONNE MAMAN - Coffret cadeau de confitures",
+    "qty": "250 g",
+    "price": 2.4,
+    "old": 5.99,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "HEINZ - Ketchup, zéro",
+    "qty": "400 ml",
+    "price": 0.87,
+    "old": 3.49,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Boissons et vins",
+    "name": "FELDSCHLÖSSCHEN - Bière, originale",
+    "qty": "12 l",
+    "price": 2.3,
+    "old": null,
+    "valid": "CHF 27.59¹"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "TOBLERONE - TOBLERONE",
+    "qty": "340 g",
+    "price": 2.06,
+    "old": 6.99,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Surgelés",
+    "name": "Au rayon surgelés - GOURMET FINEST CUISINE",
+    "qty": "600 g",
+    "price": 8.32,
+    "old": null,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Hygiène et maison",
+    "name": "SURF - Lessive liquide",
+    "qty": "",
+    "price": 0.15,
+    "old": null,
+    "valid": "CHF 14.99¹"
+  },
+  {
+    "store": "aldi",
+    "cat": "Surgelés",
+    "name": "Au rayon surgelés - GOLDEN SEAFOOD",
+    "qty": "540 g",
+    "price": 5.99,
+    "old": null,
+    "valid": "(CHF 11.09/1 kg)"
+  },
+  {
+    "store": "aldi",
+    "cat": "Boissons et vins",
+    "name": "BARISSIMO - Café en grains Crema",
+    "qty": "",
+    "price": 5.99,
+    "old": null,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Produits laitiers",
+    "name": "Œufs de cuisine, 24 pièces, importés, XXL",
+    "qty": "24 Pièce",
+    "price": 0.29,
+    "old": 6.99,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "DECO CRAFT - Non-tissé polyvalent",
+    "qty": "",
+    "price": 7.99,
+    "old": null,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Boissons et vins",
+    "name": "DECO CRAFT - Set de pinceaux Soft-Touch",
+    "qty": "",
+    "price": 2.99,
+    "old": null,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "DECO CRAFT - Set pour peinture et application, 8 pièces",
+    "qty": "",
+    "price": 4.99,
+    "old": null,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "DECO CRAFT - Set de films de protection, 6 pièces",
+    "qty": "",
+    "price": 3.99,
+    "old": null,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "CHIRAT - Pots de cornichons",
+    "qty": "460 g",
+    "price": 1.45,
+    "old": 6.69,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Fruits et légumes",
+    "name": "CHIRAT - Pots de petits oignons blancs",
+    "qty": "530 g",
+    "price": 6.19,
+    "old": null,
+    "valid": "(CHF 11.68/1 kg)"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "CHIRAT - Petits épis de maïs",
+    "qty": "250 g",
+    "price": 3.16,
+    "old": 7.89,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Fruits et légumes",
+    "name": "CHIRAT - Oignons Borettane",
+    "qty": "240 g",
+    "price": 1.5,
+    "old": 3.59,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "FERRERO - Pyramide",
+    "qty": "75 g",
+    "price": 5.27,
+    "old": null,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "CORONA EXTRA - Corona Extra",
+    "qty": "5,94 l",
+    "price": 2.78,
+    "old": null,
+    "valid": "CHF 16.49¹"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "Au rayon frais - LE PATRON",
+    "qty": "300 g",
+    "price": 8.99,
+    "old": null,
+    "valid": "(CHF 14.98/500 g)"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "Au rayon frais - LEISI",
+    "qty": "550 g",
+    "price": 7.25,
+    "old": null,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "Végan - GOURMET FINEST CUISINE",
+    "qty": "500 g",
+    "price": 0.4,
+    "old": 1.99,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "GOURMET FINEST CUISINE - Pâtes premium lnées, coquilles",
+    "qty": "500 g",
+    "price": 0.4,
+    "old": 1.99,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "GOURMET FINEST CUISINE - Pâtes premium lnées, farfalle",
+    "qty": "500 g",
+    "price": 0.4,
+    "old": 1.99,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "GOURMET FINEST CUISINE - Pâtes premium lnées, «Täschle»",
+    "qty": "500 g",
+    "price": 0.4,
+    "old": 1.99,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "Au rayon frais - GOURMET FINEST CUISINE",
+    "qty": "",
+    "price": 3.99,
+    "old": null,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Viande et poisson",
+    "name": "GOURMET FINEST CUISINE - Spécialités de choux, choucroute au lard",
+    "qty": "400 g",
+    "price": 0.5,
+    "old": 1.99,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Fruits et légumes",
+    "name": "GOURMET FINEST CUISINE - Spécialités de chou, chou rouge aux pommes et aux marrons",
+    "qty": "400 g",
+    "price": 0.5,
+    "old": 1.99,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Fruits et légumes",
+    "name": "GOURMET FINEST CUISINE - Oignons Borettane, aceto balsco",
+    "qty": "170 g",
+    "price": 1.11,
+    "old": 1.89,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Fruits et légumes",
+    "name": "GOURMET FINEST CUISINE - Oignons Borettane, vinaigre de vin rouge",
+    "qty": "170 g",
+    "price": 1.11,
+    "old": 1.89,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Fruits et légumes",
+    "name": "GOURMET FINEST CUISINE - Oignons Borettane, vinaigre de vin blanc",
+    "qty": "170 g",
+    "price": 1.11,
+    "old": 1.89,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Boissons et vins",
+    "name": "COCA-COLA - Classic",
+    "qty": "150 ml",
+    "price": 3.67,
+    "old": null,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Boissons et vins",
+    "name": "COCA-COLA - Zero",
+    "qty": "150 ml",
+    "price": 3.67,
+    "old": null,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Surgelés",
+    "name": "GOURMET FINEST CUISINE - Mélange d’épices, mélange pour frites",
+    "qty": "90 g",
+    "price": 0.33,
+    "old": 2.99,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Fruits et légumes",
+    "name": "GOURMET FINEST CUISINE - Mélange d’épices, mélange pour les légumes",
+    "qty": "60 g",
+    "price": 0.5,
+    "old": 2.99,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Surgelés",
+    "name": "Au rayon surgelés - GOURMET FINEST CUISINE",
+    "qty": "400 ml",
+    "price": 0.67,
+    "old": 2.69,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "ASIA GREEN GARDEN - Nouilles de riz, larges",
+    "qty": "250 g",
+    "price": 0.4,
+    "old": 0.99,
+    "valid": "Disponible à partir du 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "COMFORT - Adoucissant",
+    "qty": "",
+    "price": 0.07,
+    "old": null,
+    "valid": "CHF 11.89¹"
   }
 ]

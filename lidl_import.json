@@ -1,605 +1,308 @@
 [
   {
     "store": "lidl",
-    "cat": "Boulangerie",
-    "name": "Cœurs de pain d’épices fourrés pour 2.45 CHF - FAVORINA",
+    "cat": "Bazar et loisirs",
+    "name": "Veste de ski pour 29.9 - CRIVIT",
     "qty": "",
-    "price": 2.45,
-    "old": 2.89,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Boulangerie",
-    "name": "Cœurs de pain d’épices fourrés pour 2.02 - FAVORINA",
-    "qty": "",
-    "price": 2.02,
-    "old": 2.89,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Boules croustillantes fourrées pour 1.69 CHF - FAVORINA",
-    "qty": "",
-    "price": 1.69,
-    "old": 1.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Boules croustillantes fourrées pour 1.39 - FAVORINA",
-    "qty": "",
-    "price": 1.39,
-    "old": 1.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Sucettes au chocolat de Noël pour 1.69 CHF - FAVORINA",
-    "qty": "",
-    "price": 1.69,
-    "old": 1.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Sucettes au chocolat de Noël pour 1.39 - FAVORINA",
-    "qty": "",
-    "price": 1.39,
-    "old": 1.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Cannes en sucre d’orge pour 0.84 CHF - FAVORINA",
-    "qty": "",
-    "price": 3.12,
-    "old": 9.12,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Cannes en sucre d’orge pour 0.69 - FAVORINA",
-    "qty": "",
-    "price": 3.12,
-    "old": 9.12,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "FAVORINA - Pandoro",
-    "qty": "",
-    "price": 5.85,
-    "old": 6.89,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "FAVORINA - Pandoro",
-    "qty": "",
-    "price": 4.82,
-    "old": 6.89,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Pandoro Classico pour 5.94 CHF - FAVORINA",
-    "qty": "",
-    "price": 5.94,
-    "old": 6.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Pandoro Classico pour 4.89 - FAVORINA",
-    "qty": "",
-    "price": 4.89,
-    "old": 6.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Boulangerie",
-    "name": "Bouchées au massepain pour 1.86 CHF - FAVORINA",
-    "qty": "",
-    "price": 1.86,
-    "old": 2.19,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Boulangerie",
-    "name": "Bouchées au massepain pour 1.53 - FAVORINA",
-    "qty": "",
-    "price": 1.53,
-    "old": 2.19,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Boulangerie",
-    "name": "Stollen avec massepain pour 3.81 CHF - FAVORINA",
-    "qty": "",
-    "price": 3.81,
-    "old": 4.49,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Boulangerie",
-    "name": "Stollen avec massepain pour 3.14 - FAVORINA",
-    "qty": "",
-    "price": 3.14,
-    "old": 4.49,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Boulangerie",
-    "name": "Pain d’épices pour 1.35 CHF - FAVORINA",
-    "qty": "",
-    "price": 1.35,
-    "old": 1.59,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Boulangerie",
-    "name": "FAVORINA - Pain d’épices",
-    "qty": "",
-    "price": 1.11,
-    "old": 1.59,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Marrons glacés pour 4.24 CHF - FAVORINA",
-    "qty": "",
-    "price": 4.24,
-    "old": 4.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "FAVORINA - Marrons glacés",
-    "qty": "",
-    "price": 3.49,
-    "old": 4.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Boulangerie",
-    "name": "Pain d’épices pour 3.3 CHF - FAVORINA",
-    "qty": "",
-    "price": 3.3,
-    "old": 3.89,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Boulangerie",
-    "name": "FAVORINA - Pain d’épices",
-    "qty": "",
-    "price": 2.72,
-    "old": 3.89,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Boulangerie",
-    "name": "Palets au massepain pour 4.24 CHF - FAVORINA",
-    "qty": "",
-    "price": 4.24,
-    "old": 4.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Boulangerie",
-    "name": "Palets au massepain pour 3.49 - FAVORINA",
-    "qty": "",
-    "price": 3.49,
-    "old": 4.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Confiseries au Stollen pour 2.88 CHF - FAVORINA",
-    "qty": "",
-    "price": 2.88,
-    "old": 3.39,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Confiseries au Stollen pour 2.37 - FAVORINA",
-    "qty": "",
-    "price": 2.37,
-    "old": 3.39,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Boulangerie",
-    "name": "Pain au massepain pour 2.25 CHF - FAVORINA",
-    "qty": "",
-    "price": 2.25,
-    "old": 2.65,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Boulangerie",
-    "name": "Pain au massepain pour 1.85 - FAVORINA",
-    "qty": "",
-    "price": 1.85,
-    "old": 2.65,
+    "price": 29.9,
+    "old": 34.9,
     "valid": ""
   },
   {
     "store": "lidl",
     "cat": "Bazar et loisirs",
-    "name": "Jouet en bois pour 6.79 CHF - FAVORINA",
+    "name": "Veste de hors piste pour 29.9 - CRIVIT",
     "qty": "",
-    "price": 6.79,
+    "price": 29.9,
+    "old": 34.9,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Bazar et loisirs",
+    "name": "Gilet de ski pour 19.9 - CRIVIT",
+    "qty": "",
+    "price": 19.9,
+    "old": 24.9,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Bazar et loisirs",
+    "name": "Veste polaire pour 7.99 CHF - CRIVIT",
+    "qty": "",
+    "price": 7.12,
     "old": 7.99,
     "valid": ""
   },
   {
     "store": "lidl",
     "cat": "Bazar et loisirs",
-    "name": "FAVORINA - Jouet en bois",
-    "qty": "",
-    "price": 5.59,
-    "old": 7.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Boulangerie",
-    "name": "Coeurs en pain d’épices fourrés pour 2.45 CHF - FAVORINA",
-    "qty": "",
-    "price": 2.45,
-    "old": 2.89,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Boulangerie",
-    "name": "Coeurs en pain d’épices fourrés pour 2.02 - FAVORINA",
-    "qty": "",
-    "price": 2.02,
-    "old": 2.89,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Pandoro/panettone classico pour 4.24 CHF - FAVORINA",
-    "qty": "",
-    "price": 4.24,
-    "old": 4.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Pandoro/panettone classico pour 3.49 - FAVORINA",
-    "qty": "",
-    "price": 3.49,
-    "old": 4.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Gaufrettes de Noël pour 1.69 CHF - FAVORINA",
-    "qty": "",
-    "price": 1.69,
-    "old": 1.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Gaufrettes de Noël pour 1.39 - FAVORINA",
-    "qty": "",
-    "price": 1.39,
-    "old": 1.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "FAVORINA - Panettone",
-    "qty": "",
-    "price": 5.85,
-    "old": 6.89,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "FAVORINA - Panettone",
-    "qty": "",
-    "price": 4.82,
-    "old": 6.89,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Boulangerie",
-    "name": "Mini pains d’épices pour 3.13 CHF - FAVORINA",
-    "qty": "",
-    "price": 3.13,
-    "old": 3.69,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Boulangerie",
-    "name": "Mini pains d’épices pour 2.58 - FAVORINA",
-    "qty": "",
-    "price": 2.58,
-    "old": 3.69,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Panettone mini pour 1.4 CHF - FAVORINA",
-    "qty": "",
-    "price": 1.4,
-    "old": 1.65,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "FAVORINA - Panettone mini",
-    "qty": "",
-    "price": 1.15,
-    "old": 1.65,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Mini Pandoro pour 1.26 CHF - FAVORINA",
-    "qty": "",
-    "price": 1.26,
-    "old": 1.49,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "FAVORINA - Mini Pandoro",
-    "qty": "",
-    "price": 1.04,
-    "old": 1.49,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Spéculoos aux amandes pour 2.37 CHF - FAVORINA",
-    "qty": "",
-    "price": 2.37,
-    "old": 2.79,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Spéculoos aux amandes pour 1.95 - FAVORINA",
-    "qty": "",
-    "price": 1.95,
-    "old": 2.79,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Boulangerie",
-    "name": "Stollen végan avec massepain pour 4.24 CHF - FAVORINA",
-    "qty": "",
-    "price": 4.24,
-    "old": 4.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Boulangerie",
-    "name": "Stollen végan avec massepain pour 3.49 - FAVORINA",
-    "qty": "",
-    "price": 3.49,
-    "old": 4.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Boules fourrées pour 1.69 CHF - FAVORINA",
-    "qty": "",
-    "price": 1.69,
-    "old": 1.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Boules fourrées pour 1.39 - FAVORINA",
-    "qty": "",
-    "price": 1.39,
-    "old": 1.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Mini Pandoro pour 1.18 CHF - FAVORINA",
-    "qty": "",
-    "price": 1.18,
-    "old": 1.39,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "FAVORINA - Mini Pandoro",
-    "qty": "",
-    "price": 0.97,
-    "old": 1.39,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Sachet du Père Noël garni en jute pour 7.99 CHF - Sachet du Père Noël garni en jute",
-    "qty": "",
-    "price": 3.12,
-    "old": 7.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Farine blanche pour 6.9 CHF - QUALITÉ SUISSE",
-    "qty": "",
-    "price": 3.12,
-    "old": 6.9,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Viande et poisson",
-    "name": "Fondue chinoise de bœuf XXL pour 23.89 - DELUXE",
-    "qty": "",
-    "price": 23.89,
-    "old": 29.89,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Viande et poisson",
-    "name": "Fondue chinoise de dinde pour 8.99 - DELUXE",
-    "qty": "",
-    "price": 8.99,
-    "old": 13.89,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Viande et poisson",
-    "name": "Fondue chinoise de porc pour 9.79 - DELUXE",
-    "qty": "",
-    "price": 9.79,
-    "old": 14.89,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Boissons et vins",
-    "name": "Boisson rafraîchissante pour 0.19 - FREEWAY",
+    "name": "Pull fonctionnel pour 9.99 CHF - CRIVIT",
     "qty": "",
     "price": 7.12,
-    "old": 9.12,
+    "old": 9.99,
     "valid": ""
   },
   {
     "store": "lidl",
-    "cat": "Produits laitiers",
-    "name": "LE BEURRE - Multipack",
-    "qty": "1 kg",
-    "price": 7.12,
-    "old": 11.89,
+    "cat": "Bazar et loisirs",
+    "name": "Pull fonctionnel pour 6.99 CHF - CRIVIT",
+    "qty": "",
+    "price": 6.99,
+    "old": 7.99,
     "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Viande et poisson",
-    "name": "Fondue chinoise de dinde pour 8.89 CHF - DELUXE",
-    "qty": "",
-    "price": 8.89,
-    "old": 13.89,
-    "valid": "10.12. - 12.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Huile d’olive vierge extra pour 9.89 - MONINI",
-    "qty": "",
-    "price": 9.89,
-    "old": 15.99,
-    "valid": "10.12. - 12.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Boissons et vins",
-    "name": "COCA COLA - Original/zéro",
-    "qty": "",
-    "price": 7.19,
-    "old": 12.39,
-    "valid": "14.12. - 16.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Toblerone",
-    "qty": "",
-    "price": 1.39,
-    "old": 3.29,
-    "valid": "14.12. - 16.12."
   },
   {
     "store": "lidl",
     "cat": "Fruits et légumes",
-    "name": "Mélange de fruits à coque pour 1.95 CHF - ALESTO",
+    "name": "Maillot de corps fonctionnel pour 9.99 - CRIVIT",
     "qty": "",
-    "price": 1.95,
-    "old": 2.99,
-    "valid": "17.12. - 19.12."
+    "price": 9.99,
+    "old": 12.99,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Bazar et loisirs",
+    "name": "Pantalon de ski en softshell pour 19.99 CHF - CRIVIT",
+    "qty": "",
+    "price": 7.12,
+    "old": 19.99,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Bazar et loisirs",
+    "name": "Caleçon long fonctionnel pour 7.99 - CRIVIT",
+    "qty": "",
+    "price": 7.99,
+    "old": 9.99,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Bazar et loisirs",
+    "name": "Pantalon de ski pour 19.9 - CRIVIT",
+    "qty": "",
+    "price": 19.9,
+    "old": 24.9,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Bazar et loisirs",
+    "name": "Cagoule premium pour 6.99 CHF - CRIVIT",
+    "qty": "",
+    "price": 6.99,
+    "old": 7.12,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Bazar et loisirs",
+    "name": "Lunettes de ski et de snowboard pour 7.99 - CRIVIT",
+    "qty": "",
+    "price": 7.99,
+    "old": 9.99,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Bazar et loisirs",
+    "name": "Lunettes de ski et de snowboard premium photochromiques pour 19.9 - CRIVIT",
+    "qty": "",
+    "price": 19.9,
+    "old": 24.9,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Bazar et loisirs",
+    "name": "Casque de ski et de snowboard premium photochromique pour 49.9 - CRIVIT",
+    "qty": "",
+    "price": 49.9,
+    "old": 59.9,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Bazar et loisirs",
+    "name": "Gants de ski pour 5.99 CHF - CRIVIT",
+    "qty": "",
+    "price": 5.99,
+    "old": 7.12,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Bazar et loisirs",
+    "name": "Accessoires d’hiver pour 4.99 CHF - CRIVIT",
+    "qty": "",
+    "price": 4.99,
+    "old": 6.99,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Bazar et loisirs",
+    "name": "Tour de cou multifonction pour 2.99 CHF - CRIVIT",
+    "qty": "",
+    "price": 2.99,
+    "old": 4.99,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Bazar et loisirs",
+    "name": "Mi-bas d’hiver premium fonctionnels pour 4.99 CHF - CRIVIT",
+    "qty": "",
+    "price": 4.99,
+    "old": 5.99,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Bazar et loisirs",
+    "name": "Raquettes pour 49.9 CHF - CRIVIT",
+    "qty": "",
+    "price": 49.9,
+    "old": 59.9,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Bazar et loisirs",
+    "name": "Bottes d’hiver pour 17.99 - CRIVIT",
+    "qty": "",
+    "price": 17.99,
+    "old": 19.99,
+    "valid": ""
   },
   {
     "store": "lidl",
     "cat": "Épicerie",
-    "name": "ALESTO - Noix",
+    "name": "Bob pour 34.9 - ALPENGAUDI",
     "qty": "",
-    "price": 1.75,
-    "old": 2.79,
-    "valid": "17.12. - 19.12."
+    "price": 34.9,
+    "old": 44.9,
+    "valid": ""
   },
   {
     "store": "lidl",
     "cat": "Épicerie",
-    "name": "LAY'S - Chips",
-    "qty": "",
-    "price": 1.39,
-    "old": 3.49,
-    "valid": "23.12. - 26.12."
+    "name": "HEAD - Sac à dos",
+    "qty": "39 x 27 x 9 cm",
+    "price": 7.12,
+    "old": 14.99,
+    "valid": ""
   },
   {
     "store": "lidl",
     "cat": "Épicerie",
-    "name": "Canneberges séchées pour 1.35 CHF - ALESTO",
+    "name": "Parure de lit en flanelle fine, 3 pcs. pour 29.9 CHF - LIVARNO",
+    "qty": "240 x 240 + 2x 100 x 65 cm",
+    "price": 7.12,
+    "old": 29.9,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Drap-housse en flanelle fine pour 6.99 CHF - LIVARNO",
+    "qty": "90 – 100 x 200 cm",
+    "price": 6.99,
+    "old": 7.12,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Drap-housse en flanelle fine pour 7.99 CHF - LIVARNO",
+    "qty": "140 – 160 x 200 cm",
+    "price": 7.12,
+    "old": 7.99,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Drap-housse en flanelle fine pour 9.99 CHF - LIVARNO",
+    "qty": "180 – 200 x 200 cm",
+    "price": 7.12,
+    "old": 9.99,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Parure de lit (réversible) en flanelle fine, 2 pcs. pour 17.99 CHF - LIVARNO",
+    "qty": "160 x 210 + 100 x 65 cm",
+    "price": 7.12,
+    "old": 17.99,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Parure de lit (réversible) en flanelle fine, 3 pcs. pour 24.9 CHF - LIVARNO",
+    "qty": "240 x 240 + 2x 100 x 65 cm",
+    "price": 7.12,
+    "old": 24.9,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Bazar et loisirs",
+    "name": "Portant à vêtements pour 19.99 CHF - LIVARNO",
+    "qty": "83 x 98 – 167 x 43 cm",
+    "price": 7.12,
+    "old": 19.99,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "LIVARNO - Tapis",
     "qty": "",
-    "price": 1.35,
-    "old": 2.15,
-    "valid": "23.12. - 26.12."
+    "price": 7.12,
+    "old": 12.99,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Banquette avec rangement pour 29.9 CHF - LIVARNO",
+    "qty": "",
+    "price": 7.12,
+    "old": 29.9,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Station météo radio-pilotée pour 14.99 CHF - TRONIC",
+    "qty": "",
+    "price": 7.12,
+    "old": 14.99,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Corbeille à linge pour 4.99 CHF - Corbeille à linge",
+    "qty": "Volume: 37 l",
+    "price": 4.99,
+    "old": 7.12,
+    "valid": ""
+  },
+  {
+    "store": "lidl",
+    "cat": "Bazar et loisirs",
+    "name": "Lunettes de lecture pour 1.99 CHF - ESMARA",
+    "qty": "",
+    "price": 1.99,
+    "old": 7.12,
+    "valid": ""
   }
 ]

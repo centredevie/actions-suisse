@@ -1,308 +1,218 @@
 [
   {
     "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Veste de ski pour 29.9 - CRIVIT",
+    "cat": "Épicerie",
+    "name": "Tourne-disque en valise pour 49.9 - TRONIC",
     "qty": "",
-    "price": 29.9,
-    "old": 34.9,
-    "valid": ""
+    "price": 49.9,
+    "old": 59.9,
+    "valid": "14.12. - 19.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Console de jeu rétro pour 9.99 - MAD MONKEY",
+    "qty": "",
+    "price": 9.99,
+    "old": 12.99,
+    "valid": "14.12. - 19.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Ukulélé/flûte à bec soprano pour 14.99 CHF - Ukulélé/flûte à bec soprano",
+    "qty": "",
+    "price": 14.99,
+    "old": null,
+    "valid": "14.12. - 16.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Sable cinétique «Encas surprise» pour 4.99 CHF - KINETIC SAND",
+    "qty": "",
+    "price": 4.99,
+    "old": null,
+    "valid": "14.12. - 16.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Boissons et vins",
+    "name": "Synthétiseur PSR-F52 pour 69.9 CHF - YAMAHA",
+    "qty": "",
+    "price": 69.9,
+    "old": 79.9,
+    "valid": "14.12. - 16.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Instruments de musique pour 12.99 CHF - Instruments de musique",
+    "qty": "",
+    "price": 12.99,
+    "old": null,
+    "valid": "14.12. - 16.12."
   },
   {
     "store": "lidl",
     "cat": "Bazar et loisirs",
-    "name": "Veste de hors piste pour 29.9 - CRIVIT",
-    "qty": "",
-    "price": 29.9,
-    "old": 34.9,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Gilet de ski pour 19.9 - CRIVIT",
-    "qty": "",
-    "price": 19.9,
+    "name": "Cible en sisal avec fléchettes pour 19.99 CHF - CRIVIT",
+    "qty": "45,7 x 3,75 cm",
+    "price": 19.99,
     "old": 24.9,
-    "valid": ""
+    "valid": "14.12. - 16.12."
   },
   {
     "store": "lidl",
     "cat": "Bazar et loisirs",
-    "name": "Veste polaire pour 7.99 CHF - CRIVIT",
+    "name": "Cible de fléchettes électronique pour 24.9 - CRIVIT",
     "qty": "",
-    "price": 7.12,
-    "old": 7.99,
-    "valid": ""
+    "price": 24.9,
+    "old": 29.9,
+    "valid": "14.12. - 19.12."
   },
   {
     "store": "lidl",
     "cat": "Bazar et loisirs",
-    "name": "Pull fonctionnel pour 9.99 CHF - CRIVIT",
+    "name": "CRIVIT - Fléchettes",
     "qty": "",
-    "price": 7.12,
-    "old": 9.99,
-    "valid": ""
+    "price": 3.99,
+    "old": null,
+    "valid": "14.12. - 16.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Animal de sommeil pour 24.9 CHF - FISHER-PRICE",
+    "qty": "",
+    "price": 24.9,
+    "old": 29.9,
+    "valid": "14.12. - 16.12."
   },
   {
     "store": "lidl",
     "cat": "Bazar et loisirs",
-    "name": "Pull fonctionnel pour 6.99 CHF - CRIVIT",
+    "name": "Ballon de foot Air-Power pour 4.99 CHF - LUPILU",
     "qty": "",
-    "price": 6.99,
-    "old": 7.99,
-    "valid": ""
+    "price": 4.99,
+    "old": null,
+    "valid": "14.12. - 16.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Disponible dans différentes versions",
+    "qty": "",
+    "price": 4.99,
+    "old": null,
+    "valid": "14.12. - 16.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Dès 3-5 ans",
+    "qty": "",
+    "price": 4.99,
+    "old": null,
+    "valid": "14.12. - 16.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Dès 2 ans",
+    "qty": "",
+    "price": 4.99,
+    "old": null,
+    "valid": "14.12. - 16.12."
   },
   {
     "store": "lidl",
     "cat": "Fruits et légumes",
-    "name": "Maillot de corps fonctionnel pour 9.99 - CRIVIT",
-    "qty": "",
-    "price": 9.99,
-    "old": 12.99,
-    "valid": ""
+    "name": "Parure de lit en flanelle, 2 pcs. pour 24.9 CHF - TOM TAILOR",
+    "qty": "160 x 210 + 65 x 100 cm",
+    "price": 24.9,
+    "old": null,
+    "valid": "14.12. - 16.12."
   },
   {
     "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Pantalon de ski en softshell pour 19.99 CHF - CRIVIT",
-    "qty": "",
-    "price": 7.12,
+    "cat": "Fruits et légumes",
+    "name": "Parure de lit en flanelle, 3 pcs. pour 39.9 - TOM TAILOR",
+    "qty": "240 x 240 + 2x 65 x 100 cm",
+    "price": 39.9,
+    "old": 44.9,
+    "valid": "14.12. - 19.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Fruits et légumes",
+    "name": "TOM TAILOR - Plaid",
+    "qty": "150 x 200 cm",
+    "price": 14.99,
     "old": 19.99,
-    "valid": ""
+    "valid": "14.12. - 19.12."
   },
   {
     "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Caleçon long fonctionnel pour 7.99 - CRIVIT",
+    "cat": "Fruits et légumes",
+    "name": "Drap-housse pour 9.99 CHF - TOM TAILOR",
+    "qty": "90 – 100 x 200 x 25cm",
+    "price": 9.99,
+    "old": null,
+    "valid": "14.12. - 16.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Fruits et légumes",
+    "name": "Drap-housse pour 12.99 CHF - TOM TAILOR",
+    "qty": "140 – 160 x 200 x 25cm",
+    "price": 12.99,
+    "old": null,
+    "valid": "14.12. - 16.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Fruits et légumes",
+    "name": "Drap-housse pour 14.99 CHF - TOM TAILOR",
+    "qty": "180 – 200 x 200 x 25cm",
+    "price": 14.99,
+    "old": null,
+    "valid": "14.12. - 16.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Couette quatre saisons pour 39.9 CHF - EMMA",
     "qty": "",
-    "price": 7.99,
-    "old": 9.99,
-    "valid": ""
+    "price": 39.9,
+    "old": null,
+    "valid": "14.12. - 16.12."
   },
   {
     "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Pantalon de ski pour 19.9 - CRIVIT",
+    "cat": "Épicerie",
+    "name": "Oreiller cervical viscoélastique pour 24.9 CHF - EMMA",
+    "qty": "",
+    "price": 24.9,
+    "old": null,
+    "valid": "14.12. - 16.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Couette quatre saisons pour 19.9 - EMMA",
     "qty": "",
     "price": 19.9,
     "old": 24.9,
-    "valid": ""
+    "valid": "14.12. - 19.12."
   },
   {
     "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Cagoule premium pour 6.99 CHF - CRIVIT",
-    "qty": "",
-    "price": 6.99,
-    "old": 7.12,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Lunettes de ski et de snowboard pour 7.99 - CRIVIT",
-    "qty": "",
-    "price": 7.99,
-    "old": 9.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Lunettes de ski et de snowboard premium photochromiques pour 19.9 - CRIVIT",
-    "qty": "",
-    "price": 19.9,
-    "old": 24.9,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Casque de ski et de snowboard premium photochromique pour 49.9 - CRIVIT",
-    "qty": "",
-    "price": 49.9,
-    "old": 59.9,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Gants de ski pour 5.99 CHF - CRIVIT",
-    "qty": "",
-    "price": 5.99,
-    "old": 7.12,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Accessoires d’hiver pour 4.99 CHF - CRIVIT",
-    "qty": "",
-    "price": 4.99,
-    "old": 6.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Tour de cou multifonction pour 2.99 CHF - CRIVIT",
-    "qty": "",
-    "price": 2.99,
-    "old": 4.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Mi-bas d’hiver premium fonctionnels pour 4.99 CHF - CRIVIT",
-    "qty": "",
-    "price": 4.99,
-    "old": 5.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Raquettes pour 49.9 CHF - CRIVIT",
-    "qty": "",
-    "price": 49.9,
-    "old": 59.9,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Bottes d’hiver pour 17.99 - CRIVIT",
+    "cat": "Épicerie",
+    "name": "EMMA - Oreiller",
     "qty": "",
     "price": 17.99,
     "old": 19.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Bob pour 34.9 - ALPENGAUDI",
-    "qty": "",
-    "price": 34.9,
-    "old": 44.9,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "HEAD - Sac à dos",
-    "qty": "39 x 27 x 9 cm",
-    "price": 7.12,
-    "old": 14.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Parure de lit en flanelle fine, 3 pcs. pour 29.9 CHF - LIVARNO",
-    "qty": "240 x 240 + 2x 100 x 65 cm",
-    "price": 7.12,
-    "old": 29.9,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Drap-housse en flanelle fine pour 6.99 CHF - LIVARNO",
-    "qty": "90 – 100 x 200 cm",
-    "price": 6.99,
-    "old": 7.12,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Drap-housse en flanelle fine pour 7.99 CHF - LIVARNO",
-    "qty": "140 – 160 x 200 cm",
-    "price": 7.12,
-    "old": 7.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Drap-housse en flanelle fine pour 9.99 CHF - LIVARNO",
-    "qty": "180 – 200 x 200 cm",
-    "price": 7.12,
-    "old": 9.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Parure de lit (réversible) en flanelle fine, 2 pcs. pour 17.99 CHF - LIVARNO",
-    "qty": "160 x 210 + 100 x 65 cm",
-    "price": 7.12,
-    "old": 17.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Parure de lit (réversible) en flanelle fine, 3 pcs. pour 24.9 CHF - LIVARNO",
-    "qty": "240 x 240 + 2x 100 x 65 cm",
-    "price": 7.12,
-    "old": 24.9,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Portant à vêtements pour 19.99 CHF - LIVARNO",
-    "qty": "83 x 98 – 167 x 43 cm",
-    "price": 7.12,
-    "old": 19.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "LIVARNO - Tapis",
-    "qty": "",
-    "price": 7.12,
-    "old": 12.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Banquette avec rangement pour 29.9 CHF - LIVARNO",
-    "qty": "",
-    "price": 7.12,
-    "old": 29.9,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Station météo radio-pilotée pour 14.99 CHF - TRONIC",
-    "qty": "",
-    "price": 7.12,
-    "old": 14.99,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Corbeille à linge pour 4.99 CHF - Corbeille à linge",
-    "qty": "Volume: 37 l",
-    "price": 4.99,
-    "old": 7.12,
-    "valid": ""
-  },
-  {
-    "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Lunettes de lecture pour 1.99 CHF - ESMARA",
-    "qty": "",
-    "price": 1.99,
-    "old": 7.12,
-    "valid": ""
+    "valid": "14.12. - 19.12."
   }
 ]

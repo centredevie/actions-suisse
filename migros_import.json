@@ -110,6 +110,15 @@
  {
   "store": "migros",
   "cat": "Viande et poisson",
+  "name": "Migros Escalopes de poulet  pané",
+  "qty": "100 g",
+  "price": 1.55,
+  "old": 2.15,
+  "valid": "10.12–16.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
   "name": "Optigal Mini-filets de poulet Midi",
   "qty": "100 g",
   "price": 2.95,
@@ -232,15 +241,6 @@
   "price": 11.9,
   "old": 19.9,
   "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "M-Classic Filet de saumon sauvage avec peau",
-  "qty": "2  ×  150g",
-  "price": 9.95,
-  "old": 14.7,
-  "valid": "10.12–13.12"
  },
  {
   "store": "migros",
@@ -570,7 +570,7 @@
   "store": "migros",
   "cat": "Bazar et loisirs",
   "name": "Migros Essentials Gants pour femme, lot de 2 paires",
-  "qty": "Hit",
+  "qty": "1 pièce · Hit",
   "price": 9.95,
   "old": null,
   "valid": "12.11–06.01"
@@ -579,7 +579,7 @@
   "store": "migros",
   "cat": "Bazar et loisirs",
   "name": "Migros Essentials Set polaire pour homme",
-  "qty": "Hit",
+  "qty": "1 pièce · Hit",
   "price": 14.95,
   "old": null,
   "valid": "12.11–06.01"
@@ -588,7 +588,7 @@
   "store": "migros",
   "cat": "Bazar et loisirs",
   "name": "Migros Essentials Pyjama pour femme Bio Better Cotton",
-  "qty": "Hit",
+  "qty": "1 pièce · Hit",
   "price": 24.95,
   "old": null,
   "valid": "26.11–20.01"
@@ -597,7 +597,7 @@
   "store": "migros",
   "cat": "Bazar et loisirs",
   "name": "Migros Essentials Set polaire pour femme",
-  "qty": "Hit",
+  "qty": "1 pièce · Hit",
   "price": 14.95,
   "old": null,
   "valid": "12.11–06.01"
@@ -606,7 +606,7 @@
   "store": "migros",
   "cat": "Bazar et loisirs",
   "name": "Migros Essentials Pyjama pour homme Better Cotton",
-  "qty": "Hit",
+  "qty": "1 pièce · Hit",
   "price": 29.95,
   "old": null,
   "valid": "29.10–23.12"
@@ -615,7 +615,7 @@
   "store": "migros",
   "cat": "Bazar et loisirs",
   "name": "Sloggi Culottes Midi",
-  "qty": "Hit",
+  "qty": "1 pièce · Hit",
   "price": 25.9,
   "old": null,
   "valid": "12.11–06.01"
@@ -624,7 +624,7 @@
   "store": "migros",
   "cat": "Bazar et loisirs",
   "name": "Migros Essentials Pyjama pour homme Better Cotton",
-  "qty": "Hit",
+  "qty": "1 pièce · Hit",
   "price": 29.95,
   "old": null,
   "valid": "26.11–20.01"
@@ -633,7 +633,7 @@
   "store": "migros",
   "cat": "Bazar et loisirs",
   "name": "Migros Essentials Gants pour homme, lot de 2 paires",
-  "qty": "Hit",
+  "qty": "1 pièce · Hit",
   "price": 9.95,
   "old": null,
   "valid": "12.11–06.01"
@@ -642,7 +642,7 @@
   "store": "migros",
   "cat": "Épicerie",
   "name": "Migros Essentials Ensemble de pantoufles invités",
-  "qty": "Hit",
+  "qty": "1 pièce · Hit",
   "price": 14.95,
   "old": null,
   "valid": "26.11–20.01"

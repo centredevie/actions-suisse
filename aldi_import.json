@@ -389,24 +389,6 @@
   {
     "store": "aldi",
     "cat": "Surgelés",
-    "name": "GOURMET FINEST CUISINE - Mélange d’épices, mélange pour frites",
-    "qty": "90 g",
-    "price": 0.28,
-    "old": 2.49,
-    "valid": "Disponible depuis 14.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Fruits et légumes",
-    "name": "GOURMET FINEST CUISINE - Mélange d’épices, mélange pour les légumes",
-    "qty": "60 g",
-    "price": 0.42,
-    "old": 2.49,
-    "valid": "Disponible depuis 14.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Surgelés",
     "name": "Au rayon surgelés - GOURMET FINEST CUISINE",
     "qty": "400 ml",
     "price": 0.67,
@@ -430,6 +412,24 @@
     "price": 0.07,
     "old": null,
     "valid": "CHF 11.89¹"
+  },
+  {
+    "store": "aldi",
+    "cat": "Fruits et légumes",
+    "name": "GOURMET FINEST CUISINE - Fruits au chocolat, abricot",
+    "qty": "150 g",
+    "price": 1.99,
+    "old": 2.99,
+    "valid": "Disponible depuis 14.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Fruits et légumes",
+    "name": "GOURMET FINEST CUISINE - Fruits au chocolat, ananas",
+    "qty": "150 g",
+    "price": 1.99,
+    "old": 2.99,
+    "valid": "Disponible depuis 14.12.2026"
   },
   {
     "store": "aldi",

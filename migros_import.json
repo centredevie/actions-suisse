@@ -2,128 +2,119 @@
  {
   "store": "migros",
   "cat": "Fruits et légumes",
-  "name": "Zespri Kiwis dorés",
-  "qty": "3 pièce",
-  "price": 1.95,
-  "old": 2.55,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Fruits et légumes",
-  "name": "Migros Chou-fleur et brocoli",
-  "qty": "2 pièces",
-  "price": 2.8,
-  "old": 3.75,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Fruits et légumes",
-  "name": "Migros Oranges blondes",
-  "qty": "2kg",
-  "price": 2.2,
-  "old": 2.8,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Fruits et légumes",
-  "name": "Migros Tomates en grappe",
-  "qty": "1 kg",
-  "price": 2.5,
-  "old": 2.95,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Fruits et légumes",
-  "name": "Migros Patates douces",
-  "qty": "1 kg",
-  "price": 1.44,
-  "old": 1.8,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Fruits et légumes",
-  "name": "Migros Kakis",
-  "qty": "1 kg",
-  "price": 2.2,
-  "old": 3,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Fruits et légumes",
-  "name": "Pommes Bio, Braeburn",
-  "qty": "1 kg",
-  "price": 4.5,
-  "old": 6.3,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Fruits et légumes",
-  "name": "Rampon XL",
-  "qty": "180 g · Hit",
-  "price": 3.95,
-  "old": null,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Fruits et légumes",
-  "name": "Extra Clémentines",
-  "qty": "1.5kg",
-  "price": 4.95,
-  "old": 5.95,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "Migros Crevettes crue, décortiquées",
-  "qty": "450 g",
-  "price": 10.95,
-  "old": 14.85,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "Steak de bœuf",
-  "qty": "100 g",
-  "price": 3.75,
-  "old": 5.4,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "Jambon cru des Grisons Surchoix",
-  "qty": "150 g",
-  "price": 7.95,
-  "old": 11.93,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "Migros Escalopes de poulet  pané",
-  "qty": "100 g",
-  "price": 1.55,
-  "old": 2.15,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "Optigal Mini-filets de poulet Midi",
-  "qty": "100 g",
+  "name": "Laitue XL",
+  "qty": "350 g · Hit",
   "price": 2.95,
-  "old": 3.6,
-  "valid": "10.12–16.12"
+  "old": null,
+  "valid": "17.12–24.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Fruits et légumes",
+  "name": "Extra Clémentines avec feuille",
+  "qty": "2kg",
+  "price": 4.95,
+  "old": 7.9,
+  "valid": "17.12–24.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Fruits et légumes",
+  "name": "Migros Litchis",
+  "qty": "500 g",
+  "price": 3.3,
+  "old": 4.5,
+  "valid": "17.12–24.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Fruits et légumes",
+  "name": "Migros Fenouil",
+  "qty": "1 kg",
+  "price": 1.7,
+  "old": 2,
+  "valid": "17.12–24.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Fruits et légumes",
+  "name": "Tomates dattes Bio",
+  "qty": "500 g",
+  "price": 2.9,
+  "old": 4.15,
+  "valid": "17.12–24.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Fruits et légumes",
+  "name": "Concombres Bio",
+  "qty": "1 pièce",
+  "price": 1.2,
+  "old": 1.5,
+  "valid": "17.12–24.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Fruits et légumes",
+  "name": "Migros Courge Butternut",
+  "qty": "1 kg",
+  "price": 2.2,
+  "old": 2.85,
+  "valid": "17.12–24.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
+  "name": "Spécialité Suisse Assiette des Grisons mélange",
+  "qty": "100 g",
+  "price": 4.95,
+  "old": 6.2,
+  "valid": "17.12–31.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
+  "name": "Rapelli Pâté des fêtes",
+  "qty": "500 g",
+  "price": 12.95,
+  "old": 19.9,
+  "valid": "17.12–31.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
+  "name": "Migros Boulettes de viande",
+  "qty": "400 g",
+  "price": 6.95,
+  "old": 8.7,
+  "valid": "17.12–24.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
+  "name": "Migros Saumon sockeye Alaska",
+  "qty": "280 g",
+  "price": 8.8,
+  "old": 12.6,
+  "valid": "17.12–24.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
+  "name": "Migros Crevettes entières et cuites",
+  "qty": "500 g",
+  "price": 8.95,
+  "old": 11.9,
+  "valid": "17.12–24.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
+  "name": "Migros Filet de bœuf",
+  "qty": "100 g",
+  "price": 4.8,
+  "old": 6.9,
+  "valid": "17.12–31.12"
  },
  {
   "store": "migros",
@@ -137,29 +128,38 @@
  {
   "store": "migros",
   "cat": "Viande et poisson",
+  "name": "Migros Suprême de cabillaud",
+  "qty": "450 g",
+  "price": 14.95,
+  "old": 26.75,
+  "valid": "17.12–24.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
+  "name": "Jambon",
+  "qty": "2  ×  160g",
+  "price": 5.95,
+  "old": 7.6,
+  "valid": "17.12–31.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
+  "name": "Citterio Salami milano",
+  "qty": "100 g",
+  "price": 3.85,
+  "old": 4.85,
+  "valid": "17.12–31.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
   "name": "Noix de jambon Quick fumé, cuit",
   "qty": "100 g",
   "price": 1.95,
   "old": 2.95,
   "valid": "29.10–30.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "Migros Rumsteck",
-  "qty": "100 g",
-  "price": 4.7,
-  "old": 5.9,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "Spécialité Suisse Jambon braisé",
-  "qty": "2  ×  120g",
-  "price": 6.95,
-  "old": 9,
-  "valid": "10.12–16.12"
  },
  {
   "store": "migros",
@@ -182,11 +182,38 @@
  {
   "store": "migros",
   "cat": "Viande et poisson",
+  "name": "Rapelli Terrines aux morilles",
+  "qty": "2  ×  130g",
+  "price": 6.9,
+  "old": 9.9,
+  "valid": "17.12–31.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
+  "name": "Optigal Escalopes de poulet 2 pièces",
+  "qty": "2 pièces",
+  "price": 2.8,
+  "old": 3.3,
+  "valid": "17.12–31.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
   "name": "M-Classic Jambon roulé Quick",
   "qty": "100 g",
   "price": 1.6,
   "old": 2.4,
   "valid": "29.10–30.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
+  "name": "Filet de porc ",
+  "qty": "100 g",
+  "price": 1.9,
+  "old": 2.75,
+  "valid": "17.12–23.12"
  },
  {
   "store": "migros",
@@ -200,56 +227,56 @@
  {
   "store": "migros",
   "cat": "Viande et poisson",
-  "name": "Viande de bœuf hachée Bio",
-  "qty": "100 g",
-  "price": 2.4,
-  "old": 3.05,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "Émincé de bœuf",
-  "qty": "100 g",
-  "price": 3.35,
-  "old": 4.2,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "Optigal Poulet entier",
-  "qty": "le kg",
-  "price": 6.95,
-  "old": 9.95,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "Cou de porc",
-  "qty": "100 g",
-  "price": 1.2,
-  "old": 2.25,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "Migros Filet de dos de saumon fumé",
+  "name": "Migros Saumon fumé",
   "qty": "300 g",
-  "price": 11.9,
-  "old": 19.9,
-  "valid": "10.12–16.12"
+  "price": 8.95,
+  "old": 13.5,
+  "valid": "17.12–24.12"
  },
  {
   "store": "migros",
   "cat": "Viande et poisson",
-  "name": "Spécialité Suisse Saucisses à rôtir de veau IGP",
-  "qty": "260 g",
-  "price": 2.95,
-  "old": 3.6,
-  "valid": "10.12–16.12"
+  "name": "Huîtres sans couteau  12 pièces",
+  "qty": "1kg",
+  "price": 9.95,
+  "old": 19.9,
+  "valid": "17.12–24.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
+  "name": "Migros Viande hachée de bœuf",
+  "qty": "700 g · Hit",
+  "price": 9.75,
+  "old": null,
+  "valid": "17.12–31.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
+  "name": "Lard à griller",
+  "qty": "100 g",
+  "price": 1.8,
+  "old": 2.35,
+  "valid": "17.12–24.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
+  "name": "Filet mignon de porc",
+  "qty": "100 g",
+  "price": 3.45,
+  "old": 4.95,
+  "valid": "17.12–31.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
+  "name": "Migros Escalope de poulet Délice mini",
+  "qty": "360 g",
+  "price": 7.6,
+  "old": 9.5,
+  "valid": "17.12–31.12"
  },
  {
   "store": "migros",
@@ -263,173 +290,146 @@
  {
   "store": "migros",
   "cat": "Viande et poisson",
-  "name": "M-Classic Filets de dorade",
-  "qty": "350 g",
-  "price": 8.95,
-  "old": 12,
-  "valid": "10.12–16.12"
+  "name": "Migros Filets de saumon avec peau",
+  "qty": "4  ×  125g",
+  "price": 7.7,
+  "old": 11,
+  "valid": "17.12–24.12"
  },
  {
   "store": "migros",
-  "cat": "Produits laitiers",
-  "name": "Galbani Mozzarella",
-  "qty": "4  ×  150g",
-  "price": 7.5,
-  "old": 10,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Produits laitiers",
-  "name": "Migros Fondue Moitié-Moitié avec fécule et vin 2x600g Moitié-moitié",
-  "qty": "2  ×  600g",
-  "price": 22.3,
-  "old": 27.9,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Produits laitiers",
-  "name": "M-Classic Mozzarella râpée",
-  "qty": "500 g",
-  "price": 4.8,
-  "old": 6,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Produits laitiers",
-  "name": "Der starke Maxx Fromage à pâte mi-dure",
+  "cat": "Viande et poisson",
+  "name": "M-Classic Filet mignon de bœuf",
   "qty": "100 g",
-  "price": 1.95,
-  "old": 2.45,
-  "valid": "10.12–16.12"
+  "price": 6.9,
+  "old": 9.2,
+  "valid": "17.12–31.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
+  "name": "Spécialité Suisse Jambon cru des Grisons en tranches ultrafines",
+  "qty": "160 g",
+  "price": 6.95,
+  "old": 8.8,
+  "valid": "17.12–31.12"
  },
  {
   "store": "migros",
   "cat": "Produits laitiers",
-  "name": "Sbrinz Fromage à pâte dure en rebibes",
-  "qty": "280 g",
-  "price": 10.85,
-  "old": 13.58,
-  "valid": "10.12–16.12"
+  "name": "Tête de moine Rosettes",
+  "qty": "2  ×  120g",
+  "price": 7.35,
+  "old": 9.2,
+  "valid": "17.12–31.12"
  },
  {
   "store": "migros",
   "cat": "Produits laitiers",
-  "name": "Valflora Lait Drink 1.5 % de gras, UHT",
-  "qty": "12  ×  1l",
-  "price": 14.4,
-  "old": 18,
-  "valid": "10.12–16.12"
+  "name": "Yogourts Bio, Nature",
+  "qty": "500 g",
+  "price": 1.08,
+  "old": 1.35,
+  "valid": "17.12–24.12"
  },
  {
   "store": "migros",
-  "cat": "Boulangerie",
-  "name": "Migros Pain pour fondue précuit",
-  "qty": "2  ×  300g · Hit",
-  "price": 6,
+  "cat": "Produits laitiers",
+  "name": "Tartare Apérifrais",
+  "qty": "2  ×  100g",
+  "price": 6.95,
+  "old": 8.8,
+  "valid": "17.12–24.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Produits laitiers",
+  "name": "Die Butter Beurre",
+  "qty": "4  ×  250g",
+  "price": 14.5,
+  "old": 15.8,
+  "valid": "17.12–24.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Produits laitiers",
+  "name": "Mini nems aux légumes",
+  "qty": "500 g · Hit",
+  "price": 8.9,
   "old": null,
-  "valid": "10.12–16.12"
+  "valid": "17.12–24.12"
  },
  {
   "store": "migros",
-  "cat": "Boulangerie",
-  "name": "Migros Farine fleur",
-  "qty": "4  ×  1kg",
-  "price": 6.05,
-  "old": 7.6,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Épicerie",
-  "name": "Longobardi Tomates concassées",
-  "qty": "6  ×  400g",
-  "price": 6.3,
-  "old": 9,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Épicerie",
-  "name": "Migros Thon au naturel",
-  "qty": "6  ×  150g",
+  "cat": "Produits laitiers",
+  "name": "Migros Œufs 53 g+, importés, élevage en plein air",
+  "qty": "18 pièces",
   "price": 5.95,
-  "old": 7.8,
-  "valid": "10.12–16.12"
+  "old": 7.56,
+  "valid": "17.12–24.12"
  },
  {
   "store": "migros",
-  "cat": "Épicerie",
-  "name": "Party Mini Turtles salés",
-  "qty": "450 g",
-  "price": 5.65,
-  "old": 8.1,
-  "valid": "10.12–16.12"
+  "cat": "Produits laitiers",
+  "name": "Da Emilio Grana Padano DOP râpé",
+  "qty": "3  ×  120g",
+  "price": 7.2,
+  "old": 9,
+  "valid": "17.12–24.12"
  },
  {
   "store": "migros",
-  "cat": "Épicerie",
-  "name": "Petit Bonheur Mini-biberlis fourrés aux amandes",
-  "qty": "634 g",
-  "price": 7,
-  "old": 8.89,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Épicerie",
-  "name": "Frey Plaques de chocolat assort.",
-  "qty": "20  ×  100g",
-  "price": 27.7,
-  "old": 46.4,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Épicerie",
-  "name": "Tortilla Chips Bio, au piment",
-  "qty": "150 g",
-  "price": 2.55,
-  "old": 3.4,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Épicerie",
-  "name": "Alnatura Tomates Bio, Tendres",
-  "qty": "100 g · 20x",
-  "price": 3.3,
+  "cat": "Boulangerie",
+  "name": "Nutella Pâte à tartiner",
+  "qty": "1 kg · Hit",
+  "price": 6.6,
   "old": null,
-  "valid": "03.12–16.12"
+  "valid": "17.12–24.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Boulangerie",
+  "name": "Petit Bonheur Boules de Berlin fourrées aux framboises et groseilles",
+  "qty": "420 g",
+  "price": 4.4,
+  "old": 6.3,
+  "valid": "17.12–24.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Épicerie",
+  "name": "M-Classic Röstis Original",
+  "qty": "3  ×  750g",
+  "price": 7,
+  "old": 10.5,
+  "valid": "17.12–24.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Épicerie",
+  "name": "Thomy Sauce pour fondue Tartare",
+  "qty": "175 g",
+  "price": 2.64,
+  "old": 3.3,
+  "valid": "17.12–24.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Épicerie",
+  "name": "Jumpy’s Paprika",
+  "qty": "3  ×  100 g",
+  "price": 5.7,
+  "old": 8.55,
+  "valid": "17.12–24.12"
  },
  {
   "store": "migros",
   "cat": "Surgelés",
-  "name": "Don Pollo Délice Poulet",
-  "qty": "1kg",
-  "price": 8.4,
-  "old": 14,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Surgelés",
-  "name": "M-Classic Ramequins au fromage ",
-  "qty": "2  ×  840g",
-  "price": 11.7,
-  "old": 15,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Surgelés",
-  "name": "Pelican Bâtonnets de poisson Cabillaud pané",
-  "qty": "2  ×  720g",
-  "price": 12.95,
-  "old": 19,
-  "valid": "10.12–16.12"
+  "name": "Don Pollo Nuggets de poulet",
+  "qty": "1.5kg",
+  "price": 13.5,
+  "old": 27,
+  "valid": "17.12–24.12"
  },
  {
   "store": "migros",
@@ -443,29 +443,11 @@
  {
   "store": "migros",
   "cat": "Boissons et vins",
-  "name": "Sélection Moscato sans alcool",
-  "qty": "750 ml",
-  "price": 5.56,
-  "old": 6.95,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Animaux",
-  "name": "Migros Crunchy Menu chien Balance  Riche en protéines de volaille",
-  "qty": "3 kg · 20x",
-  "price": 4.95,
-  "old": null,
-  "valid": "03.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Animaux",
-  "name": "Migros Bâtonnets pour rongeurs Trio",
-  "qty": "150 g · 20x",
-  "price": 3.25,
-  "old": null,
-  "valid": "03.12–16.12"
+  "name": "Crodino Biondo Apéritif sans alcool",
+  "qty": "8  ×  175ml",
+  "price": 10.95,
+  "old": 14.6,
+  "valid": "17.12–24.12"
  },
  {
   "store": "migros",
@@ -478,93 +460,30 @@
  },
  {
   "store": "migros",
-  "cat": "Hygiène et maison",
-  "name": "Migros Clean Sacs à ordures 35 l, lot de 5 rouleaux",
+  "cat": "Bazar et loisirs",
+  "name": "Hellébore 12 cm",
   "qty": "1 pièce",
-  "price": 13.6,
-  "old": 17,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Boissons et vins",
-  "name": "Migros Paper & Co. Papier pour photocopies, lot de 3",
-  "qty": "1 pièce",
-  "price": 19.95,
-  "old": 29.85,
-  "valid": "03.12–16.12"
+  "price": 5.95,
+  "old": 7.95,
+  "valid": "17.12–24.12"
  },
  {
   "store": "migros",
   "cat": "Bazar et loisirs",
-  "name": "Hellébore 13 cm, en cache-pot",
-  "qty": "1 pièce",
-  "price": 7.95,
-  "old": 9.95,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Bazar et loisirs",
-  "name": "Soleirolia helexine",
-  "qty": "1 pièce",
-  "price": 9.95,
-  "old": 12.95,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Bazar et loisirs",
-  "name": "Hellébore doré 13 cm",
-  "qty": "1 pièce",
+  "name": "Roses nobles 60 cm",
+  "qty": "9 pièces",
   "price": 15.95,
   "old": 19.95,
-  "valid": "10.12–16.12"
+  "valid": "17.12–24.12"
  },
  {
   "store": "migros",
   "cat": "Bazar et loisirs",
-  "name": "Migros Amaryllis vert",
-  "qty": "3 pièces",
-  "price": 11,
-  "old": 12.95,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Bazar et loisirs",
-  "name": "Migros Mini-roses 30 pièces",
-  "qty": "30 pièces",
-  "price": 11.9,
-  "old": 14.9,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Bazar et loisirs",
-  "name": "Panier de Noël Finn ",
-  "qty": "1 pièce · Hit",
-  "price": 12.95,
-  "old": null,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Bazar et loisirs",
-  "name": "Composition d’amaryllis 15 cm, en pot de verre",
+  "name": "Migros Bouquet d’amaryllis grandes",
   "qty": "1 pièce",
-  "price": 16.95,
+  "price": 14.95,
   "old": 19.95,
-  "valid": "10.12–16.12"
- },
- {
-  "store": "migros",
-  "cat": "Bazar et loisirs",
-  "name": "Bouquet Premium",
-  "qty": "1 pièce",
-  "price": 23.95,
-  "old": 29.95,
-  "valid": "10.12–16.12"
+  "valid": "17.12–24.12"
  },
  {
   "store": "migros",
@@ -641,6 +560,15 @@
  {
   "store": "migros",
   "cat": "Épicerie",
+  "name": "Phalaenopsis 2 hampes florales avec cache-pot",
+  "qty": "1 pièce · Hit",
+  "price": 19.95,
+  "old": null,
+  "valid": "17.12–24.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Épicerie",
   "name": "Migros Essentials Ensemble de pantoufles invités",
   "qty": "1 pièce · Hit",
   "price": 14.95,
@@ -655,5 +583,14 @@
   "price": 5.95,
   "old": 11.9,
   "valid": "29.10–24.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Épicerie",
+  "name": "Bouquet premium de Noël",
+  "qty": "1 pièce",
+  "price": 19.95,
+  "old": 24.95,
+  "valid": "17.12–24.12"
  }
 ]

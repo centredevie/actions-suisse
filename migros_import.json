@@ -213,7 +213,7 @@
   "qty": "100 g",
   "price": 1.9,
   "old": 2.75,
-  "valid": "17.12–23.12"
+  "valid": "17.12–31.12"
  },
  {
   "store": "migros",
@@ -231,15 +231,6 @@
   "qty": "300 g",
   "price": 8.95,
   "old": 13.5,
-  "valid": "17.12–24.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "Huîtres sans couteau  12 pièces",
-  "qty": "1kg",
-  "price": 9.95,
-  "old": 19.9,
   "valid": "17.12–24.12"
  },
  {
@@ -380,15 +371,6 @@
  {
   "store": "migros",
   "cat": "Boulangerie",
-  "name": "Nutella Pâte à tartiner",
-  "qty": "1 kg · Hit",
-  "price": 6.6,
-  "old": null,
-  "valid": "17.12–24.12"
- },
- {
-  "store": "migros",
-  "cat": "Boulangerie",
   "name": "Petit Bonheur Boules de Berlin fourrées aux framboises et groseilles",
   "qty": "420 g",
   "price": 4.4,
@@ -457,6 +439,15 @@
   "price": 22.45,
   "old": 37.43,
   "valid": "10.12–24.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Hygiène et maison",
+  "name": "Migros Home Allume-gaz noir",
+  "qty": "1 pièce",
+  "price": 5.95,
+  "old": 11.9,
+  "valid": "29.10–24.12"
  },
  {
   "store": "migros",
@@ -574,15 +565,6 @@
   "price": 14.95,
   "old": null,
   "valid": "26.11–20.01"
- },
- {
-  "store": "migros",
-  "cat": "Épicerie",
-  "name": "Migros Home Allume-gaz noir",
-  "qty": "1 pièce",
-  "price": 5.95,
-  "old": 11.9,
-  "valid": "29.10–24.12"
  },
  {
   "store": "migros",

@@ -11,24 +11,6 @@
  {
   "store": "migros",
   "cat": "Fruits et légumes",
-  "name": "Extra Clémentines avec feuille",
-  "qty": "2kg",
-  "price": 4.95,
-  "old": 7.9,
-  "valid": "17.12–24.12"
- },
- {
-  "store": "migros",
-  "cat": "Fruits et légumes",
-  "name": "Migros Litchis",
-  "qty": "500 g",
-  "price": 3.3,
-  "old": 4.5,
-  "valid": "17.12–24.12"
- },
- {
-  "store": "migros",
-  "cat": "Fruits et légumes",
   "name": "Migros Fenouil",
   "qty": "1 kg",
   "price": 1.7,
@@ -64,12 +46,48 @@
  },
  {
   "store": "migros",
+  "cat": "Fruits et légumes",
+  "name": "Extra Clémentines avec feuille",
+  "qty": "2kg",
+  "price": 4.95,
+  "old": 7.9,
+  "valid": "17.12–24.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Fruits et légumes",
+  "name": "Migros Litchis",
+  "qty": "500 g",
+  "price": 3.3,
+  "old": 4.5,
+  "valid": "17.12–24.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
+  "name": "Filet de porc ",
+  "qty": "100 g",
+  "price": 1.9,
+  "old": 2.75,
+  "valid": "17.12–31.12"
+ },
+ {
+  "store": "migros",
   "cat": "Viande et poisson",
   "name": "Spécialité Suisse Assiette des Grisons mélange",
   "qty": "100 g",
   "price": 4.95,
   "old": 6.2,
   "valid": "17.12–31.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
+  "name": "Mini-noix de jambon Quick fumée, cuite",
+  "qty": "100 g",
+  "price": 1.95,
+  "old": 2.95,
+  "valid": "12.11–30.12"
  },
  {
   "store": "migros",
@@ -87,6 +105,15 @@
   "qty": "400 g",
   "price": 6.95,
   "old": 8.7,
+  "valid": "17.12–24.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
+  "name": "Migros Saumon fumé",
+  "qty": "300 g",
+  "price": 8.95,
+  "old": 13.5,
   "valid": "17.12–24.12"
  },
  {
@@ -119,128 +146,20 @@
  {
   "store": "migros",
   "cat": "Viande et poisson",
-  "name": "Mini-palette Quick fumée, cuite",
-  "qty": "100 g",
-  "price": 1.65,
-  "old": 2.5,
-  "valid": "12.11–30.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "Migros Suprême de cabillaud",
-  "qty": "450 g",
-  "price": 14.95,
-  "old": 26.75,
-  "valid": "17.12–24.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "Jambon",
-  "qty": "2  ×  160g",
-  "price": 5.95,
-  "old": 7.6,
-  "valid": "17.12–31.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "Citterio Salami milano",
-  "qty": "100 g",
-  "price": 3.85,
-  "old": 4.85,
-  "valid": "17.12–31.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "Noix de jambon Quick fumé, cuit",
-  "qty": "100 g",
-  "price": 1.95,
-  "old": 2.95,
-  "valid": "29.10–30.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "Palette Quick",
-  "qty": "100 g",
-  "price": 1.65,
-  "old": 2.5,
-  "valid": "29.10–30.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "Migros Filet d’agneau",
-  "qty": "100 g",
-  "price": 2.95,
-  "old": 3.7,
-  "valid": "03.12–30.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "Rapelli Terrines aux morilles",
-  "qty": "2  ×  130g",
-  "price": 6.9,
-  "old": 9.9,
-  "valid": "17.12–31.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "Optigal Escalopes de poulet 2 pièces",
-  "qty": "2 pièces",
-  "price": 2.8,
-  "old": 3.3,
-  "valid": "17.12–31.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "M-Classic Jambon roulé Quick",
-  "qty": "100 g",
-  "price": 1.6,
-  "old": 2.4,
-  "valid": "29.10–30.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "Filet de porc ",
-  "qty": "100 g",
-  "price": 1.9,
-  "old": 2.75,
-  "valid": "17.12–31.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "Mini-noix de jambon Quick fumée, cuite",
-  "qty": "100 g",
-  "price": 1.95,
-  "old": 2.95,
-  "valid": "12.11–30.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "Migros Saumon fumé",
-  "qty": "300 g",
-  "price": 8.95,
-  "old": 13.5,
-  "valid": "17.12–24.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
   "name": "Migros Viande hachée de bœuf",
   "qty": "700 g · Hit",
   "price": 9.75,
   "old": null,
   "valid": "17.12–31.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
+  "name": "Mini-palette Quick fumée, cuite",
+  "qty": "100 g",
+  "price": 1.65,
+  "old": 2.5,
+  "valid": "12.11–30.12"
  },
  {
   "store": "migros",
@@ -281,6 +200,69 @@
  {
   "store": "migros",
   "cat": "Viande et poisson",
+  "name": "Migros Suprême de cabillaud",
+  "qty": "450 g",
+  "price": 14.95,
+  "old": 26.75,
+  "valid": "17.12–24.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
+  "name": "Jambon",
+  "qty": "2  ×  160g",
+  "price": 5.95,
+  "old": 7.6,
+  "valid": "17.12–31.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
+  "name": "Citterio Salami milano",
+  "qty": "100 g",
+  "price": 3.85,
+  "old": 4.85,
+  "valid": "17.12–31.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
+  "name": "Noix de jambon Quick fumé, cuit",
+  "qty": "100 g",
+  "price": 1.95,
+  "old": 2.95,
+  "valid": "29.10–30.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
+  "name": "Chipolatas",
+  "qty": "2  ×  200g",
+  "price": 5.5,
+  "old": 7,
+  "valid": "17.12–31.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
+  "name": "Palette Quick",
+  "qty": "100 g",
+  "price": 1.65,
+  "old": 2.5,
+  "valid": "29.10–30.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
+  "name": "Migros Filet d’agneau",
+  "qty": "100 g",
+  "price": 2.95,
+  "old": 3.7,
+  "valid": "03.12–30.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
   "name": "Migros Filets de saumon avec peau",
   "qty": "4  ×  125g",
   "price": 7.7,
@@ -299,11 +281,47 @@
  {
   "store": "migros",
   "cat": "Viande et poisson",
+  "name": "Rapelli Terrines aux morilles",
+  "qty": "2  ×  130g",
+  "price": 6.9,
+  "old": 9.9,
+  "valid": "17.12–31.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
   "name": "Spécialité Suisse Jambon cru des Grisons en tranches ultrafines",
   "qty": "160 g",
   "price": 6.95,
   "old": 8.8,
   "valid": "17.12–31.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
+  "name": "Optigal Escalopes de poulet 2 pièces",
+  "qty": "2 pièces",
+  "price": 2.8,
+  "old": 3.3,
+  "valid": "17.12–31.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Viande et poisson",
+  "name": "M-Classic Jambon roulé Quick",
+  "qty": "100 g",
+  "price": 1.6,
+  "old": 2.4,
+  "valid": "29.10–30.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Produits laitiers",
+  "name": "Die Butter Beurre",
+  "qty": "4  ×  250g",
+  "price": 14.5,
+  "old": 15.8,
+  "valid": "17.12–24.12"
  },
  {
   "store": "migros",
@@ -326,24 +344,6 @@
  {
   "store": "migros",
   "cat": "Produits laitiers",
-  "name": "Tartare Apérifrais",
-  "qty": "2  ×  100g",
-  "price": 6.95,
-  "old": 8.8,
-  "valid": "17.12–24.12"
- },
- {
-  "store": "migros",
-  "cat": "Produits laitiers",
-  "name": "Die Butter Beurre",
-  "qty": "4  ×  250g",
-  "price": 14.5,
-  "old": 15.8,
-  "valid": "17.12–24.12"
- },
- {
-  "store": "migros",
-  "cat": "Produits laitiers",
   "name": "Mini nems aux légumes",
   "qty": "500 g · Hit",
   "price": 8.9,
@@ -357,6 +357,15 @@
   "qty": "18 pièces",
   "price": 5.95,
   "old": 7.56,
+  "valid": "17.12–24.12"
+ },
+ {
+  "store": "migros",
+  "cat": "Produits laitiers",
+  "name": "Tartare Apérifrais",
+  "qty": "2  ×  100g",
+  "price": 6.95,
+  "old": 8.8,
   "valid": "17.12–24.12"
  },
  {
@@ -497,15 +506,6 @@
  {
   "store": "migros",
   "cat": "Bazar et loisirs",
-  "name": "Migros Essentials Pyjama pour femme Bio Better Cotton",
-  "qty": "1 pièce · Hit",
-  "price": 24.95,
-  "old": null,
-  "valid": "26.11–20.01"
- },
- {
-  "store": "migros",
-  "cat": "Bazar et loisirs",
   "name": "Migros Essentials Set polaire pour femme",
   "qty": "1 pièce · Hit",
   "price": 14.95,
@@ -515,11 +515,11 @@
  {
   "store": "migros",
   "cat": "Bazar et loisirs",
-  "name": "Migros Essentials Pyjama pour homme Better Cotton",
+  "name": "Migros Essentials Pyjama pour femme Bio Better Cotton",
   "qty": "1 pièce · Hit",
-  "price": 29.95,
+  "price": 24.95,
   "old": null,
-  "valid": "29.10–23.12"
+  "valid": "26.11–20.01"
  },
  {
   "store": "migros",

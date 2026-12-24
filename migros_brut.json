@@ -104,238 +104,6 @@
   "versioning": "XL"
  },
  {
-  "brand": "Extra",
-  "breadcrumb": [
-   {
-    "id": "7494732",
-    "name": "Fruits & légumes",
-    "slugs": [
-     "fruits-legumes"
-    ]
-   },
-   {
-    "id": "7494756",
-    "name": "Fruits",
-    "slugs": [
-     "fruits-legumes",
-     "fruits"
-    ]
-   },
-   {
-    "id": "7494894",
-    "name": "Agrumes",
-    "slugs": [
-     "fruits-legumes",
-     "fruits",
-     "agrumes"
-    ]
-   },
-   {
-    "id": "7495377",
-    "name": "Mandarines & clémentines",
-    "slugs": [
-     "fruits-legumes",
-     "fruits",
-     "agrumes",
-     "mandarines-clementines"
-    ]
-   }
-  ],
-  "description": "Extra · Clémentines · avec feuille",
-  "gtins": [
-   "7623186580888"
-  ],
-  "imageTransparent": {
-   "cdn": "rokka",
-   "url": "https://image.migros.ch/d/{stack}/b89cd8f1c44c33a47ad02e5cacb5dbe40fb8f1f3/extra-clementines-avec-feuille.png"
-  },
-  "images": [
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/b89cd8f1c44c33a47ad02e5cacb5dbe40fb8f1f3/extra-clementines-avec-feuille.jpg"
-   },
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/32a816fcace58f3aad92766e3f30a3faefc98ac5.jpg"
-   }
-  ],
-  "isConsignmentProduct": false,
-  "isMgbCompatible": true,
-  "migrosId": "263406106600",
-  "name": "Clémentines",
-  "offer": {
-   "badges": [
-    {
-     "description": "37%",
-     "enrichedDescription": "37%",
-     "rawDescription": "37%",
-     "type": "PERCENTAGE_PROMOTION"
-    }
-   ],
-   "channel": {
-    "offerType": "OFFLINE",
-    "region": "national"
-   },
-   "displayPrice": true,
-   "isNewOffer": false,
-   "isNotMorningDeliverable": false,
-   "isVariableWeight": false,
-   "maxOrderableQuantityV2": 96,
-   "price": {
-    "advertisedDisplayValue": "7.90",
-    "advertisedValue": 7.9,
-    "displayUnitPrice": false,
-    "effectiveDisplayValue": "7.90",
-    "effectiveValue": 7.9,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 0.4
-    }
-   },
-   "priceInsteadOfLabel": "au lieu de",
-   "promotionDateRange": {
-    "endDate": "2026-12-24",
-    "startDate": "2026-12-17"
-   },
-   "promotionPrice": {
-    "advertisedDisplayValue": "4.95",
-    "advertisedValue": 4.95,
-    "displayUnitPrice": true,
-    "effectiveDisplayValue": "4.95",
-    "effectiveValue": 4.95,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 0.25
-    }
-   },
-   "quantity": "2kg",
-   "quantityPrice": "0.25/100g",
-   "type": "STANDARD"
-  },
-  "productAvailability": "INSTORE_ONLY",
-  "productRange": "STANDARD",
-  "productUrls": "https://www.migros.ch/fr/product/263406106600",
-  "title": "Extra · Clémentines · avec feuille",
-  "uid": 100183551,
-  "versioning": "avec feuille"
- },
- {
-  "brand": "Migros",
-  "breadcrumb": [
-   {
-    "id": "7494732",
-    "name": "Fruits & légumes",
-    "slugs": [
-     "fruits-legumes"
-    ]
-   },
-   {
-    "id": "7494756",
-    "name": "Fruits",
-    "slugs": [
-     "fruits-legumes",
-     "fruits"
-    ]
-   },
-   {
-    "id": "7494899",
-    "name": "Fruits exotiques",
-    "slugs": [
-     "fruits-legumes",
-     "fruits",
-     "fruits-exotiques"
-    ]
-   },
-   {
-    "id": "7495383",
-    "name": "Autres fruits exotiques",
-    "slugs": [
-     "fruits-legumes",
-     "fruits",
-     "fruits-exotiques",
-     "autres-fruits-exotiques"
-    ]
-   }
-  ],
-  "description": "Migros · Litchis",
-  "gtins": [
-   "7613404906460"
-  ],
-  "imageTransparent": {
-   "cdn": "rokka",
-   "url": "https://image.migros.ch/d/{stack}/6b98a39e0cfe384bff7159daac78ba6ba018840a/migros-litchis.png"
-  },
-  "images": [
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/6b98a39e0cfe384bff7159daac78ba6ba018840a/migros-litchis.jpg"
-   }
-  ],
-  "isConsignmentProduct": false,
-  "isMgbCompatible": true,
-  "migrosId": "264616602400",
-  "migrosOnlineId": "15816637",
-  "name": "Litchis",
-  "offer": {
-   "badges": [
-    {
-     "description": "26%",
-     "enrichedDescription": "26%",
-     "rawDescription": "26%",
-     "type": "PERCENTAGE_PROMOTION"
-    }
-   ],
-   "channel": {
-    "offerType": "OFFLINE",
-    "region": "national"
-   },
-   "displayPrice": true,
-   "isNewOffer": false,
-   "isNotMorningDeliverable": false,
-   "isVariableWeight": false,
-   "maxOrderableQuantityV2": 96,
-   "price": {
-    "advertisedDisplayValue": "4.50",
-    "advertisedValue": 4.5,
-    "displayUnitPrice": false,
-    "effectiveDisplayValue": "4.50",
-    "effectiveValue": 4.5,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 0.9
-    }
-   },
-   "priceInsteadOfLabel": "au lieu de",
-   "promotionDateRange": {
-    "endDate": "2026-12-24",
-    "startDate": "2026-12-17"
-   },
-   "promotionPrice": {
-    "advertisedDisplayValue": "3.30",
-    "advertisedValue": 3.3,
-    "displayUnitPrice": true,
-    "effectiveDisplayValue": "3.30",
-    "effectiveValue": 3.3,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 0.66
-    }
-   },
-   "quantity": "500g",
-   "quantityPrice": "0.66/100g",
-   "type": "STANDARD"
-  },
-  "productAvailability": "ONLINE_AND_INSTORE",
-  "productRange": "STANDARD",
-  "productUrls": "https://www.migros.ch/fr/product/264616602400",
-  "title": "Migros · Litchis",
-  "uid": 100205236
- },
- {
   "brand": "Migros",
   "breadcrumb": [
    {
@@ -751,6 +519,352 @@
   "versioning": "Butternut"
  },
  {
+  "brand": "Extra",
+  "breadcrumb": [
+   {
+    "id": "7494732",
+    "name": "Fruits & légumes",
+    "slugs": [
+     "fruits-legumes"
+    ]
+   },
+   {
+    "id": "7494756",
+    "name": "Fruits",
+    "slugs": [
+     "fruits-legumes",
+     "fruits"
+    ]
+   },
+   {
+    "id": "7494894",
+    "name": "Agrumes",
+    "slugs": [
+     "fruits-legumes",
+     "fruits",
+     "agrumes"
+    ]
+   },
+   {
+    "id": "7495377",
+    "name": "Mandarines & clémentines",
+    "slugs": [
+     "fruits-legumes",
+     "fruits",
+     "agrumes",
+     "mandarines-clementines"
+    ]
+   }
+  ],
+  "description": "Extra · Clémentines · avec feuille",
+  "gtins": [
+   "7623186580888"
+  ],
+  "imageTransparent": {
+   "cdn": "rokka",
+   "url": "https://image.migros.ch/d/{stack}/b89cd8f1c44c33a47ad02e5cacb5dbe40fb8f1f3/extra-clementines-avec-feuille.png"
+  },
+  "images": [
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/b89cd8f1c44c33a47ad02e5cacb5dbe40fb8f1f3/extra-clementines-avec-feuille.jpg"
+   },
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/32a816fcace58f3aad92766e3f30a3faefc98ac5.jpg"
+   }
+  ],
+  "isConsignmentProduct": false,
+  "isMgbCompatible": true,
+  "migrosId": "263406106600",
+  "name": "Clémentines",
+  "offer": {
+   "badges": [
+    {
+     "description": "37%",
+     "enrichedDescription": "37%",
+     "rawDescription": "37%",
+     "type": "PERCENTAGE_PROMOTION"
+    }
+   ],
+   "channel": {
+    "offerType": "OFFLINE",
+    "region": "national"
+   },
+   "displayPrice": true,
+   "isNewOffer": false,
+   "isNotMorningDeliverable": false,
+   "isVariableWeight": false,
+   "maxOrderableQuantityV2": 96,
+   "price": {
+    "advertisedDisplayValue": "7.90",
+    "advertisedValue": 7.9,
+    "displayUnitPrice": false,
+    "effectiveDisplayValue": "7.90",
+    "effectiveValue": 7.9,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 0.4
+    }
+   },
+   "priceInsteadOfLabel": "au lieu de",
+   "promotionDateRange": {
+    "endDate": "2026-12-24",
+    "startDate": "2026-12-17"
+   },
+   "promotionPrice": {
+    "advertisedDisplayValue": "4.95",
+    "advertisedValue": 4.95,
+    "displayUnitPrice": true,
+    "effectiveDisplayValue": "4.95",
+    "effectiveValue": 4.95,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 0.25
+    }
+   },
+   "quantity": "2kg",
+   "quantityPrice": "0.25/100g",
+   "type": "STANDARD"
+  },
+  "productAvailability": "INSTORE_ONLY",
+  "productRange": "STANDARD",
+  "productUrls": "https://www.migros.ch/fr/product/263406106600",
+  "title": "Extra · Clémentines · avec feuille",
+  "uid": 100183551,
+  "versioning": "avec feuille"
+ },
+ {
+  "brand": "Migros",
+  "breadcrumb": [
+   {
+    "id": "7494732",
+    "name": "Fruits & légumes",
+    "slugs": [
+     "fruits-legumes"
+    ]
+   },
+   {
+    "id": "7494756",
+    "name": "Fruits",
+    "slugs": [
+     "fruits-legumes",
+     "fruits"
+    ]
+   },
+   {
+    "id": "7494899",
+    "name": "Fruits exotiques",
+    "slugs": [
+     "fruits-legumes",
+     "fruits",
+     "fruits-exotiques"
+    ]
+   },
+   {
+    "id": "7495383",
+    "name": "Autres fruits exotiques",
+    "slugs": [
+     "fruits-legumes",
+     "fruits",
+     "fruits-exotiques",
+     "autres-fruits-exotiques"
+    ]
+   }
+  ],
+  "description": "Migros · Litchis",
+  "gtins": [
+   "7613404906460"
+  ],
+  "imageTransparent": {
+   "cdn": "rokka",
+   "url": "https://image.migros.ch/d/{stack}/6b98a39e0cfe384bff7159daac78ba6ba018840a/migros-litchis.png"
+  },
+  "images": [
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/6b98a39e0cfe384bff7159daac78ba6ba018840a/migros-litchis.jpg"
+   }
+  ],
+  "isConsignmentProduct": false,
+  "isMgbCompatible": true,
+  "migrosId": "264616602400",
+  "migrosOnlineId": "15816637",
+  "name": "Litchis",
+  "offer": {
+   "badges": [
+    {
+     "description": "26%",
+     "enrichedDescription": "26%",
+     "rawDescription": "26%",
+     "type": "PERCENTAGE_PROMOTION"
+    }
+   ],
+   "channel": {
+    "offerType": "OFFLINE",
+    "region": "national"
+   },
+   "displayPrice": true,
+   "isNewOffer": false,
+   "isNotMorningDeliverable": false,
+   "isVariableWeight": false,
+   "maxOrderableQuantityV2": 96,
+   "price": {
+    "advertisedDisplayValue": "4.50",
+    "advertisedValue": 4.5,
+    "displayUnitPrice": false,
+    "effectiveDisplayValue": "4.50",
+    "effectiveValue": 4.5,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 0.9
+    }
+   },
+   "priceInsteadOfLabel": "au lieu de",
+   "promotionDateRange": {
+    "endDate": "2026-12-24",
+    "startDate": "2026-12-17"
+   },
+   "promotionPrice": {
+    "advertisedDisplayValue": "3.30",
+    "advertisedValue": 3.3,
+    "displayUnitPrice": true,
+    "effectiveDisplayValue": "3.30",
+    "effectiveValue": 3.3,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 0.66
+    }
+   },
+   "quantity": "500g",
+   "quantityPrice": "0.66/100g",
+   "type": "STANDARD"
+  },
+  "productAvailability": "ONLINE_AND_INSTORE",
+  "productRange": "STANDARD",
+  "productUrls": "https://www.migros.ch/fr/product/264616602400",
+  "title": "Migros · Litchis",
+  "uid": 100205236
+ },
+ {
+  "breadcrumb": [
+   {
+    "id": "7494730",
+    "name": "Viandes & poissons",
+    "slugs": [
+     "viandes-poissons"
+    ]
+   },
+   {
+    "id": "7494747",
+    "name": "Viandes & volaille",
+    "slugs": [
+     "viandes-poissons",
+     "viandes-volaille"
+    ]
+   },
+   {
+    "id": "7494843",
+    "name": "Porc",
+    "slugs": [
+     "viandes-poissons",
+     "viandes-volaille",
+     "porc"
+    ]
+   }
+  ],
+  "description": "Filet de porc ",
+  "gtins": [
+   "7613269840107"
+  ],
+  "imageTransparent": {
+   "cdn": "rokka",
+   "url": "https://image.migros.ch/d/{stack}/a5fe62869585692544c7102bb3f238364463b7ce/filet-de-porc.png"
+  },
+  "images": [
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/a5fe62869585692544c7102bb3f238364463b7ce/filet-de-porc.jpg"
+   },
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/3c671b75586b1a1a53ac3594aadda797ceb645f3.jpg"
+   }
+  ],
+  "isConsignmentProduct": false,
+  "isMgbCompatible": true,
+  "migrosId": "220633555510",
+  "migrosOnlineId": "5006057",
+  "name": "Filet de porc ",
+  "offer": {
+   "badges": [
+    {
+     "description": "30%",
+     "enrichedDescription": "30%",
+     "rawDescription": "30%",
+     "type": "PERCENTAGE_PROMOTION"
+    }
+   ],
+   "channel": {
+    "offerType": "OFFLINE",
+    "region": "national"
+   },
+   "displayPrice": true,
+   "isNewOffer": false,
+   "isNotMorningDeliverable": false,
+   "isVariableWeight": true,
+   "maxOrderableQuantityV2": 96,
+   "pictos": [
+    {
+     "description": "Suisse",
+     "imagePath": "https://media.www.migros.ch/product-display/media/,/pictures/pictos/CH?v=1793295392",
+     "type": "REGION"
+    }
+   ],
+   "price": {
+    "advertisedDisplayValue": "2.75",
+    "advertisedValue": 2.75,
+    "displayUnitPrice": false,
+    "effectiveDisplayValue": "2.75",
+    "effectiveValue": 2.75,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 2.76
+    }
+   },
+   "priceInsteadOfLabel": "au lieu de",
+   "promotionDateRange": {
+    "endDate": "2026-12-31",
+    "startDate": "2026-12-17"
+   },
+   "promotionPrice": {
+    "advertisedDisplayValue": "1.90",
+    "advertisedValue": 1.9,
+    "displayUnitPrice": true,
+    "effectiveDisplayValue": "1.90",
+    "effectiveValue": 1.9,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 1.9
+    }
+   },
+   "quantity": "100 g",
+   "quantityPrice": "1.90/100g",
+   "type": "STANDARD"
+  },
+  "productAvailability": "ONLINE_AND_INSTORE",
+  "productRange": "STANDARD",
+  "productUrls": "https://www.migros.ch/fr/product/220633555510",
+  "title": "Filet de porc ",
+  "uid": 100003248
+ },
+ {
   "brand": "Spécialité Suisse",
   "breadcrumb": [
    {
@@ -876,6 +990,131 @@
   "title": "Spécialité Suisse · Assiette des Grisons · mélange",
   "uid": 100132000,
   "versioning": "mélange"
+ },
+ {
+  "breadcrumb": [
+   {
+    "id": "7494730",
+    "name": "Viandes & poissons",
+    "slugs": [
+     "viandes-poissons"
+    ]
+   },
+   {
+    "id": "7494748",
+    "name": "Charcuterie",
+    "slugs": [
+     "viandes-poissons",
+     "charcuterie"
+    ]
+   },
+   {
+    "id": "7494851",
+    "name": "Jambon cuit, roulés & fumés",
+    "slugs": [
+     "viandes-poissons",
+     "charcuterie",
+     "jambon-cuit-roules-fumes"
+    ]
+   },
+   {
+    "id": "7495305",
+    "name": "Jambons & palettes",
+    "slugs": [
+     "viandes-poissons",
+     "charcuterie",
+     "jambon-cuit-roules-fumes",
+     "jambons-palettes"
+    ]
+   }
+  ],
+  "description": "Mini-noix de jambon Quick · fumée, cuite",
+  "gtins": [
+   "7617027612166"
+  ],
+  "imageTransparent": {
+   "cdn": "rokka",
+   "url": "https://image.migros.ch/d/{stack}/5d95f810813c5dc0a886db04555db8090720c96e/mini-noix-de-jambon-quick-fumee-cuite.png"
+  },
+  "images": [
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/5d95f810813c5dc0a886db04555db8090720c96e/mini-noix-de-jambon-quick-fumee-cuite.jpg"
+   },
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/b5d4e67eeec4769a1d002ac4988abdc1c2f50593.jpg"
+   }
+  ],
+  "isConsignmentProduct": false,
+  "isMgbCompatible": true,
+  "migrosId": "233600410910",
+  "migrosOnlineId": "226601",
+  "name": "Mini-noix de jambon Quick",
+  "offer": {
+   "badges": [
+    {
+     "description": "33%",
+     "enrichedDescription": "33%",
+     "rawDescription": "33%",
+     "type": "PERCENTAGE_PROMOTION"
+    }
+   ],
+   "channel": {
+    "offerType": "OFFLINE",
+    "region": "national"
+   },
+   "displayPrice": true,
+   "isNewOffer": false,
+   "isNotMorningDeliverable": false,
+   "isVariableWeight": true,
+   "maxOrderableQuantityV2": 96,
+   "pictos": [
+    {
+     "description": "Suisse",
+     "imagePath": "https://media.www.migros.ch/product-display/media/,/pictures/pictos/CH?v=1793295392",
+     "type": "REGION"
+    }
+   ],
+   "price": {
+    "advertisedDisplayValue": "2.95",
+    "advertisedValue": 2.95,
+    "displayUnitPrice": false,
+    "effectiveDisplayValue": "2.95",
+    "effectiveValue": 2.95,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 2.95
+    }
+   },
+   "priceInsteadOfLabel": "au lieu de",
+   "promotionDateRange": {
+    "endDate": "2026-12-30",
+    "startDate": "2026-11-12"
+   },
+   "promotionPrice": {
+    "advertisedDisplayValue": "1.95",
+    "advertisedValue": 1.95,
+    "displayUnitPrice": true,
+    "effectiveDisplayValue": "1.95",
+    "effectiveValue": 1.95,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 1.95
+    }
+   },
+   "quantity": "100 g",
+   "quantityPrice": "1.95/100g",
+   "type": "STANDARD"
+  },
+  "productAvailability": "ONLINE_AND_INSTORE",
+  "productRange": "STANDARD",
+  "productUrls": "https://www.migros.ch/fr/product/233600410910",
+  "title": "Mini-noix de jambon Quick · fumée, cuite",
+  "uid": 100042536,
+  "versioning": "fumée, cuite"
  },
  {
   "brand": "Rapelli",
@@ -1114,6 +1353,114 @@
   "productUrls": "https://www.migros.ch/fr/product/227222040200",
   "title": "Migros · Boulettes de viande",
   "uid": 100137068
+ },
+ {
+  "brand": "Migros",
+  "breadcrumb": [
+   {
+    "id": "7494730",
+    "name": "Viandes & poissons",
+    "slugs": [
+     "viandes-poissons"
+    ]
+   },
+   {
+    "id": "7494749",
+    "name": "Poissons",
+    "slugs": [
+     "viandes-poissons",
+     "poissons"
+    ]
+   },
+   {
+    "id": "7494860",
+    "name": "Saumon & poissons fumés",
+    "slugs": [
+     "viandes-poissons",
+     "poissons",
+     "saumon-poissons-fumes"
+    ]
+   }
+  ],
+  "description": "Migros · Saumon fumé",
+  "gtins": [
+   "7613404843932"
+  ],
+  "imageTransparent": {
+   "cdn": "rokka",
+   "url": "https://image.migros.ch/d/{stack}/740fcc2de976af083c2cf49b7eba95c5ba47fcb3/migros-saumon-fume.png"
+  },
+  "images": [
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/740fcc2de976af083c2cf49b7eba95c5ba47fcb3/migros-saumon-fume.jpg"
+   },
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/eff2c9b99e4308278eb3657650abfa8ccd9ce3ab.jpg"
+   }
+  ],
+  "isConsignmentProduct": false,
+  "isMgbCompatible": true,
+  "migrosId": "251360202400",
+  "migrosOnlineId": "7133587",
+  "name": "Saumon fumé",
+  "offer": {
+   "badges": [
+    {
+     "description": "33%",
+     "enrichedDescription": "33%",
+     "rawDescription": "33%",
+     "type": "PERCENTAGE_PROMOTION"
+    }
+   ],
+   "channel": {
+    "offerType": "OFFLINE",
+    "region": "national"
+   },
+   "displayPrice": true,
+   "isNewOffer": false,
+   "isNotMorningDeliverable": false,
+   "isVariableWeight": false,
+   "maxOrderableQuantityV2": 96,
+   "price": {
+    "advertisedDisplayValue": "13.50",
+    "advertisedValue": 13.5,
+    "displayUnitPrice": false,
+    "effectiveDisplayValue": "13.50",
+    "effectiveValue": 13.5,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 4.5
+    }
+   },
+   "priceInsteadOfLabel": "au lieu de",
+   "promotionDateRange": {
+    "endDate": "2026-12-24",
+    "startDate": "2026-12-17"
+   },
+   "promotionPrice": {
+    "advertisedDisplayValue": "8.95",
+    "advertisedValue": 8.95,
+    "displayUnitPrice": true,
+    "effectiveDisplayValue": "8.95",
+    "effectiveValue": 8.95,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 2.98
+    }
+   },
+   "quantity": "300g",
+   "quantityPrice": "2.98/100g",
+   "type": "STANDARD"
+  },
+  "productAvailability": "ONLINE_AND_INSTORE",
+  "productRange": "STANDARD",
+  "productUrls": "https://www.migros.ch/fr/product/251360202400",
+  "title": "Migros · Saumon fumé",
+  "uid": 100065513
  },
  {
   "brand": "Migros",
@@ -1441,6 +1788,121 @@
   "uid": 100149405
  },
  {
+  "brand": "Migros",
+  "breadcrumb": [
+   {
+    "id": "7494730",
+    "name": "Viandes & poissons",
+    "slugs": [
+     "viandes-poissons"
+    ]
+   },
+   {
+    "id": "7494747",
+    "name": "Viandes & volaille",
+    "slugs": [
+     "viandes-poissons",
+     "viandes-volaille"
+    ]
+   },
+   {
+    "id": "7494842",
+    "name": "Viande hachée & steak haché",
+    "slugs": [
+     "viandes-poissons",
+     "viandes-volaille",
+     "viande-hachee-steak-hache"
+    ]
+   }
+  ],
+  "description": "Migros · Viande hachée de bœuf",
+  "gtins": [
+   "7623186246548"
+  ],
+  "imageTransparent": {
+   "cdn": "rokka",
+   "url": "https://image.migros.ch/d/{stack}/473f03b512e34d491122f5ede50c60fb19d3181b/migros-viande-hachee-de-boeuf.png"
+  },
+  "images": [
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/473f03b512e34d491122f5ede50c60fb19d3181b/migros-viande-hachee-de-boeuf.jpg"
+   },
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/a2f43458a4da4b0753027cfae15bc695f668426a.jpg"
+   }
+  ],
+  "isConsignmentProduct": false,
+  "isMgbCompatible": true,
+  "migrosId": "220220070100",
+  "migrosOnlineId": "15033927",
+  "name": "Viande hachée de bœuf",
+  "offer": {
+   "badges": [
+    {
+     "description": "Hit",
+     "enrichedDescription": "Hit",
+     "rawDescription": "Hit",
+     "type": "HIT_PROMOTION"
+    }
+   ],
+   "channel": {
+    "offerType": "OFFLINE",
+    "region": "national"
+   },
+   "displayPrice": true,
+   "isNewOffer": false,
+   "isNotMorningDeliverable": false,
+   "isVariableWeight": false,
+   "maxOrderableQuantityV2": 96,
+   "pictos": [
+    {
+     "description": "Suisse",
+     "imagePath": "https://media.www.migros.ch/product-display/media/,/pictures/pictos/CH?v=1793295392",
+     "type": "REGION"
+    }
+   ],
+   "price": {
+    "advertisedDisplayValue": "9.75",
+    "advertisedValue": 9.75,
+    "displayUnitPrice": true,
+    "effectiveDisplayValue": "9.75",
+    "effectiveValue": 9.75,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 1.39
+    }
+   },
+   "priceInsteadOfLabel": "au lieu de",
+   "promotionDateRange": {
+    "endDate": "2026-12-31",
+    "startDate": "2026-12-17"
+   },
+   "promotionPrice": {
+    "advertisedDisplayValue": "9.75",
+    "advertisedValue": 9.75,
+    "displayUnitPrice": true,
+    "effectiveDisplayValue": "9.75",
+    "effectiveValue": 9.75,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 1.39
+    }
+   },
+   "quantity": "700g",
+   "quantityPrice": "1.39/100g",
+   "type": "STANDARD"
+  },
+  "productAvailability": "ONLINE_AND_INSTORE",
+  "productRange": "STANDARD",
+  "productUrls": "https://www.migros.ch/fr/product/220220070100",
+  "title": "Migros · Viande hachée de bœuf",
+  "uid": 100143387
+ },
+ {
   "breadcrumb": [
    {
     "id": "7494730",
@@ -1564,1638 +2026,6 @@
   "title": "Mini-palette Quick · fumée, cuite",
   "uid": 100041490,
   "versioning": "fumée, cuite"
- },
- {
-  "brand": "Migros",
-  "breadcrumb": [
-   {
-    "id": "7494730",
-    "name": "Viandes & poissons",
-    "slugs": [
-     "viandes-poissons"
-    ]
-   },
-   {
-    "id": "7494749",
-    "name": "Poissons",
-    "slugs": [
-     "viandes-poissons",
-     "poissons"
-    ]
-   },
-   {
-    "id": "7494858",
-    "name": "Poissons frais & coquillages",
-    "slugs": [
-     "viandes-poissons",
-     "poissons",
-     "poissons-frais-coquillages"
-    ]
-   }
-  ],
-  "description": "Migros · Suprême de cabillaud",
-  "gtins": [
-   "7623187027436"
-  ],
-  "imageTransparent": {
-   "cdn": "rokka",
-   "url": "https://image.migros.ch/d/{stack}/e8191852b5a3bfa2074ec2781ffd390c3e5db67d/migros-supreme-de-cabillaud.png"
-  },
-  "images": [
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/e8191852b5a3bfa2074ec2781ffd390c3e5db67d/migros-supreme-de-cabillaud.jpg"
-   },
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/2a90eb449e6b52279b448bf056e0066902679843.jpg"
-   }
-  ],
-  "isConsignmentProduct": false,
-  "isMgbCompatible": true,
-  "migrosId": "251104934400",
-  "name": "Suprême de cabillaud",
-  "offer": {
-   "badges": [
-    {
-     "description": "44%",
-     "enrichedDescription": "44%",
-     "rawDescription": "44%",
-     "type": "PERCENTAGE_PROMOTION"
-    }
-   ],
-   "channel": {
-    "offerType": "OFFLINE",
-    "region": "national"
-   },
-   "displayPrice": true,
-   "isNewOffer": false,
-   "isNotMorningDeliverable": false,
-   "isVariableWeight": false,
-   "maxOrderableQuantityV2": 96,
-   "price": {
-    "advertisedDisplayValue": "26.75",
-    "advertisedValue": 26.75,
-    "displayUnitPrice": false,
-    "effectiveDisplayValue": "26.75",
-    "effectiveValue": 26.75,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 5.95
-    }
-   },
-   "priceInsteadOfLabel": "au lieu de",
-   "promotionDateRange": {
-    "endDate": "2026-12-24",
-    "startDate": "2026-12-17"
-   },
-   "promotionPrice": {
-    "advertisedDisplayValue": "14.95",
-    "advertisedValue": 14.95,
-    "displayUnitPrice": true,
-    "effectiveDisplayValue": "14.95",
-    "effectiveValue": 14.95,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 3.32
-    }
-   },
-   "quantity": "450g",
-   "quantityPrice": "3.32/100g",
-   "type": "STANDARD"
-  },
-  "productAvailability": "INSTORE_ONLY",
-  "productRange": "STANDARD",
-  "productUrls": "https://www.migros.ch/fr/product/251104934400",
-  "title": "Migros · Suprême de cabillaud",
-  "uid": 100214603
- },
- {
-  "breadcrumb": [
-   {
-    "id": "7494730",
-    "name": "Viandes & poissons",
-    "slugs": [
-     "viandes-poissons"
-    ]
-   },
-   {
-    "id": "7494748",
-    "name": "Charcuterie",
-    "slugs": [
-     "viandes-poissons",
-     "charcuterie"
-    ]
-   },
-   {
-    "id": "7494851",
-    "name": "Jambon cuit, roulés & fumés",
-    "slugs": [
-     "viandes-poissons",
-     "charcuterie",
-     "jambon-cuit-roules-fumes"
-    ]
-   },
-   {
-    "id": "7495304",
-    "name": "Jambon cuit en tranches",
-    "slugs": [
-     "viandes-poissons",
-     "charcuterie",
-     "jambon-cuit-roules-fumes",
-     "jambon-cuit-en-tranches"
-    ]
-   }
-  ],
-  "description": "Jambon",
-  "gtins": [
-   "7623186105968"
-  ],
-  "imageTransparent": {
-   "cdn": "rokka",
-   "url": "https://image.migros.ch/d/{stack}/44cd104996553c5a9a07281cff9ca38bfc9c2b35/jambon.png"
-  },
-  "images": [
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/44cd104996553c5a9a07281cff9ca38bfc9c2b35/jambon.jpg"
-   },
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/56381730bbeff693c19b615eeec5d0a668a5dccd.jpg"
-   }
-  ],
-  "isConsignmentProduct": false,
-  "isMgbCompatible": true,
-  "migrosId": "231502055610",
-  "migrosOnlineId": "10313642",
-  "name": "Jambon",
-  "offer": {
-   "badges": [
-    {
-     "description": "21%",
-     "enrichedDescription": "21%",
-     "rawDescription": "21%",
-     "type": "PERCENTAGE_PROMOTION"
-    }
-   ],
-   "channel": {
-    "offerType": "OFFLINE",
-    "region": "national"
-   },
-   "displayPrice": true,
-   "isNewOffer": false,
-   "isNotMorningDeliverable": false,
-   "isVariableWeight": false,
-   "maxOrderableQuantityV2": 96,
-   "pictos": [
-    {
-     "description": "Suisse",
-     "imagePath": "https://media.www.migros.ch/product-display/media/,/pictures/pictos/CH?v=1793295392",
-     "type": "REGION"
-    }
-   ],
-   "price": {
-    "advertisedDisplayValue": "7.60",
-    "advertisedValue": 7.6,
-    "displayUnitPrice": false,
-    "effectiveDisplayValue": "7.60",
-    "effectiveValue": 7.6,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 2.39
-    }
-   },
-   "priceInsteadOfLabel": "au lieu de",
-   "promotionDateRange": {
-    "endDate": "2026-12-31",
-    "startDate": "2026-12-17"
-   },
-   "promotionPrice": {
-    "advertisedDisplayValue": "5.95",
-    "advertisedValue": 5.95,
-    "displayUnitPrice": true,
-    "effectiveDisplayValue": "5.95",
-    "effectiveValue": 5.95,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 1.86
-    }
-   },
-   "quantity": "2 x 160g",
-   "quantityPrice": "1.86/100g",
-   "type": "STANDARD"
-  },
-  "productAvailability": "ONLINE_AND_INSTORE",
-  "productRange": "STANDARD",
-  "productUrls": "https://www.migros.ch/fr/product/231502055610",
-  "title": "Jambon",
-  "uid": 100112115
- },
- {
-  "brand": "Citterio",
-  "breadcrumb": [
-   {
-    "id": "7494730",
-    "name": "Viandes & poissons",
-    "slugs": [
-     "viandes-poissons"
-    ]
-   },
-   {
-    "id": "7494748",
-    "name": "Charcuterie",
-    "slugs": [
-     "viandes-poissons",
-     "charcuterie"
-    ]
-   },
-   {
-    "id": "7494854",
-    "name": "Salamis & saucisses sèches",
-    "slugs": [
-     "viandes-poissons",
-     "charcuterie",
-     "salamis-saucisses-seches"
-    ]
-   },
-   {
-    "id": "7495306",
-    "name": "A la pièce",
-    "slugs": [
-     "viandes-poissons",
-     "charcuterie",
-     "salamis-saucisses-seches",
-     "a-la-piece"
-    ]
-   }
-  ],
-  "description": "Citterio · Salami milano",
-  "gtins": [
-   "2125794000000",
-   "7617027551274"
-  ],
-  "imageTransparent": {
-   "cdn": "rokka",
-   "url": "https://image.migros.ch/d/{stack}/62fa6aebafc51b7077ac87dada92f537f8d7d9ef/citterio-salami-milano.png"
-  },
-  "images": [
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/62fa6aebafc51b7077ac87dada92f537f8d7d9ef/citterio-salami-milano.jpg"
-   },
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/be52aef43891406470f32f654792001c5a5b47c4.jpg"
-   }
-  ],
-  "isConsignmentProduct": false,
-  "isMgbCompatible": true,
-  "migrosId": "232300116000",
-  "name": "Salami milano",
-  "offer": {
-   "badges": [
-    {
-     "description": "20%",
-     "enrichedDescription": "20%",
-     "rawDescription": "20%",
-     "type": "PERCENTAGE_PROMOTION"
-    }
-   ],
-   "channel": {
-    "offerType": "OFFLINE",
-    "region": "national"
-   },
-   "displayPrice": true,
-   "isNewOffer": false,
-   "isNotMorningDeliverable": false,
-   "isVariableWeight": true,
-   "maxOrderableQuantityV2": 96,
-   "price": {
-    "advertisedDisplayValue": "4.85",
-    "advertisedValue": 4.85,
-    "displayUnitPrice": false,
-    "effectiveDisplayValue": "4.85",
-    "effectiveValue": 4.85,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 4.86
-    }
-   },
-   "priceInsteadOfLabel": "au lieu de",
-   "promotionDateRange": {
-    "endDate": "2026-12-31",
-    "startDate": "2026-12-17"
-   },
-   "promotionPrice": {
-    "advertisedDisplayValue": "3.85",
-    "advertisedValue": 3.85,
-    "displayUnitPrice": true,
-    "effectiveDisplayValue": "3.85",
-    "effectiveValue": 3.85,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 3.85
-    }
-   },
-   "quantity": "100 g",
-   "quantityPrice": "3.85/100g",
-   "type": "STANDARD"
-  },
-  "productAvailability": "INSTORE_ONLY",
-  "productRange": "STANDARD",
-  "productUrls": "https://www.migros.ch/fr/product/232300116000",
-  "title": "Citterio · Salami milano",
-  "uid": 100000627
- },
- {
-  "breadcrumb": [
-   {
-    "id": "7494730",
-    "name": "Viandes & poissons",
-    "slugs": [
-     "viandes-poissons"
-    ]
-   },
-   {
-    "id": "7494748",
-    "name": "Charcuterie",
-    "slugs": [
-     "viandes-poissons",
-     "charcuterie"
-    ]
-   },
-   {
-    "id": "7494851",
-    "name": "Jambon cuit, roulés & fumés",
-    "slugs": [
-     "viandes-poissons",
-     "charcuterie",
-     "jambon-cuit-roules-fumes"
-    ]
-   },
-   {
-    "id": "7495305",
-    "name": "Jambons & palettes",
-    "slugs": [
-     "viandes-poissons",
-     "charcuterie",
-     "jambon-cuit-roules-fumes",
-     "jambons-palettes"
-    ]
-   }
-  ],
-  "description": "Noix de jambon Quick · fumé, cuit",
-  "gtins": [
-   "7613269018568"
-  ],
-  "imageTransparent": {
-   "cdn": "rokka",
-   "url": "https://image.migros.ch/d/{stack}/51b803af19c29628a917b46e90ed2f153ae8fbf7/noix-de-jambon-quick-fume-cuit.png"
-  },
-  "images": [
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/51b803af19c29628a917b46e90ed2f153ae8fbf7/noix-de-jambon-quick-fume-cuit.jpg"
-   },
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/6720ad617dd0fd5b40931065e010bd55e332ca7b.jpg"
-   }
-  ],
-  "isConsignmentProduct": false,
-  "isMgbCompatible": true,
-  "migrosId": "233600401010",
-  "migrosOnlineId": "220710",
-  "name": "Noix de jambon Quick",
-  "offer": {
-   "badges": [
-    {
-     "description": "33%",
-     "enrichedDescription": "33%",
-     "rawDescription": "33%",
-     "type": "PERCENTAGE_PROMOTION"
-    }
-   ],
-   "channel": {
-    "offerType": "OFFLINE",
-    "region": "national"
-   },
-   "displayPrice": true,
-   "isNewOffer": false,
-   "isNotMorningDeliverable": false,
-   "isVariableWeight": true,
-   "maxOrderableQuantityV2": 96,
-   "pictos": [
-    {
-     "description": "Suisse",
-     "imagePath": "https://media.www.migros.ch/product-display/media/,/pictures/pictos/CH?v=1793295392",
-     "type": "REGION"
-    }
-   ],
-   "price": {
-    "advertisedDisplayValue": "2.95",
-    "advertisedValue": 2.95,
-    "displayUnitPrice": false,
-    "effectiveDisplayValue": "2.95",
-    "effectiveValue": 2.95,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 2.95
-    }
-   },
-   "priceInsteadOfLabel": "au lieu de",
-   "promotionDateRange": {
-    "endDate": "2026-12-30",
-    "startDate": "2026-10-29"
-   },
-   "promotionPrice": {
-    "advertisedDisplayValue": "1.95",
-    "advertisedValue": 1.95,
-    "displayUnitPrice": true,
-    "effectiveDisplayValue": "1.95",
-    "effectiveValue": 1.95,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 1.95
-    }
-   },
-   "quantity": "100 g",
-   "quantityPrice": "1.95/100g",
-   "type": "STANDARD"
-  },
-  "productAvailability": "ONLINE_AND_INSTORE",
-  "productRange": "STANDARD",
-  "productUrls": "https://www.migros.ch/fr/product/233600401010",
-  "title": "Noix de jambon Quick · fumé, cuit",
-  "uid": 100038448,
-  "versioning": "fumé, cuit"
- },
- {
-  "breadcrumb": [
-   {
-    "id": "7494730",
-    "name": "Viandes & poissons",
-    "slugs": [
-     "viandes-poissons"
-    ]
-   },
-   {
-    "id": "7494748",
-    "name": "Charcuterie",
-    "slugs": [
-     "viandes-poissons",
-     "charcuterie"
-    ]
-   },
-   {
-    "id": "7494851",
-    "name": "Jambon cuit, roulés & fumés",
-    "slugs": [
-     "viandes-poissons",
-     "charcuterie",
-     "jambon-cuit-roules-fumes"
-    ]
-   },
-   {
-    "id": "7495305",
-    "name": "Jambons & palettes",
-    "slugs": [
-     "viandes-poissons",
-     "charcuterie",
-     "jambon-cuit-roules-fumes",
-     "jambons-palettes"
-    ]
-   }
-  ],
-  "description": "Palette Quick",
-  "gtins": [
-   "7613404745144"
-  ],
-  "imageTransparent": {
-   "cdn": "rokka",
-   "url": "https://image.migros.ch/d/{stack}/eda98c9d86e2c7c1a4c58f08e99a22e107d89152/palette-quick.png"
-  },
-  "images": [
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/eda98c9d86e2c7c1a4c58f08e99a22e107d89152/palette-quick.jpg"
-   },
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/e27ad5a6a5f7ea8cd52a82d0757fbf8e8189241e.jpg"
-   }
-  ],
-  "isConsignmentProduct": false,
-  "isMgbCompatible": true,
-  "migrosId": "233600200910",
-  "migrosOnlineId": "8062728",
-  "name": "Palette Quick",
-  "offer": {
-   "badges": [
-    {
-     "description": "33%",
-     "enrichedDescription": "33%",
-     "rawDescription": "33%",
-     "type": "PERCENTAGE_PROMOTION"
-    }
-   ],
-   "channel": {
-    "offerType": "OFFLINE",
-    "region": "national"
-   },
-   "displayPrice": true,
-   "isNewOffer": false,
-   "isNotMorningDeliverable": false,
-   "isVariableWeight": true,
-   "maxOrderableQuantityV2": 96,
-   "pictos": [
-    {
-     "description": "Suisse",
-     "imagePath": "https://media.www.migros.ch/product-display/media/,/pictures/pictos/CH?v=1793295392",
-     "type": "REGION"
-    }
-   ],
-   "price": {
-    "advertisedDisplayValue": "2.50",
-    "advertisedValue": 2.5,
-    "displayUnitPrice": false,
-    "effectiveDisplayValue": "2.50",
-    "effectiveValue": 2.5,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 2.51
-    }
-   },
-   "priceInsteadOfLabel": "au lieu de",
-   "promotionDateRange": {
-    "endDate": "2026-12-30",
-    "startDate": "2026-10-29"
-   },
-   "promotionPrice": {
-    "advertisedDisplayValue": "1.65",
-    "advertisedValue": 1.65,
-    "displayUnitPrice": true,
-    "effectiveDisplayValue": "1.65",
-    "effectiveValue": 1.65,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 1.65
-    }
-   },
-   "quantity": "100 g",
-   "quantityPrice": "1.65/100g",
-   "type": "STANDARD"
-  },
-  "productAvailability": "ONLINE_AND_INSTORE",
-  "productRange": "STANDARD",
-  "productUrls": "https://www.migros.ch/fr/product/233600200910",
-  "title": "Palette Quick",
-  "uid": 100093433
- },
- {
-  "brand": "Migros",
-  "breadcrumb": [
-   {
-    "id": "7494730",
-    "name": "Viandes & poissons",
-    "slugs": [
-     "viandes-poissons"
-    ]
-   },
-   {
-    "id": "7494747",
-    "name": "Viandes & volaille",
-    "slugs": [
-     "viandes-poissons",
-     "viandes-volaille"
-    ]
-   },
-   {
-    "id": "7494844",
-    "name": "Veau, agneau & cheval",
-    "slugs": [
-     "viandes-poissons",
-     "viandes-volaille",
-     "veau-agneau-cheval"
-    ]
-   }
-  ],
-  "description": "Migros · Filet d’agneau",
-  "gtins": [
-   "7623186629488"
-  ],
-  "imageTransparent": {
-   "cdn": "rokka",
-   "url": "https://image.migros.ch/d/{stack}/e28f9d22a3f80b59b21464e6d54300c597d44617/migros-filet-dagneau.png"
-  },
-  "images": [
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/e28f9d22a3f80b59b21464e6d54300c597d44617/migros-filet-dagneau.jpg"
-   },
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/1e180202de6ca176ef84ef7050507166415bf69f.jpg"
-   }
-  ],
-  "isConsignmentProduct": false,
-  "isMgbCompatible": true,
-  "migrosId": "220860055492",
-  "migrosOnlineId": "13305128",
-  "name": "Filet d’agneau",
-  "offer": {
-   "badges": [
-    {
-     "description": "20%",
-     "enrichedDescription": "20%",
-     "rawDescription": "20%",
-     "type": "PERCENTAGE_PROMOTION"
-    }
-   ],
-   "channel": {
-    "offerType": "OFFLINE",
-    "region": "national"
-   },
-   "displayPrice": true,
-   "isNewOffer": false,
-   "isNotMorningDeliverable": false,
-   "isVariableWeight": true,
-   "maxOrderableQuantityV2": 96,
-   "price": {
-    "advertisedDisplayValue": "3.70",
-    "advertisedValue": 3.7,
-    "displayUnitPrice": false,
-    "effectiveDisplayValue": "3.70",
-    "effectiveValue": 3.7,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 3.69
-    }
-   },
-   "priceInsteadOfLabel": "au lieu de",
-   "promotionDateRange": {
-    "endDate": "2026-12-30",
-    "startDate": "2026-12-03"
-   },
-   "promotionPrice": {
-    "advertisedDisplayValue": "2.95",
-    "advertisedValue": 2.95,
-    "displayUnitPrice": true,
-    "effectiveDisplayValue": "2.95",
-    "effectiveValue": 2.95,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 2.95
-    }
-   },
-   "quantity": "100 g",
-   "quantityPrice": "2.95/100g",
-   "type": "STANDARD"
-  },
-  "productAvailability": "ONLINE_AND_INSTORE",
-  "productRange": "STANDARD",
-  "productUrls": "https://www.migros.ch/fr/product/220860055492",
-  "title": "Migros · Filet d’agneau",
-  "uid": 100183525
- },
- {
-  "brand": "Rapelli",
-  "breadcrumb": [
-   {
-    "id": "7494730",
-    "name": "Viandes & poissons",
-    "slugs": [
-     "viandes-poissons"
-    ]
-   },
-   {
-    "id": "7494748",
-    "name": "Charcuterie",
-    "slugs": [
-     "viandes-poissons",
-     "charcuterie"
-    ]
-   },
-   {
-    "id": "7494857",
-    "name": "Pâté, terrines & foie gras",
-    "slugs": [
-     "viandes-poissons",
-     "charcuterie",
-     "pate-terrines-foie-gras"
-    ]
-   }
-  ],
-  "description": "Rapelli · Terrines aux morilles",
-  "gtins": [
-   "7610582687020",
-   "7617027985178"
-  ],
-  "imageTransparent": {
-   "cdn": "rokka",
-   "url": "https://image.migros.ch/d/{stack}/dde6b3758d6fd0a7d324f44df2be67aa1920aa89/rapelli-terrines-aux-morilles.png"
-  },
-  "images": [
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/dde6b3758d6fd0a7d324f44df2be67aa1920aa89/rapelli-terrines-aux-morilles.jpg"
-   },
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/04c639084894272a0e442dc1595ba1c2d00af5c4.jpg"
-   }
-  ],
-  "isConsignmentProduct": false,
-  "isMgbCompatible": true,
-  "migrosId": "236794375700",
-  "migrosOnlineId": "4987858",
-  "name": "Terrines aux morilles",
-  "offer": {
-   "badges": [
-    {
-     "description": "30%",
-     "enrichedDescription": "30%",
-     "rawDescription": "30%",
-     "type": "PERCENTAGE_PROMOTION"
-    }
-   ],
-   "channel": {
-    "offerType": "OFFLINE",
-    "region": "national"
-   },
-   "displayPrice": true,
-   "isNewOffer": false,
-   "isNotMorningDeliverable": false,
-   "isVariableWeight": false,
-   "maxOrderableQuantityV2": 96,
-   "pictos": [
-    {
-     "description": "Suisse",
-     "imagePath": "https://media.www.migros.ch/product-display/media/,/pictures/pictos/CH?v=1793295392",
-     "type": "REGION"
-    }
-   ],
-   "price": {
-    "advertisedDisplayValue": "9.90",
-    "advertisedValue": 9.9,
-    "displayUnitPrice": false,
-    "effectiveDisplayValue": "9.90",
-    "effectiveValue": 9.9,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 3.79
-    }
-   },
-   "priceInsteadOfLabel": "au lieu de",
-   "promotionDateRange": {
-    "endDate": "2026-12-31",
-    "startDate": "2026-12-17"
-   },
-   "promotionPrice": {
-    "advertisedDisplayValue": "6.90",
-    "advertisedValue": 6.9,
-    "displayUnitPrice": true,
-    "effectiveDisplayValue": "6.90",
-    "effectiveValue": 6.9,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 2.65
-    }
-   },
-   "quantity": "2 x 130g",
-   "quantityPrice": "2.65/100g",
-   "type": "STANDARD"
-  },
-  "productAvailability": "ONLINE_AND_INSTORE",
-  "productRange": "STANDARD",
-  "productUrls": "https://www.migros.ch/fr/product/236794375700",
-  "title": "Rapelli · Terrines aux morilles",
-  "uid": 100000663
- },
- {
-  "brand": "Optigal",
-  "breadcrumb": [
-   {
-    "id": "7494730",
-    "name": "Viandes & poissons",
-    "slugs": [
-     "viandes-poissons"
-    ]
-   },
-   {
-    "id": "7494747",
-    "name": "Viandes & volaille",
-    "slugs": [
-     "viandes-poissons",
-     "viandes-volaille"
-    ]
-   },
-   {
-    "id": "7494845",
-    "name": "Poulet, dinde & canard",
-    "slugs": [
-     "viandes-poissons",
-     "viandes-volaille",
-     "poulet-dinde-canard"
-    ]
-   }
-  ],
-  "description": "Optigal · Escalopes de poulet · 2 pièces",
-  "gtins": [
-   "7623187056139"
-  ],
-  "imageTransparent": {
-   "cdn": "rokka",
-   "url": "https://image.migros.ch/d/{stack}/11206d78114d5b276269856f564440f6590e931f/optigal-escalopes-de-poulet-2-pieces.png"
-  },
-  "images": [
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/11206d78114d5b276269856f564440f6590e931f/optigal-escalopes-de-poulet-2-pieces.jpg"
-   },
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/4e1340dc5195fa63f86f588897bf2b20011874f1.jpg"
-   }
-  ],
-  "isConsignmentProduct": false,
-  "isMgbCompatible": true,
-  "migrosId": "241100402200",
-  "migrosOnlineId": "17775916",
-  "name": "Escalopes de poulet",
-  "offer": {
-   "badges": [
-    {
-     "description": "15%",
-     "enrichedDescription": "15%",
-     "rawDescription": "15%",
-     "type": "PERCENTAGE_PROMOTION"
-    }
-   ],
-   "channel": {
-    "offerType": "OFFLINE",
-    "region": "national"
-   },
-   "displayPrice": true,
-   "isNewOffer": false,
-   "isNotMorningDeliverable": false,
-   "isVariableWeight": true,
-   "maxOrderableQuantityV2": 96,
-   "pictos": [
-    {
-     "description": "Suisse",
-     "imagePath": "https://media.www.migros.ch/product-display/media/,/pictures/pictos/CH?v=1793295392",
-     "type": "REGION"
-    }
-   ],
-   "price": {
-    "advertisedDisplayValue": "3.30",
-    "advertisedValue": 3.3,
-    "displayUnitPrice": false,
-    "effectiveDisplayValue": "3.30",
-    "effectiveValue": 3.3,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 3.31
-    }
-   },
-   "priceInsteadOfLabel": "au lieu de",
-   "promotionDateRange": {
-    "endDate": "2026-12-31",
-    "startDate": "2026-12-17"
-   },
-   "promotionPrice": {
-    "advertisedDisplayValue": "2.80",
-    "advertisedValue": 2.8,
-    "displayUnitPrice": true,
-    "effectiveDisplayValue": "2.80",
-    "effectiveValue": 2.8,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 2.8
-    }
-   },
-   "quantity": "2 pièces",
-   "quantityPrice": "2.80/100g",
-   "type": "STANDARD"
-  },
-  "productAvailability": "ONLINE_AND_INSTORE",
-  "productRange": "STANDARD",
-  "productUrls": "https://www.migros.ch/fr/product/241100402200",
-  "title": "Optigal · Escalopes de poulet · 2 pièces",
-  "uid": 100219127,
-  "versioning": "2 pièces"
- },
- {
-  "brand": "M-Classic",
-  "breadcrumb": [
-   {
-    "id": "7494730",
-    "name": "Viandes & poissons",
-    "slugs": [
-     "viandes-poissons"
-    ]
-   },
-   {
-    "id": "7494748",
-    "name": "Charcuterie",
-    "slugs": [
-     "viandes-poissons",
-     "charcuterie"
-    ]
-   },
-   {
-    "id": "7494851",
-    "name": "Jambon cuit, roulés & fumés",
-    "slugs": [
-     "viandes-poissons",
-     "charcuterie",
-     "jambon-cuit-roules-fumes"
-    ]
-   },
-   {
-    "id": "7495305",
-    "name": "Jambons & palettes",
-    "slugs": [
-     "viandes-poissons",
-     "charcuterie",
-     "jambon-cuit-roules-fumes",
-     "jambons-palettes"
-    ]
-   }
-  ],
-  "description": "M-Classic · Jambon roulé Quick",
-  "gtins": [
-   "7617100018793"
-  ],
-  "imageTransparent": {
-   "cdn": "rokka",
-   "url": "https://image.migros.ch/d/{stack}/917298b73ee1f2f6a5aec6f94109623a50faddbd/m-classic-jambon-roule-quick.png"
-  },
-  "images": [
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/917298b73ee1f2f6a5aec6f94109623a50faddbd/m-classic-jambon-roule-quick.jpg"
-   },
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/d718aea69304cb45b049f00b5f6071e7ad10c60a.jpg"
-   }
-  ],
-  "isConsignmentProduct": false,
-  "isMgbCompatible": true,
-  "migrosId": "233600100900",
-  "migrosOnlineId": "226309",
-  "name": "Jambon roulé Quick",
-  "offer": {
-   "badges": [
-    {
-     "description": "33%",
-     "enrichedDescription": "33%",
-     "rawDescription": "33%",
-     "type": "PERCENTAGE_PROMOTION"
-    }
-   ],
-   "channel": {
-    "offerType": "OFFLINE",
-    "region": "national"
-   },
-   "displayPrice": true,
-   "isNewOffer": false,
-   "isNotMorningDeliverable": false,
-   "isVariableWeight": true,
-   "maxOrderableQuantityV2": 96,
-   "pictos": [
-    {
-     "description": "Suisse",
-     "imagePath": "https://media.www.migros.ch/product-display/media/,/pictures/pictos/CH?v=1793295392",
-     "type": "REGION"
-    }
-   ],
-   "price": {
-    "advertisedDisplayValue": "2.40",
-    "advertisedValue": 2.4,
-    "displayUnitPrice": false,
-    "effectiveDisplayValue": "2.40",
-    "effectiveValue": 2.4,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 2.4
-    }
-   },
-   "priceInsteadOfLabel": "au lieu de",
-   "promotionDateRange": {
-    "endDate": "2026-12-30",
-    "startDate": "2026-10-29"
-   },
-   "promotionPrice": {
-    "advertisedDisplayValue": "1.60",
-    "advertisedValue": 1.6,
-    "displayUnitPrice": true,
-    "effectiveDisplayValue": "1.60",
-    "effectiveValue": 1.6,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 1.6
-    }
-   },
-   "quantity": "100 g",
-   "quantityPrice": "1.60/100g",
-   "type": "STANDARD"
-  },
-  "productAvailability": "ONLINE_AND_INSTORE",
-  "productRange": "STANDARD",
-  "productUrls": "https://www.migros.ch/fr/product/233600100900",
-  "title": "M-Classic · Jambon roulé Quick",
-  "uid": 100042294
- },
- {
-  "breadcrumb": [
-   {
-    "id": "7494730",
-    "name": "Viandes & poissons",
-    "slugs": [
-     "viandes-poissons"
-    ]
-   },
-   {
-    "id": "7494747",
-    "name": "Viandes & volaille",
-    "slugs": [
-     "viandes-poissons",
-     "viandes-volaille"
-    ]
-   },
-   {
-    "id": "7494843",
-    "name": "Porc",
-    "slugs": [
-     "viandes-poissons",
-     "viandes-volaille",
-     "porc"
-    ]
-   }
-  ],
-  "description": "Filet de porc ",
-  "gtins": [
-   "7613269840107"
-  ],
-  "imageTransparent": {
-   "cdn": "rokka",
-   "url": "https://image.migros.ch/d/{stack}/3c671b75586b1a1a53ac3594aadda797ceb645f3/filet-de-porc.png"
-  },
-  "images": [
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/3c671b75586b1a1a53ac3594aadda797ceb645f3/filet-de-porc.jpg"
-   },
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/a5fe62869585692544c7102bb3f238364463b7ce.jpg"
-   }
-  ],
-  "isConsignmentProduct": false,
-  "isMgbCompatible": true,
-  "migrosId": "220633555510",
-  "migrosOnlineId": "5006057",
-  "name": "Filet de porc ",
-  "offer": {
-   "badges": [
-    {
-     "description": "30%",
-     "enrichedDescription": "30%",
-     "rawDescription": "30%",
-     "type": "PERCENTAGE_PROMOTION"
-    }
-   ],
-   "channel": {
-    "offerType": "OFFLINE",
-    "region": "national"
-   },
-   "displayPrice": true,
-   "isNewOffer": false,
-   "isNotMorningDeliverable": false,
-   "isVariableWeight": true,
-   "maxOrderableQuantityV2": 96,
-   "pictos": [
-    {
-     "description": "Suisse",
-     "imagePath": "https://media.www.migros.ch/product-display/media/,/pictures/pictos/CH?v=1793295392",
-     "type": "REGION"
-    }
-   ],
-   "price": {
-    "advertisedDisplayValue": "2.75",
-    "advertisedValue": 2.75,
-    "displayUnitPrice": false,
-    "effectiveDisplayValue": "2.75",
-    "effectiveValue": 2.75,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 2.76
-    }
-   },
-   "priceInsteadOfLabel": "au lieu de",
-   "promotionDateRange": {
-    "endDate": "2026-12-23",
-    "startDate": "2026-12-17"
-   },
-   "promotionPrice": {
-    "advertisedDisplayValue": "1.90",
-    "advertisedValue": 1.9,
-    "displayUnitPrice": true,
-    "effectiveDisplayValue": "1.90",
-    "effectiveValue": 1.9,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 1.9
-    }
-   },
-   "quantity": "100 g",
-   "quantityPrice": "1.90/100g",
-   "type": "STANDARD"
-  },
-  "productAvailability": "ONLINE_AND_INSTORE",
-  "productRange": "STANDARD",
-  "productUrls": "https://www.migros.ch/fr/product/220633555510",
-  "title": "Filet de porc ",
-  "uid": 100003248
- },
- {
-  "breadcrumb": [
-   {
-    "id": "7494730",
-    "name": "Viandes & poissons",
-    "slugs": [
-     "viandes-poissons"
-    ]
-   },
-   {
-    "id": "7494748",
-    "name": "Charcuterie",
-    "slugs": [
-     "viandes-poissons",
-     "charcuterie"
-    ]
-   },
-   {
-    "id": "7494851",
-    "name": "Jambon cuit, roulés & fumés",
-    "slugs": [
-     "viandes-poissons",
-     "charcuterie",
-     "jambon-cuit-roules-fumes"
-    ]
-   },
-   {
-    "id": "7495305",
-    "name": "Jambons & palettes",
-    "slugs": [
-     "viandes-poissons",
-     "charcuterie",
-     "jambon-cuit-roules-fumes",
-     "jambons-palettes"
-    ]
-   }
-  ],
-  "description": "Mini-noix de jambon Quick · fumée, cuite",
-  "gtins": [
-   "7617027612166"
-  ],
-  "imageTransparent": {
-   "cdn": "rokka",
-   "url": "https://image.migros.ch/d/{stack}/5d95f810813c5dc0a886db04555db8090720c96e/mini-noix-de-jambon-quick-fumee-cuite.png"
-  },
-  "images": [
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/5d95f810813c5dc0a886db04555db8090720c96e/mini-noix-de-jambon-quick-fumee-cuite.jpg"
-   },
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/b5d4e67eeec4769a1d002ac4988abdc1c2f50593.jpg"
-   }
-  ],
-  "isConsignmentProduct": false,
-  "isMgbCompatible": true,
-  "migrosId": "233600410910",
-  "migrosOnlineId": "226601",
-  "name": "Mini-noix de jambon Quick",
-  "offer": {
-   "badges": [
-    {
-     "description": "33%",
-     "enrichedDescription": "33%",
-     "rawDescription": "33%",
-     "type": "PERCENTAGE_PROMOTION"
-    }
-   ],
-   "channel": {
-    "offerType": "OFFLINE",
-    "region": "national"
-   },
-   "displayPrice": true,
-   "isNewOffer": false,
-   "isNotMorningDeliverable": false,
-   "isVariableWeight": true,
-   "maxOrderableQuantityV2": 96,
-   "pictos": [
-    {
-     "description": "Suisse",
-     "imagePath": "https://media.www.migros.ch/product-display/media/,/pictures/pictos/CH?v=1793295392",
-     "type": "REGION"
-    }
-   ],
-   "price": {
-    "advertisedDisplayValue": "2.95",
-    "advertisedValue": 2.95,
-    "displayUnitPrice": false,
-    "effectiveDisplayValue": "2.95",
-    "effectiveValue": 2.95,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 2.95
-    }
-   },
-   "priceInsteadOfLabel": "au lieu de",
-   "promotionDateRange": {
-    "endDate": "2026-12-30",
-    "startDate": "2026-11-12"
-   },
-   "promotionPrice": {
-    "advertisedDisplayValue": "1.95",
-    "advertisedValue": 1.95,
-    "displayUnitPrice": true,
-    "effectiveDisplayValue": "1.95",
-    "effectiveValue": 1.95,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 1.95
-    }
-   },
-   "quantity": "100 g",
-   "quantityPrice": "1.95/100g",
-   "type": "STANDARD"
-  },
-  "productAvailability": "ONLINE_AND_INSTORE",
-  "productRange": "STANDARD",
-  "productUrls": "https://www.migros.ch/fr/product/233600410910",
-  "title": "Mini-noix de jambon Quick · fumée, cuite",
-  "uid": 100042536,
-  "versioning": "fumée, cuite"
- },
- {
-  "brand": "Migros",
-  "breadcrumb": [
-   {
-    "id": "7494730",
-    "name": "Viandes & poissons",
-    "slugs": [
-     "viandes-poissons"
-    ]
-   },
-   {
-    "id": "7494749",
-    "name": "Poissons",
-    "slugs": [
-     "viandes-poissons",
-     "poissons"
-    ]
-   },
-   {
-    "id": "7494860",
-    "name": "Saumon & poissons fumés",
-    "slugs": [
-     "viandes-poissons",
-     "poissons",
-     "saumon-poissons-fumes"
-    ]
-   }
-  ],
-  "description": "Migros · Saumon fumé",
-  "gtins": [
-   "7613404843932"
-  ],
-  "imageTransparent": {
-   "cdn": "rokka",
-   "url": "https://image.migros.ch/d/{stack}/740fcc2de976af083c2cf49b7eba95c5ba47fcb3/migros-saumon-fume.png"
-  },
-  "images": [
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/740fcc2de976af083c2cf49b7eba95c5ba47fcb3/migros-saumon-fume.jpg"
-   },
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/eff2c9b99e4308278eb3657650abfa8ccd9ce3ab.jpg"
-   }
-  ],
-  "isConsignmentProduct": false,
-  "isMgbCompatible": true,
-  "migrosId": "251360202400",
-  "migrosOnlineId": "7133587",
-  "name": "Saumon fumé",
-  "offer": {
-   "badges": [
-    {
-     "description": "33%",
-     "enrichedDescription": "33%",
-     "rawDescription": "33%",
-     "type": "PERCENTAGE_PROMOTION"
-    }
-   ],
-   "channel": {
-    "offerType": "OFFLINE",
-    "region": "national"
-   },
-   "displayPrice": true,
-   "isNewOffer": false,
-   "isNotMorningDeliverable": false,
-   "isVariableWeight": false,
-   "maxOrderableQuantityV2": 96,
-   "price": {
-    "advertisedDisplayValue": "13.50",
-    "advertisedValue": 13.5,
-    "displayUnitPrice": false,
-    "effectiveDisplayValue": "13.50",
-    "effectiveValue": 13.5,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 4.5
-    }
-   },
-   "priceInsteadOfLabel": "au lieu de",
-   "promotionDateRange": {
-    "endDate": "2026-12-24",
-    "startDate": "2026-12-17"
-   },
-   "promotionPrice": {
-    "advertisedDisplayValue": "8.95",
-    "advertisedValue": 8.95,
-    "displayUnitPrice": true,
-    "effectiveDisplayValue": "8.95",
-    "effectiveValue": 8.95,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 2.98
-    }
-   },
-   "quantity": "300g",
-   "quantityPrice": "2.98/100g",
-   "type": "STANDARD"
-  },
-  "productAvailability": "ONLINE_AND_INSTORE",
-  "productRange": "STANDARD",
-  "productUrls": "https://www.migros.ch/fr/product/251360202400",
-  "title": "Migros · Saumon fumé",
-  "uid": 100065513
- },
- {
-  "breadcrumb": [
-   {
-    "id": "7494730",
-    "name": "Viandes & poissons",
-    "slugs": [
-     "viandes-poissons"
-    ]
-   },
-   {
-    "id": "7494749",
-    "name": "Poissons",
-    "slugs": [
-     "viandes-poissons",
-     "poissons"
-    ]
-   },
-   {
-    "id": "7494858",
-    "name": "Poissons frais & coquillages",
-    "slugs": [
-     "viandes-poissons",
-     "poissons",
-     "poissons-frais-coquillages"
-    ]
-   }
-  ],
-  "description": "Huîtres sans couteau ·  12 pièces",
-  "gtins": [
-   "7623186755415"
-  ],
-  "imageTransparent": {
-   "cdn": "rokka",
-   "url": "https://image.migros.ch/d/{stack}/f21772175f3a51774f6aa5dd97cfb699e35a8dc6/huitres-sans-couteau-12-pieces.png"
-  },
-  "images": [
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/f21772175f3a51774f6aa5dd97cfb699e35a8dc6/huitres-sans-couteau-12-pieces.jpg"
-   },
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/60ca0fc7f9b78c60e550a75ffd26c6adb5e6042d.jpg"
-   }
-  ],
-  "isConsignmentProduct": false,
-  "isMgbCompatible": true,
-  "migrosId": "251425002700",
-  "name": "Huîtres sans couteau",
-  "offer": {
-   "badges": [
-    {
-     "description": "50%",
-     "enrichedDescription": "50%",
-     "rawDescription": "50%",
-     "type": "PERCENTAGE_PROMOTION"
-    }
-   ],
-   "channel": {
-    "offerType": "OFFLINE",
-    "region": "national"
-   },
-   "displayPrice": true,
-   "isNewOffer": false,
-   "isNotMorningDeliverable": false,
-   "isVariableWeight": true,
-   "maxOrderableQuantityV2": 96,
-   "price": {
-    "advertisedDisplayValue": "19.90",
-    "advertisedValue": 19.9,
-    "displayUnitPrice": false,
-    "effectiveDisplayValue": "19.90",
-    "effectiveValue": 19.9,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 2
-    }
-   },
-   "priceInsteadOfLabel": "au lieu de",
-   "promotionDateRange": {
-    "endDate": "2026-12-24",
-    "startDate": "2026-12-17"
-   },
-   "promotionPrice": {
-    "advertisedDisplayValue": "9.95",
-    "advertisedValue": 9.95,
-    "displayUnitPrice": true,
-    "effectiveDisplayValue": "9.95",
-    "effectiveValue": 9.95,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 1
-    }
-   },
-   "quantity": "1kg",
-   "quantityPrice": "1.–/100g",
-   "type": "STANDARD"
-  },
-  "productAvailability": "INSTORE_ONLY",
-  "productRange": "STANDARD",
-  "productUrls": "https://www.migros.ch/fr/product/251425002700",
-  "title": "Huîtres sans couteau ·  12 pièces",
-  "uid": 100202606,
-  "versioning": " 12 pièces"
- },
- {
-  "brand": "Migros",
-  "breadcrumb": [
-   {
-    "id": "7494730",
-    "name": "Viandes & poissons",
-    "slugs": [
-     "viandes-poissons"
-    ]
-   },
-   {
-    "id": "7494747",
-    "name": "Viandes & volaille",
-    "slugs": [
-     "viandes-poissons",
-     "viandes-volaille"
-    ]
-   },
-   {
-    "id": "7494842",
-    "name": "Viande hachée & steak haché",
-    "slugs": [
-     "viandes-poissons",
-     "viandes-volaille",
-     "viande-hachee-steak-hache"
-    ]
-   }
-  ],
-  "description": "Migros · Viande hachée de bœuf",
-  "gtins": [
-   "7623186246548"
-  ],
-  "imageTransparent": {
-   "cdn": "rokka",
-   "url": "https://image.migros.ch/d/{stack}/473f03b512e34d491122f5ede50c60fb19d3181b/migros-viande-hachee-de-boeuf.png"
-  },
-  "images": [
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/473f03b512e34d491122f5ede50c60fb19d3181b/migros-viande-hachee-de-boeuf.jpg"
-   },
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/a2f43458a4da4b0753027cfae15bc695f668426a.jpg"
-   }
-  ],
-  "isConsignmentProduct": false,
-  "isMgbCompatible": true,
-  "migrosId": "220220070100",
-  "migrosOnlineId": "15033927",
-  "name": "Viande hachée de bœuf",
-  "offer": {
-   "badges": [
-    {
-     "description": "Hit",
-     "enrichedDescription": "Hit",
-     "rawDescription": "Hit",
-     "type": "HIT_PROMOTION"
-    }
-   ],
-   "channel": {
-    "offerType": "OFFLINE",
-    "region": "national"
-   },
-   "displayPrice": true,
-   "isNewOffer": false,
-   "isNotMorningDeliverable": false,
-   "isVariableWeight": false,
-   "maxOrderableQuantityV2": 96,
-   "pictos": [
-    {
-     "description": "Suisse",
-     "imagePath": "https://media.www.migros.ch/product-display/media/,/pictures/pictos/CH?v=1793295392",
-     "type": "REGION"
-    }
-   ],
-   "price": {
-    "advertisedDisplayValue": "9.75",
-    "advertisedValue": 9.75,
-    "displayUnitPrice": true,
-    "effectiveDisplayValue": "9.75",
-    "effectiveValue": 9.75,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 1.39
-    }
-   },
-   "priceInsteadOfLabel": "au lieu de",
-   "promotionDateRange": {
-    "endDate": "2026-12-31",
-    "startDate": "2026-12-17"
-   },
-   "promotionPrice": {
-    "advertisedDisplayValue": "9.75",
-    "advertisedValue": 9.75,
-    "displayUnitPrice": true,
-    "effectiveDisplayValue": "9.75",
-    "effectiveValue": 9.75,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 1.39
-    }
-   },
-   "quantity": "700g",
-   "quantityPrice": "1.39/100g",
-   "type": "STANDARD"
-  },
-  "productAvailability": "ONLINE_AND_INSTORE",
-  "productRange": "STANDARD",
-  "productUrls": "https://www.migros.ch/fr/product/220220070100",
-  "title": "Migros · Viande hachée de bœuf",
-  "uid": 100143387
  },
  {
   "breadcrumb": [
@@ -3602,7 +2432,7 @@
    "displayPrice": true,
    "isNewOffer": false,
    "isNotMorningDeliverable": false,
-   "isVariableWeight": true,
+   "isVariableWeight": false,
    "maxOrderableQuantityV2": 96,
    "price": {
     "advertisedDisplayValue": "5.–",
@@ -3642,6 +2472,836 @@
   "productUrls": "https://www.migros.ch/fr/product/220260055592",
   "title": "Migros · Entrecôte de bœuf",
   "uid": 100042343
+ },
+ {
+  "brand": "Migros",
+  "breadcrumb": [
+   {
+    "id": "7494730",
+    "name": "Viandes & poissons",
+    "slugs": [
+     "viandes-poissons"
+    ]
+   },
+   {
+    "id": "7494749",
+    "name": "Poissons",
+    "slugs": [
+     "viandes-poissons",
+     "poissons"
+    ]
+   },
+   {
+    "id": "7494858",
+    "name": "Poissons frais & coquillages",
+    "slugs": [
+     "viandes-poissons",
+     "poissons",
+     "poissons-frais-coquillages"
+    ]
+   }
+  ],
+  "description": "Migros · Suprême de cabillaud",
+  "gtins": [
+   "7623187027436"
+  ],
+  "imageTransparent": {
+   "cdn": "rokka",
+   "url": "https://image.migros.ch/d/{stack}/e8191852b5a3bfa2074ec2781ffd390c3e5db67d/migros-supreme-de-cabillaud.png"
+  },
+  "images": [
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/e8191852b5a3bfa2074ec2781ffd390c3e5db67d/migros-supreme-de-cabillaud.jpg"
+   },
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/2a90eb449e6b52279b448bf056e0066902679843.jpg"
+   }
+  ],
+  "isConsignmentProduct": false,
+  "isMgbCompatible": true,
+  "migrosId": "251104934400",
+  "name": "Suprême de cabillaud",
+  "offer": {
+   "badges": [
+    {
+     "description": "44%",
+     "enrichedDescription": "44%",
+     "rawDescription": "44%",
+     "type": "PERCENTAGE_PROMOTION"
+    }
+   ],
+   "channel": {
+    "offerType": "OFFLINE",
+    "region": "national"
+   },
+   "displayPrice": true,
+   "isNewOffer": false,
+   "isNotMorningDeliverable": false,
+   "isVariableWeight": false,
+   "maxOrderableQuantityV2": 96,
+   "price": {
+    "advertisedDisplayValue": "26.75",
+    "advertisedValue": 26.75,
+    "displayUnitPrice": false,
+    "effectiveDisplayValue": "26.75",
+    "effectiveValue": 26.75,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 5.95
+    }
+   },
+   "priceInsteadOfLabel": "au lieu de",
+   "promotionDateRange": {
+    "endDate": "2026-12-24",
+    "startDate": "2026-12-17"
+   },
+   "promotionPrice": {
+    "advertisedDisplayValue": "14.95",
+    "advertisedValue": 14.95,
+    "displayUnitPrice": true,
+    "effectiveDisplayValue": "14.95",
+    "effectiveValue": 14.95,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 3.32
+    }
+   },
+   "quantity": "450g",
+   "quantityPrice": "3.32/100g",
+   "type": "STANDARD"
+  },
+  "productAvailability": "INSTORE_ONLY",
+  "productRange": "STANDARD",
+  "productUrls": "https://www.migros.ch/fr/product/251104934400",
+  "title": "Migros · Suprême de cabillaud",
+  "uid": 100214603
+ },
+ {
+  "breadcrumb": [
+   {
+    "id": "7494730",
+    "name": "Viandes & poissons",
+    "slugs": [
+     "viandes-poissons"
+    ]
+   },
+   {
+    "id": "7494748",
+    "name": "Charcuterie",
+    "slugs": [
+     "viandes-poissons",
+     "charcuterie"
+    ]
+   },
+   {
+    "id": "7494851",
+    "name": "Jambon cuit, roulés & fumés",
+    "slugs": [
+     "viandes-poissons",
+     "charcuterie",
+     "jambon-cuit-roules-fumes"
+    ]
+   },
+   {
+    "id": "7495304",
+    "name": "Jambon cuit en tranches",
+    "slugs": [
+     "viandes-poissons",
+     "charcuterie",
+     "jambon-cuit-roules-fumes",
+     "jambon-cuit-en-tranches"
+    ]
+   }
+  ],
+  "description": "Jambon",
+  "gtins": [
+   "7623186105968"
+  ],
+  "imageTransparent": {
+   "cdn": "rokka",
+   "url": "https://image.migros.ch/d/{stack}/44cd104996553c5a9a07281cff9ca38bfc9c2b35/jambon.png"
+  },
+  "images": [
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/44cd104996553c5a9a07281cff9ca38bfc9c2b35/jambon.jpg"
+   },
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/56381730bbeff693c19b615eeec5d0a668a5dccd.jpg"
+   }
+  ],
+  "isConsignmentProduct": false,
+  "isMgbCompatible": true,
+  "migrosId": "231502055610",
+  "migrosOnlineId": "10313642",
+  "name": "Jambon",
+  "offer": {
+   "badges": [
+    {
+     "description": "21%",
+     "enrichedDescription": "21%",
+     "rawDescription": "21%",
+     "type": "PERCENTAGE_PROMOTION"
+    }
+   ],
+   "channel": {
+    "offerType": "OFFLINE",
+    "region": "national"
+   },
+   "displayPrice": true,
+   "isNewOffer": false,
+   "isNotMorningDeliverable": false,
+   "isVariableWeight": false,
+   "maxOrderableQuantityV2": 96,
+   "pictos": [
+    {
+     "description": "Suisse",
+     "imagePath": "https://media.www.migros.ch/product-display/media/,/pictures/pictos/CH?v=1793295392",
+     "type": "REGION"
+    }
+   ],
+   "price": {
+    "advertisedDisplayValue": "7.60",
+    "advertisedValue": 7.6,
+    "displayUnitPrice": false,
+    "effectiveDisplayValue": "7.60",
+    "effectiveValue": 7.6,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 2.39
+    }
+   },
+   "priceInsteadOfLabel": "au lieu de",
+   "promotionDateRange": {
+    "endDate": "2026-12-31",
+    "startDate": "2026-12-17"
+   },
+   "promotionPrice": {
+    "advertisedDisplayValue": "5.95",
+    "advertisedValue": 5.95,
+    "displayUnitPrice": true,
+    "effectiveDisplayValue": "5.95",
+    "effectiveValue": 5.95,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 1.86
+    }
+   },
+   "quantity": "2 x 160g",
+   "quantityPrice": "1.86/100g",
+   "type": "STANDARD"
+  },
+  "productAvailability": "ONLINE_AND_INSTORE",
+  "productRange": "STANDARD",
+  "productUrls": "https://www.migros.ch/fr/product/231502055610",
+  "title": "Jambon",
+  "uid": 100112115
+ },
+ {
+  "brand": "Citterio",
+  "breadcrumb": [
+   {
+    "id": "7494730",
+    "name": "Viandes & poissons",
+    "slugs": [
+     "viandes-poissons"
+    ]
+   },
+   {
+    "id": "7494748",
+    "name": "Charcuterie",
+    "slugs": [
+     "viandes-poissons",
+     "charcuterie"
+    ]
+   },
+   {
+    "id": "7494854",
+    "name": "Salamis & saucisses sèches",
+    "slugs": [
+     "viandes-poissons",
+     "charcuterie",
+     "salamis-saucisses-seches"
+    ]
+   },
+   {
+    "id": "7495306",
+    "name": "A la pièce",
+    "slugs": [
+     "viandes-poissons",
+     "charcuterie",
+     "salamis-saucisses-seches",
+     "a-la-piece"
+    ]
+   }
+  ],
+  "description": "Citterio · Salami milano",
+  "gtins": [
+   "2125794000000",
+   "7617027551274"
+  ],
+  "imageTransparent": {
+   "cdn": "rokka",
+   "url": "https://image.migros.ch/d/{stack}/62fa6aebafc51b7077ac87dada92f537f8d7d9ef/citterio-salami-milano.png"
+  },
+  "images": [
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/62fa6aebafc51b7077ac87dada92f537f8d7d9ef/citterio-salami-milano.jpg"
+   },
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/be52aef43891406470f32f654792001c5a5b47c4.jpg"
+   }
+  ],
+  "isConsignmentProduct": false,
+  "isMgbCompatible": true,
+  "migrosId": "232300116000",
+  "name": "Salami milano",
+  "offer": {
+   "badges": [
+    {
+     "description": "20%",
+     "enrichedDescription": "20%",
+     "rawDescription": "20%",
+     "type": "PERCENTAGE_PROMOTION"
+    }
+   ],
+   "channel": {
+    "offerType": "OFFLINE",
+    "region": "national"
+   },
+   "displayPrice": true,
+   "isNewOffer": false,
+   "isNotMorningDeliverable": false,
+   "isVariableWeight": false,
+   "maxOrderableQuantityV2": 96,
+   "price": {
+    "advertisedDisplayValue": "4.85",
+    "advertisedValue": 4.85,
+    "displayUnitPrice": false,
+    "effectiveDisplayValue": "4.85",
+    "effectiveValue": 4.85,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 4.86
+    }
+   },
+   "priceInsteadOfLabel": "au lieu de",
+   "promotionDateRange": {
+    "endDate": "2026-12-31",
+    "startDate": "2026-12-17"
+   },
+   "promotionPrice": {
+    "advertisedDisplayValue": "3.85",
+    "advertisedValue": 3.85,
+    "displayUnitPrice": true,
+    "effectiveDisplayValue": "3.85",
+    "effectiveValue": 3.85,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 3.85
+    }
+   },
+   "quantity": "100 g",
+   "quantityPrice": "3.85/100g",
+   "type": "STANDARD"
+  },
+  "productAvailability": "INSTORE_ONLY",
+  "productRange": "STANDARD",
+  "productUrls": "https://www.migros.ch/fr/product/232300116000",
+  "title": "Citterio · Salami milano",
+  "uid": 100000627
+ },
+ {
+  "breadcrumb": [
+   {
+    "id": "7494730",
+    "name": "Viandes & poissons",
+    "slugs": [
+     "viandes-poissons"
+    ]
+   },
+   {
+    "id": "7494748",
+    "name": "Charcuterie",
+    "slugs": [
+     "viandes-poissons",
+     "charcuterie"
+    ]
+   },
+   {
+    "id": "7494851",
+    "name": "Jambon cuit, roulés & fumés",
+    "slugs": [
+     "viandes-poissons",
+     "charcuterie",
+     "jambon-cuit-roules-fumes"
+    ]
+   },
+   {
+    "id": "7495305",
+    "name": "Jambons & palettes",
+    "slugs": [
+     "viandes-poissons",
+     "charcuterie",
+     "jambon-cuit-roules-fumes",
+     "jambons-palettes"
+    ]
+   }
+  ],
+  "description": "Noix de jambon Quick · fumé, cuit",
+  "gtins": [
+   "7613269018568"
+  ],
+  "imageTransparent": {
+   "cdn": "rokka",
+   "url": "https://image.migros.ch/d/{stack}/51b803af19c29628a917b46e90ed2f153ae8fbf7/noix-de-jambon-quick-fume-cuit.png"
+  },
+  "images": [
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/51b803af19c29628a917b46e90ed2f153ae8fbf7/noix-de-jambon-quick-fume-cuit.jpg"
+   },
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/6720ad617dd0fd5b40931065e010bd55e332ca7b.jpg"
+   }
+  ],
+  "isConsignmentProduct": false,
+  "isMgbCompatible": true,
+  "migrosId": "233600401010",
+  "migrosOnlineId": "220710",
+  "name": "Noix de jambon Quick",
+  "offer": {
+   "badges": [
+    {
+     "description": "33%",
+     "enrichedDescription": "33%",
+     "rawDescription": "33%",
+     "type": "PERCENTAGE_PROMOTION"
+    }
+   ],
+   "channel": {
+    "offerType": "OFFLINE",
+    "region": "national"
+   },
+   "displayPrice": true,
+   "isNewOffer": false,
+   "isNotMorningDeliverable": false,
+   "isVariableWeight": true,
+   "maxOrderableQuantityV2": 96,
+   "pictos": [
+    {
+     "description": "Suisse",
+     "imagePath": "https://media.www.migros.ch/product-display/media/,/pictures/pictos/CH?v=1793295392",
+     "type": "REGION"
+    }
+   ],
+   "price": {
+    "advertisedDisplayValue": "2.95",
+    "advertisedValue": 2.95,
+    "displayUnitPrice": false,
+    "effectiveDisplayValue": "2.95",
+    "effectiveValue": 2.95,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 2.95
+    }
+   },
+   "priceInsteadOfLabel": "au lieu de",
+   "promotionDateRange": {
+    "endDate": "2026-12-30",
+    "startDate": "2026-10-29"
+   },
+   "promotionPrice": {
+    "advertisedDisplayValue": "1.95",
+    "advertisedValue": 1.95,
+    "displayUnitPrice": true,
+    "effectiveDisplayValue": "1.95",
+    "effectiveValue": 1.95,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 1.95
+    }
+   },
+   "quantity": "100 g",
+   "quantityPrice": "1.95/100g",
+   "type": "STANDARD"
+  },
+  "productAvailability": "ONLINE_AND_INSTORE",
+  "productRange": "STANDARD",
+  "productUrls": "https://www.migros.ch/fr/product/233600401010",
+  "title": "Noix de jambon Quick · fumé, cuit",
+  "uid": 100038448,
+  "versioning": "fumé, cuit"
+ },
+ {
+  "breadcrumb": [
+   {
+    "id": "7494730",
+    "name": "Viandes & poissons",
+    "slugs": [
+     "viandes-poissons"
+    ]
+   },
+   {
+    "id": "7494748",
+    "name": "Charcuterie",
+    "slugs": [
+     "viandes-poissons",
+     "charcuterie"
+    ]
+   },
+   {
+    "id": "7494855",
+    "name": "Saucisses à cuire & cervelas",
+    "slugs": [
+     "viandes-poissons",
+     "charcuterie",
+     "saucisses-a-cuire-cervelas"
+    ]
+   },
+   {
+    "id": "7495310",
+    "name": "Saucisses à griller",
+    "slugs": [
+     "viandes-poissons",
+     "charcuterie",
+     "saucisses-a-cuire-cervelas",
+     "saucisses-a-griller"
+    ]
+   }
+  ],
+  "description": "Chipolatas",
+  "gtins": [
+   "7617100233691"
+  ],
+  "imageTransparent": {
+   "cdn": "rokka",
+   "url": "https://image.migros.ch/d/{stack}/80deac59a4c67f7d7e84d51d2838bd851c2f0e2b/chipolatas.png"
+  },
+  "images": [
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/80deac59a4c67f7d7e84d51d2838bd851c2f0e2b/chipolatas.jpg"
+   },
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/46bb4d6bdd16d12b39287c2a3679e3af80ac34e5.jpg"
+   }
+  ],
+  "isConsignmentProduct": false,
+  "isMgbCompatible": true,
+  "migrosId": "230113955510",
+  "migrosOnlineId": "6477121",
+  "name": "Chipolatas",
+  "offer": {
+   "badges": [
+    {
+     "description": "21%",
+     "enrichedDescription": "21%",
+     "rawDescription": "21%",
+     "type": "PERCENTAGE_PROMOTION"
+    }
+   ],
+   "channel": {
+    "offerType": "OFFLINE",
+    "region": "national"
+   },
+   "displayPrice": true,
+   "isNewOffer": false,
+   "isNotMorningDeliverable": false,
+   "isVariableWeight": false,
+   "maxOrderableQuantityV2": 96,
+   "pictos": [
+    {
+     "description": "Suisse",
+     "imagePath": "https://media.www.migros.ch/product-display/media/,/pictures/pictos/CH?v=1793295392",
+     "type": "REGION"
+    }
+   ],
+   "price": {
+    "advertisedDisplayValue": "7.–",
+    "advertisedValue": 7,
+    "displayUnitPrice": false,
+    "effectiveDisplayValue": "7.–",
+    "effectiveValue": 7,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 1.76
+    }
+   },
+   "priceInsteadOfLabel": "au lieu de",
+   "promotionDateRange": {
+    "endDate": "2026-12-31",
+    "startDate": "2026-12-17"
+   },
+   "promotionPrice": {
+    "advertisedDisplayValue": "5.50",
+    "advertisedValue": 5.5,
+    "displayUnitPrice": true,
+    "effectiveDisplayValue": "5.50",
+    "effectiveValue": 5.5,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 1.38
+    }
+   },
+   "quantity": "2 x 200g",
+   "quantityPrice": "1.38/100g",
+   "type": "STANDARD"
+  },
+  "productAvailability": "ONLINE_AND_INSTORE",
+  "productRange": "STANDARD",
+  "productUrls": "https://www.migros.ch/fr/product/230113955510",
+  "title": "Chipolatas",
+  "uid": 100031204
+ },
+ {
+  "breadcrumb": [
+   {
+    "id": "7494730",
+    "name": "Viandes & poissons",
+    "slugs": [
+     "viandes-poissons"
+    ]
+   },
+   {
+    "id": "7494748",
+    "name": "Charcuterie",
+    "slugs": [
+     "viandes-poissons",
+     "charcuterie"
+    ]
+   },
+   {
+    "id": "7494851",
+    "name": "Jambon cuit, roulés & fumés",
+    "slugs": [
+     "viandes-poissons",
+     "charcuterie",
+     "jambon-cuit-roules-fumes"
+    ]
+   },
+   {
+    "id": "7495305",
+    "name": "Jambons & palettes",
+    "slugs": [
+     "viandes-poissons",
+     "charcuterie",
+     "jambon-cuit-roules-fumes",
+     "jambons-palettes"
+    ]
+   }
+  ],
+  "description": "Palette Quick",
+  "gtins": [
+   "7613404745144"
+  ],
+  "imageTransparent": {
+   "cdn": "rokka",
+   "url": "https://image.migros.ch/d/{stack}/eda98c9d86e2c7c1a4c58f08e99a22e107d89152/palette-quick.png"
+  },
+  "images": [
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/eda98c9d86e2c7c1a4c58f08e99a22e107d89152/palette-quick.jpg"
+   },
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/e27ad5a6a5f7ea8cd52a82d0757fbf8e8189241e.jpg"
+   }
+  ],
+  "isConsignmentProduct": false,
+  "isMgbCompatible": true,
+  "migrosId": "233600200910",
+  "migrosOnlineId": "8062728",
+  "name": "Palette Quick",
+  "offer": {
+   "badges": [
+    {
+     "description": "33%",
+     "enrichedDescription": "33%",
+     "rawDescription": "33%",
+     "type": "PERCENTAGE_PROMOTION"
+    }
+   ],
+   "channel": {
+    "offerType": "OFFLINE",
+    "region": "national"
+   },
+   "displayPrice": true,
+   "isNewOffer": false,
+   "isNotMorningDeliverable": false,
+   "isVariableWeight": true,
+   "maxOrderableQuantityV2": 96,
+   "pictos": [
+    {
+     "description": "Suisse",
+     "imagePath": "https://media.www.migros.ch/product-display/media/,/pictures/pictos/CH?v=1793295392",
+     "type": "REGION"
+    }
+   ],
+   "price": {
+    "advertisedDisplayValue": "2.50",
+    "advertisedValue": 2.5,
+    "displayUnitPrice": false,
+    "effectiveDisplayValue": "2.50",
+    "effectiveValue": 2.5,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 2.51
+    }
+   },
+   "priceInsteadOfLabel": "au lieu de",
+   "promotionDateRange": {
+    "endDate": "2026-12-30",
+    "startDate": "2026-10-29"
+   },
+   "promotionPrice": {
+    "advertisedDisplayValue": "1.65",
+    "advertisedValue": 1.65,
+    "displayUnitPrice": true,
+    "effectiveDisplayValue": "1.65",
+    "effectiveValue": 1.65,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 1.65
+    }
+   },
+   "quantity": "100 g",
+   "quantityPrice": "1.65/100g",
+   "type": "STANDARD"
+  },
+  "productAvailability": "ONLINE_AND_INSTORE",
+  "productRange": "STANDARD",
+  "productUrls": "https://www.migros.ch/fr/product/233600200910",
+  "title": "Palette Quick",
+  "uid": 100093433
+ },
+ {
+  "brand": "Migros",
+  "breadcrumb": [
+   {
+    "id": "7494730",
+    "name": "Viandes & poissons",
+    "slugs": [
+     "viandes-poissons"
+    ]
+   },
+   {
+    "id": "7494747",
+    "name": "Viandes & volaille",
+    "slugs": [
+     "viandes-poissons",
+     "viandes-volaille"
+    ]
+   },
+   {
+    "id": "7494844",
+    "name": "Veau, agneau & cheval",
+    "slugs": [
+     "viandes-poissons",
+     "viandes-volaille",
+     "veau-agneau-cheval"
+    ]
+   }
+  ],
+  "description": "Migros · Filet d’agneau",
+  "gtins": [
+   "7623186629488"
+  ],
+  "imageTransparent": {
+   "cdn": "rokka",
+   "url": "https://image.migros.ch/d/{stack}/e28f9d22a3f80b59b21464e6d54300c597d44617/migros-filet-dagneau.png"
+  },
+  "images": [
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/e28f9d22a3f80b59b21464e6d54300c597d44617/migros-filet-dagneau.jpg"
+   },
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/1e180202de6ca176ef84ef7050507166415bf69f.jpg"
+   }
+  ],
+  "isConsignmentProduct": false,
+  "isMgbCompatible": true,
+  "migrosId": "220860055492",
+  "migrosOnlineId": "13305128",
+  "name": "Filet d’agneau",
+  "offer": {
+   "badges": [
+    {
+     "description": "20%",
+     "enrichedDescription": "20%",
+     "rawDescription": "20%",
+     "type": "PERCENTAGE_PROMOTION"
+    }
+   ],
+   "channel": {
+    "offerType": "OFFLINE",
+    "region": "national"
+   },
+   "displayPrice": true,
+   "isNewOffer": false,
+   "isNotMorningDeliverable": false,
+   "isVariableWeight": true,
+   "maxOrderableQuantityV2": 96,
+   "price": {
+    "advertisedDisplayValue": "3.70",
+    "advertisedValue": 3.7,
+    "displayUnitPrice": false,
+    "effectiveDisplayValue": "3.70",
+    "effectiveValue": 3.7,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 3.69
+    }
+   },
+   "priceInsteadOfLabel": "au lieu de",
+   "promotionDateRange": {
+    "endDate": "2026-12-30",
+    "startDate": "2026-12-03"
+   },
+   "promotionPrice": {
+    "advertisedDisplayValue": "2.95",
+    "advertisedValue": 2.95,
+    "displayUnitPrice": true,
+    "effectiveDisplayValue": "2.95",
+    "effectiveValue": 2.95,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 2.95
+    }
+   },
+   "quantity": "100 g",
+   "quantityPrice": "2.95/100g",
+   "type": "STANDARD"
+  },
+  "productAvailability": "ONLINE_AND_INSTORE",
+  "productRange": "STANDARD",
+  "productUrls": "https://www.migros.ch/fr/product/220860055492",
+  "title": "Migros · Filet d’agneau",
+  "uid": 100183525
  },
  {
   "brand": "Migros",
@@ -3860,6 +3520,122 @@
   "uid": 100176335
  },
  {
+  "brand": "Rapelli",
+  "breadcrumb": [
+   {
+    "id": "7494730",
+    "name": "Viandes & poissons",
+    "slugs": [
+     "viandes-poissons"
+    ]
+   },
+   {
+    "id": "7494748",
+    "name": "Charcuterie",
+    "slugs": [
+     "viandes-poissons",
+     "charcuterie"
+    ]
+   },
+   {
+    "id": "7494857",
+    "name": "Pâté, terrines & foie gras",
+    "slugs": [
+     "viandes-poissons",
+     "charcuterie",
+     "pate-terrines-foie-gras"
+    ]
+   }
+  ],
+  "description": "Rapelli · Terrines aux morilles",
+  "gtins": [
+   "7610582687020",
+   "7617027985178"
+  ],
+  "imageTransparent": {
+   "cdn": "rokka",
+   "url": "https://image.migros.ch/d/{stack}/dde6b3758d6fd0a7d324f44df2be67aa1920aa89/rapelli-terrines-aux-morilles.png"
+  },
+  "images": [
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/dde6b3758d6fd0a7d324f44df2be67aa1920aa89/rapelli-terrines-aux-morilles.jpg"
+   },
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/04c639084894272a0e442dc1595ba1c2d00af5c4.jpg"
+   }
+  ],
+  "isConsignmentProduct": false,
+  "isMgbCompatible": true,
+  "migrosId": "236794375700",
+  "migrosOnlineId": "4987858",
+  "name": "Terrines aux morilles",
+  "offer": {
+   "badges": [
+    {
+     "description": "30%",
+     "enrichedDescription": "30%",
+     "rawDescription": "30%",
+     "type": "PERCENTAGE_PROMOTION"
+    }
+   ],
+   "channel": {
+    "offerType": "OFFLINE",
+    "region": "national"
+   },
+   "displayPrice": true,
+   "isNewOffer": false,
+   "isNotMorningDeliverable": false,
+   "isVariableWeight": false,
+   "maxOrderableQuantityV2": 96,
+   "pictos": [
+    {
+     "description": "Suisse",
+     "imagePath": "https://media.www.migros.ch/product-display/media/,/pictures/pictos/CH?v=1793295392",
+     "type": "REGION"
+    }
+   ],
+   "price": {
+    "advertisedDisplayValue": "9.90",
+    "advertisedValue": 9.9,
+    "displayUnitPrice": false,
+    "effectiveDisplayValue": "9.90",
+    "effectiveValue": 9.9,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 3.79
+    }
+   },
+   "priceInsteadOfLabel": "au lieu de",
+   "promotionDateRange": {
+    "endDate": "2026-12-31",
+    "startDate": "2026-12-17"
+   },
+   "promotionPrice": {
+    "advertisedDisplayValue": "6.90",
+    "advertisedValue": 6.9,
+    "displayUnitPrice": true,
+    "effectiveDisplayValue": "6.90",
+    "effectiveValue": 6.9,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 2.65
+    }
+   },
+   "quantity": "2 x 130g",
+   "quantityPrice": "2.65/100g",
+   "type": "STANDARD"
+  },
+  "productAvailability": "ONLINE_AND_INSTORE",
+  "productRange": "STANDARD",
+  "productUrls": "https://www.migros.ch/fr/product/236794375700",
+  "title": "Rapelli · Terrines aux morilles",
+  "uid": 100000663
+ },
+ {
   "brand": "Spécialité Suisse",
   "breadcrumb": [
    {
@@ -3984,6 +3760,368 @@
   "title": "Spécialité Suisse · Jambon cru des Grisons · en tranches ultrafines",
   "uid": 100127224,
   "versioning": "en tranches ultrafines"
+ },
+ {
+  "brand": "Optigal",
+  "breadcrumb": [
+   {
+    "id": "7494730",
+    "name": "Viandes & poissons",
+    "slugs": [
+     "viandes-poissons"
+    ]
+   },
+   {
+    "id": "7494747",
+    "name": "Viandes & volaille",
+    "slugs": [
+     "viandes-poissons",
+     "viandes-volaille"
+    ]
+   },
+   {
+    "id": "7494845",
+    "name": "Poulet, dinde & canard",
+    "slugs": [
+     "viandes-poissons",
+     "viandes-volaille",
+     "poulet-dinde-canard"
+    ]
+   }
+  ],
+  "description": "Optigal · Escalopes de poulet · 2 pièces",
+  "gtins": [
+   "7623187056139"
+  ],
+  "imageTransparent": {
+   "cdn": "rokka",
+   "url": "https://image.migros.ch/d/{stack}/11206d78114d5b276269856f564440f6590e931f/optigal-escalopes-de-poulet-2-pieces.png"
+  },
+  "images": [
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/11206d78114d5b276269856f564440f6590e931f/optigal-escalopes-de-poulet-2-pieces.jpg"
+   },
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/4e1340dc5195fa63f86f588897bf2b20011874f1.jpg"
+   }
+  ],
+  "isConsignmentProduct": false,
+  "isMgbCompatible": true,
+  "migrosId": "241100402200",
+  "migrosOnlineId": "17775916",
+  "name": "Escalopes de poulet",
+  "offer": {
+   "badges": [
+    {
+     "description": "15%",
+     "enrichedDescription": "15%",
+     "rawDescription": "15%",
+     "type": "PERCENTAGE_PROMOTION"
+    }
+   ],
+   "channel": {
+    "offerType": "OFFLINE",
+    "region": "national"
+   },
+   "displayPrice": true,
+   "isNewOffer": false,
+   "isNotMorningDeliverable": false,
+   "isVariableWeight": true,
+   "maxOrderableQuantityV2": 96,
+   "pictos": [
+    {
+     "description": "Suisse",
+     "imagePath": "https://media.www.migros.ch/product-display/media/,/pictures/pictos/CH?v=1793295392",
+     "type": "REGION"
+    }
+   ],
+   "price": {
+    "advertisedDisplayValue": "3.30",
+    "advertisedValue": 3.3,
+    "displayUnitPrice": false,
+    "effectiveDisplayValue": "3.30",
+    "effectiveValue": 3.3,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 3.31
+    }
+   },
+   "priceInsteadOfLabel": "au lieu de",
+   "promotionDateRange": {
+    "endDate": "2026-12-31",
+    "startDate": "2026-12-17"
+   },
+   "promotionPrice": {
+    "advertisedDisplayValue": "2.80",
+    "advertisedValue": 2.8,
+    "displayUnitPrice": true,
+    "effectiveDisplayValue": "2.80",
+    "effectiveValue": 2.8,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 2.8
+    }
+   },
+   "quantity": "2 pièces",
+   "quantityPrice": "2.80/100g",
+   "type": "STANDARD"
+  },
+  "productAvailability": "ONLINE_AND_INSTORE",
+  "productRange": "STANDARD",
+  "productUrls": "https://www.migros.ch/fr/product/241100402200",
+  "title": "Optigal · Escalopes de poulet · 2 pièces",
+  "uid": 100219127,
+  "versioning": "2 pièces"
+ },
+ {
+  "brand": "M-Classic",
+  "breadcrumb": [
+   {
+    "id": "7494730",
+    "name": "Viandes & poissons",
+    "slugs": [
+     "viandes-poissons"
+    ]
+   },
+   {
+    "id": "7494748",
+    "name": "Charcuterie",
+    "slugs": [
+     "viandes-poissons",
+     "charcuterie"
+    ]
+   },
+   {
+    "id": "7494851",
+    "name": "Jambon cuit, roulés & fumés",
+    "slugs": [
+     "viandes-poissons",
+     "charcuterie",
+     "jambon-cuit-roules-fumes"
+    ]
+   },
+   {
+    "id": "7495305",
+    "name": "Jambons & palettes",
+    "slugs": [
+     "viandes-poissons",
+     "charcuterie",
+     "jambon-cuit-roules-fumes",
+     "jambons-palettes"
+    ]
+   }
+  ],
+  "description": "M-Classic · Jambon roulé Quick",
+  "gtins": [
+   "7617100018793"
+  ],
+  "imageTransparent": {
+   "cdn": "rokka",
+   "url": "https://image.migros.ch/d/{stack}/917298b73ee1f2f6a5aec6f94109623a50faddbd/m-classic-jambon-roule-quick.png"
+  },
+  "images": [
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/917298b73ee1f2f6a5aec6f94109623a50faddbd/m-classic-jambon-roule-quick.jpg"
+   },
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/d718aea69304cb45b049f00b5f6071e7ad10c60a.jpg"
+   }
+  ],
+  "isConsignmentProduct": false,
+  "isMgbCompatible": true,
+  "migrosId": "233600100900",
+  "migrosOnlineId": "226309",
+  "name": "Jambon roulé Quick",
+  "offer": {
+   "badges": [
+    {
+     "description": "33%",
+     "enrichedDescription": "33%",
+     "rawDescription": "33%",
+     "type": "PERCENTAGE_PROMOTION"
+    }
+   ],
+   "channel": {
+    "offerType": "OFFLINE",
+    "region": "national"
+   },
+   "displayPrice": true,
+   "isNewOffer": false,
+   "isNotMorningDeliverable": false,
+   "isVariableWeight": true,
+   "maxOrderableQuantityV2": 96,
+   "pictos": [
+    {
+     "description": "Suisse",
+     "imagePath": "https://media.www.migros.ch/product-display/media/,/pictures/pictos/CH?v=1793295392",
+     "type": "REGION"
+    }
+   ],
+   "price": {
+    "advertisedDisplayValue": "2.40",
+    "advertisedValue": 2.4,
+    "displayUnitPrice": false,
+    "effectiveDisplayValue": "2.40",
+    "effectiveValue": 2.4,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 2.4
+    }
+   },
+   "priceInsteadOfLabel": "au lieu de",
+   "promotionDateRange": {
+    "endDate": "2026-12-30",
+    "startDate": "2026-10-29"
+   },
+   "promotionPrice": {
+    "advertisedDisplayValue": "1.60",
+    "advertisedValue": 1.6,
+    "displayUnitPrice": true,
+    "effectiveDisplayValue": "1.60",
+    "effectiveValue": 1.6,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 1.6
+    }
+   },
+   "quantity": "100 g",
+   "quantityPrice": "1.60/100g",
+   "type": "STANDARD"
+  },
+  "productAvailability": "ONLINE_AND_INSTORE",
+  "productRange": "STANDARD",
+  "productUrls": "https://www.migros.ch/fr/product/233600100900",
+  "title": "M-Classic · Jambon roulé Quick",
+  "uid": 100042294
+ },
+ {
+  "brand": "Die Butter",
+  "breadcrumb": [
+   {
+    "id": "7494731",
+    "name": "Produits laitiers, œufs & plats préparés frais",
+    "slugs": [
+     "produits-laitiers-ufs-plats-prep"
+    ]
+   },
+   {
+    "id": "7494751",
+    "name": "Lait, beurre & œufs",
+    "slugs": [
+     "produits-laitiers-ufs-plats-prep",
+     "lait-beurre-ufs"
+    ]
+   },
+   {
+    "id": "7494869",
+    "name": "Beurres & margarines",
+    "slugs": [
+     "produits-laitiers-ufs-plats-prep",
+     "lait-beurre-ufs",
+     "beurres-margarines"
+    ]
+   },
+   {
+    "id": "7495320",
+    "name": "Beurre",
+    "slugs": [
+     "produits-laitiers-ufs-plats-prep",
+     "lait-beurre-ufs",
+     "beurres-margarines",
+     "beurre"
+    ]
+   }
+  ],
+  "description": "Die Butter · Beurre",
+  "gtins": [
+   "7610128739091"
+  ],
+  "imageTransparent": {
+   "cdn": "rokka",
+   "url": "https://image.migros.ch/d/{stack}/92dca23fb011b6ba812713555734ae9b3c6dd60e/die-butter-beurre.png"
+  },
+  "images": [
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/92dca23fb011b6ba812713555734ae9b3c6dd60e/die-butter-beurre.jpg"
+   }
+  ],
+  "isConsignmentProduct": false,
+  "isMgbCompatible": true,
+  "migrosId": "204241100000",
+  "migrosOnlineId": "4977199",
+  "name": "Beurre",
+  "offer": {
+   "badges": [
+    {
+     "description": "1.30",
+     "enrichedDescription": "<strong>1.30</strong> de moins",
+     "rawDescription": "1.30 de moins",
+     "type": "PRICE_PROMOTION"
+    }
+   ],
+   "channel": {
+    "offerType": "OFFLINE",
+    "region": "national"
+   },
+   "displayPrice": true,
+   "isNewOffer": false,
+   "isNotMorningDeliverable": false,
+   "isVariableWeight": false,
+   "maxOrderableQuantityV2": 96,
+   "pictos": [
+    {
+     "description": "Suisse",
+     "imagePath": "https://media.www.migros.ch/product-display/media/,/pictures/pictos/CH?v=1793295392",
+     "type": "REGION"
+    }
+   ],
+   "price": {
+    "advertisedDisplayValue": "15.80",
+    "advertisedValue": 15.8,
+    "displayUnitPrice": false,
+    "effectiveDisplayValue": "15.80",
+    "effectiveValue": 15.8,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 1.59
+    }
+   },
+   "priceInsteadOfLabel": "au lieu de",
+   "promotionDateRange": {
+    "endDate": "2026-12-24",
+    "startDate": "2026-12-17"
+   },
+   "promotionPrice": {
+    "advertisedDisplayValue": "14.50",
+    "advertisedValue": 14.5,
+    "displayUnitPrice": true,
+    "effectiveDisplayValue": "14.50",
+    "effectiveValue": 14.5,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 1.45
+    }
+   },
+   "quantity": "4 x 250g",
+   "quantityPrice": "1.45/100g",
+   "type": "STANDARD"
+  },
+  "productAvailability": "ONLINE_AND_INSTORE",
+  "productRange": "STANDARD",
+  "productUrls": "https://www.migros.ch/fr/product/204241100000",
+  "title": "Die Butter · Beurre",
+  "uid": 100049058
  },
  {
   "brand": "Tête de moine",
@@ -4239,242 +4377,6 @@
   "versioning": "Nature"
  },
  {
-  "brand": "Tartare",
-  "breadcrumb": [
-   {
-    "id": "7494731",
-    "name": "Produits laitiers, œufs & plats préparés frais",
-    "slugs": [
-     "produits-laitiers-ufs-plats-prep"
-    ]
-   },
-   {
-    "id": "7494752",
-    "name": "Fromages",
-    "slugs": [
-     "produits-laitiers-ufs-plats-prep",
-     "fromages"
-    ]
-   },
-   {
-    "id": "7494878",
-    "name": "Snacks, apéritifs & fromages pour les enfants",
-    "slugs": [
-     "produits-laitiers-ufs-plats-prep",
-     "fromages",
-     "snacks-aperitifs-fromages-pour-l"
-    ]
-   },
-   {
-    "id": "7495341",
-    "name": "Snacks & apértifis",
-    "slugs": [
-     "produits-laitiers-ufs-plats-prep",
-     "fromages",
-     "snacks-aperitifs-fromages-pour-l",
-     "snacks-apertifis"
-    ]
-   }
-  ],
-  "description": "Tartare · Apérifrais",
-  "gtins": [
-   "3480342931205",
-   "3480343231007",
-   "7617003116022"
-  ],
-  "imageTransparent": {
-   "cdn": "rokka",
-   "url": "https://image.migros.ch/d/{stack}/435e07ec2c3cad79b89be7fcf8e923a71060f7b9/tartare-aperifrais.png"
-  },
-  "images": [
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/435e07ec2c3cad79b89be7fcf8e923a71060f7b9/tartare-aperifrais.jpg"
-   }
-  ],
-  "isConsignmentProduct": false,
-  "isMgbCompatible": true,
-  "migrosId": "212613700000",
-  "name": "Apérifrais",
-  "offer": {
-   "badges": [
-    {
-     "description": "21%",
-     "enrichedDescription": "21%",
-     "rawDescription": "21%",
-     "type": "PERCENTAGE_PROMOTION"
-    }
-   ],
-   "channel": {
-    "offerType": "OFFLINE",
-    "region": "national"
-   },
-   "displayPrice": true,
-   "isNewOffer": false,
-   "isNotMorningDeliverable": false,
-   "isVariableWeight": false,
-   "maxOrderableQuantityV2": 96,
-   "price": {
-    "advertisedDisplayValue": "8.80",
-    "advertisedValue": 8.8,
-    "displayUnitPrice": false,
-    "effectiveDisplayValue": "8.80",
-    "effectiveValue": 8.8,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 4.42
-    }
-   },
-   "priceInsteadOfLabel": "au lieu de",
-   "promotionDateRange": {
-    "endDate": "2026-12-24",
-    "startDate": "2026-12-17"
-   },
-   "promotionPrice": {
-    "advertisedDisplayValue": "6.95",
-    "advertisedValue": 6.95,
-    "displayUnitPrice": true,
-    "effectiveDisplayValue": "6.95",
-    "effectiveValue": 6.95,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 3.48
-    }
-   },
-   "quantity": "2 x 100g",
-   "quantityPrice": "3.48/100g",
-   "type": "STANDARD"
-  },
-  "productAvailability": "INSTORE_ONLY",
-  "productRange": "STANDARD",
-  "productUrls": "https://www.migros.ch/fr/product/212613700000",
-  "title": "Tartare · Apérifrais",
-  "uid": 100109352
- },
- {
-  "brand": "Die Butter",
-  "breadcrumb": [
-   {
-    "id": "7494731",
-    "name": "Produits laitiers, œufs & plats préparés frais",
-    "slugs": [
-     "produits-laitiers-ufs-plats-prep"
-    ]
-   },
-   {
-    "id": "7494751",
-    "name": "Lait, beurre & œufs",
-    "slugs": [
-     "produits-laitiers-ufs-plats-prep",
-     "lait-beurre-ufs"
-    ]
-   },
-   {
-    "id": "7494869",
-    "name": "Beurres & margarines",
-    "slugs": [
-     "produits-laitiers-ufs-plats-prep",
-     "lait-beurre-ufs",
-     "beurres-margarines"
-    ]
-   },
-   {
-    "id": "7495320",
-    "name": "Beurre",
-    "slugs": [
-     "produits-laitiers-ufs-plats-prep",
-     "lait-beurre-ufs",
-     "beurres-margarines",
-     "beurre"
-    ]
-   }
-  ],
-  "description": "Die Butter · Beurre",
-  "gtins": [
-   "7610128739091"
-  ],
-  "imageTransparent": {
-   "cdn": "rokka",
-   "url": "https://image.migros.ch/d/{stack}/92dca23fb011b6ba812713555734ae9b3c6dd60e/die-butter-beurre.png"
-  },
-  "images": [
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/92dca23fb011b6ba812713555734ae9b3c6dd60e/die-butter-beurre.jpg"
-   }
-  ],
-  "isConsignmentProduct": false,
-  "isMgbCompatible": true,
-  "migrosId": "204241100000",
-  "migrosOnlineId": "4977199",
-  "name": "Beurre",
-  "offer": {
-   "badges": [
-    {
-     "description": "1.30",
-     "enrichedDescription": "<strong>1.30</strong> de moins",
-     "rawDescription": "1.30 de moins",
-     "type": "PRICE_PROMOTION"
-    }
-   ],
-   "channel": {
-    "offerType": "OFFLINE",
-    "region": "national"
-   },
-   "displayPrice": true,
-   "isNewOffer": false,
-   "isNotMorningDeliverable": false,
-   "isVariableWeight": false,
-   "maxOrderableQuantityV2": 96,
-   "pictos": [
-    {
-     "description": "Suisse",
-     "imagePath": "https://media.www.migros.ch/product-display/media/,/pictures/pictos/CH?v=1793295392",
-     "type": "REGION"
-    }
-   ],
-   "price": {
-    "advertisedDisplayValue": "15.80",
-    "advertisedValue": 15.8,
-    "displayUnitPrice": false,
-    "effectiveDisplayValue": "15.80",
-    "effectiveValue": 15.8,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 1.59
-    }
-   },
-   "priceInsteadOfLabel": "au lieu de",
-   "promotionDateRange": {
-    "endDate": "2026-12-24",
-    "startDate": "2026-12-17"
-   },
-   "promotionPrice": {
-    "advertisedDisplayValue": "14.50",
-    "advertisedValue": 14.5,
-    "displayUnitPrice": true,
-    "effectiveDisplayValue": "14.50",
-    "effectiveValue": 14.5,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 1.45
-    }
-   },
-   "quantity": "4 x 250g",
-   "quantityPrice": "1.45/100g",
-   "type": "STANDARD"
-  },
-  "productAvailability": "ONLINE_AND_INSTORE",
-  "productRange": "STANDARD",
-  "productUrls": "https://www.migros.ch/fr/product/204241100000",
-  "title": "Die Butter · Beurre",
-  "uid": 100049058
- },
- {
   "breadcrumb": [
    {
     "id": "7494731",
@@ -4692,6 +4594,121 @@
   "versioning": "53 g+, importés, élevage en plein air"
  },
  {
+  "brand": "Tartare",
+  "breadcrumb": [
+   {
+    "id": "7494731",
+    "name": "Produits laitiers, œufs & plats préparés frais",
+    "slugs": [
+     "produits-laitiers-ufs-plats-prep"
+    ]
+   },
+   {
+    "id": "7494752",
+    "name": "Fromages",
+    "slugs": [
+     "produits-laitiers-ufs-plats-prep",
+     "fromages"
+    ]
+   },
+   {
+    "id": "7494878",
+    "name": "Snacks, apéritifs & fromages pour les enfants",
+    "slugs": [
+     "produits-laitiers-ufs-plats-prep",
+     "fromages",
+     "snacks-aperitifs-fromages-pour-l"
+    ]
+   },
+   {
+    "id": "7495341",
+    "name": "Snacks & apértifis",
+    "slugs": [
+     "produits-laitiers-ufs-plats-prep",
+     "fromages",
+     "snacks-aperitifs-fromages-pour-l",
+     "snacks-apertifis"
+    ]
+   }
+  ],
+  "description": "Tartare · Apérifrais",
+  "gtins": [
+   "3480342931205",
+   "3480343231007",
+   "7617003116022"
+  ],
+  "imageTransparent": {
+   "cdn": "rokka",
+   "url": "https://image.migros.ch/d/{stack}/435e07ec2c3cad79b89be7fcf8e923a71060f7b9/tartare-aperifrais.png"
+  },
+  "images": [
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/435e07ec2c3cad79b89be7fcf8e923a71060f7b9/tartare-aperifrais.jpg"
+   }
+  ],
+  "isConsignmentProduct": false,
+  "isMgbCompatible": true,
+  "migrosId": "212613700000",
+  "name": "Apérifrais",
+  "offer": {
+   "badges": [
+    {
+     "description": "21%",
+     "enrichedDescription": "21%",
+     "rawDescription": "21%",
+     "type": "PERCENTAGE_PROMOTION"
+    }
+   ],
+   "channel": {
+    "offerType": "OFFLINE",
+    "region": "national"
+   },
+   "displayPrice": true,
+   "isNewOffer": false,
+   "isNotMorningDeliverable": false,
+   "isVariableWeight": false,
+   "maxOrderableQuantityV2": 96,
+   "price": {
+    "advertisedDisplayValue": "8.80",
+    "advertisedValue": 8.8,
+    "displayUnitPrice": false,
+    "effectiveDisplayValue": "8.80",
+    "effectiveValue": 8.8,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 4.42
+    }
+   },
+   "priceInsteadOfLabel": "au lieu de",
+   "promotionDateRange": {
+    "endDate": "2026-12-24",
+    "startDate": "2026-12-17"
+   },
+   "promotionPrice": {
+    "advertisedDisplayValue": "6.95",
+    "advertisedValue": 6.95,
+    "displayUnitPrice": true,
+    "effectiveDisplayValue": "6.95",
+    "effectiveValue": 6.95,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "100g",
+     "value": 3.48
+    }
+   },
+   "quantity": "2 x 100g",
+   "quantityPrice": "3.48/100g",
+   "type": "STANDARD"
+  },
+  "productAvailability": "INSTORE_ONLY",
+  "productRange": "STANDARD",
+  "productUrls": "https://www.migros.ch/fr/product/212613700000",
+  "title": "Tartare · Apérifrais",
+  "uid": 100109352
+ },
+ {
   "brand": "Da Emilio",
   "breadcrumb": [
    {
@@ -4805,113 +4822,6 @@
   "title": "Da Emilio · Grana Padano DOP · râpé",
   "uid": 100002521,
   "versioning": "râpé"
- },
- {
-  "brand": "Nutella",
-  "breadcrumb": [
-   {
-    "id": "7494733",
-    "name": "Boulangerie, pâtisserie & petit déjeuner",
-    "slugs": [
-     "boulangerie-patisserie-petit-dej"
-    ]
-   },
-   {
-    "id": "7494768",
-    "name": "Confitures, pâtes à tartiner & miels",
-    "slugs": [
-     "boulangerie-patisserie-petit-dej",
-     "confitures-pates-a-tartiner-miel"
-    ]
-   },
-   {
-    "id": "7494946",
-    "name": "Pâtes à tartiner",
-    "slugs": [
-     "boulangerie-patisserie-petit-dej",
-     "confitures-pates-a-tartiner-miel",
-     "pates-a-tartiner"
-    ]
-   }
-  ],
-  "description": "Nutella · Pâte à tartiner",
-  "gtins": [
-   "8000500082379",
-   "3017620401473",
-   "8000500166819",
-   "3017624010701"
-  ],
-  "imageTransparent": {
-   "cdn": "rokka",
-   "url": "https://image.migros.ch/d/{stack}/3d53ac90fcf13b21459194591ba14da1070baba7/nutella-pate-a-tartiner.png"
-  },
-  "images": [
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/3d53ac90fcf13b21459194591ba14da1070baba7/nutella-pate-a-tartiner.jpg"
-   }
-  ],
-  "isConsignmentProduct": false,
-  "isMgbCompatible": true,
-  "migrosId": "151210200000",
-  "migrosOnlineId": "220755",
-  "name": "Pâte à tartiner",
-  "offer": {
-   "badges": [
-    {
-     "description": "Hit",
-     "enrichedDescription": "Hit",
-     "rawDescription": "Hit",
-     "type": "HIT_PROMOTION"
-    }
-   ],
-   "channel": {
-    "offerType": "OFFLINE",
-    "region": "national"
-   },
-   "displayPrice": true,
-   "isNewOffer": false,
-   "isNotMorningDeliverable": false,
-   "isVariableWeight": false,
-   "maxOrderableQuantityV2": 96,
-   "price": {
-    "advertisedDisplayValue": "6.60",
-    "advertisedValue": 6.6,
-    "displayUnitPrice": true,
-    "effectiveDisplayValue": "6.60",
-    "effectiveValue": 6.6,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 0.66
-    }
-   },
-   "priceInsteadOfLabel": "au lieu de",
-   "promotionDateRange": {
-    "endDate": "2026-12-24",
-    "startDate": "2026-12-17"
-   },
-   "promotionPrice": {
-    "advertisedDisplayValue": "6.60",
-    "advertisedValue": 6.6,
-    "displayUnitPrice": true,
-    "effectiveDisplayValue": "6.60",
-    "effectiveValue": 6.6,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "100g",
-     "value": 0.66
-    }
-   },
-   "quantity": "1000g",
-   "quantityPrice": "0.66/100g",
-   "type": "STANDARD"
-  },
-  "productAvailability": "ONLINE_AND_INSTORE",
-  "productRange": "STANDARD",
-  "productUrls": "https://www.migros.ch/fr/product/151210200000",
-  "title": "Nutella · Pâte à tartiner",
-  "uid": 100038476
  },
  {
   "brand": "Petit Bonheur",
@@ -5840,6 +5750,120 @@
   "uid": 100190019
  },
  {
+  "brand": "Migros Home",
+  "breadcrumb": [
+   {
+    "id": "30009301",
+    "name": "Ménage & nettoyage",
+    "slugs": [
+     "menage-nettoyage"
+    ]
+   },
+   {
+    "id": "30009359",
+    "name": "Essentiels de la maison",
+    "slugs": [
+     "menage-nettoyage",
+     "essentiels-de-la-maison"
+    ]
+   },
+   {
+    "id": "30009379",
+    "name": "Quincaillerie & fournitures ménagères",
+    "slugs": [
+     "menage-nettoyage",
+     "essentiels-de-la-maison",
+     "quincaillerie-fournitures-menage"
+    ]
+   },
+   {
+    "id": "30009385",
+    "name": "Outils & quincaillerie générale",
+    "slugs": [
+     "menage-nettoyage",
+     "essentiels-de-la-maison",
+     "quincaillerie-fournitures-menage",
+     "outils-quincaillerie-generale"
+    ]
+   }
+  ],
+  "description": "Migros Home · Allume-gaz · noir",
+  "gtins": [
+   "7628871325188"
+  ],
+  "imageTransparent": {
+   "cdn": "rokka",
+   "url": "https://image.migros.ch/d/{stack}/09daf7668f59057e2ed3a30861be3af9df4bf8c8/migros-home-allume-gaz-noir.png"
+  },
+  "images": [
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/09daf7668f59057e2ed3a30861be3af9df4bf8c8/migros-home-allume-gaz-noir.jpg"
+   }
+  ],
+  "isConsignmentProduct": false,
+  "isMgbCompatible": true,
+  "migrosId": "724288800000",
+  "name": "Allume-gaz",
+  "offer": {
+   "badges": [
+    {
+     "description": "50%",
+     "enrichedDescription": "50%",
+     "rawDescription": "50%",
+     "type": "PERCENTAGE_PROMOTION"
+    }
+   ],
+   "channel": {
+    "offerType": "OFFLINE",
+    "region": "national"
+   },
+   "displayPrice": true,
+   "isNewOffer": false,
+   "isNotMorningDeliverable": false,
+   "isVariableWeight": false,
+   "maxOrderableQuantityV2": 96,
+   "price": {
+    "advertisedDisplayValue": "11.90",
+    "advertisedValue": 11.9,
+    "displayUnitPrice": false,
+    "effectiveDisplayValue": "11.90",
+    "effectiveValue": 11.9,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "piece",
+     "value": 5.96
+    }
+   },
+   "priceInsteadOfLabel": "au lieu de",
+   "promotionDateRange": {
+    "endDate": "2026-12-24",
+    "startDate": "2026-10-29"
+   },
+   "promotionPrice": {
+    "advertisedDisplayValue": "5.95",
+    "advertisedValue": 5.95,
+    "displayUnitPrice": true,
+    "effectiveDisplayValue": "5.95",
+    "effectiveValue": 5.95,
+    "multiplier": 1,
+    "unitPrice": {
+     "unit": "piece",
+     "value": 2.98
+    }
+   },
+   "quantity": "1 pièce",
+   "quantityPrice": "2.98/pièce",
+   "type": "STANDARD"
+  },
+  "productAvailability": "INSTORE_ONLY",
+  "productRange": "STANDARD",
+  "productUrls": "https://www.migros.ch/fr/product/724288800000",
+  "title": "Migros Home · Allume-gaz · noir",
+  "uid": 100146572,
+  "versioning": "noir"
+ },
+ {
   "breadcrumb": [
    {
     "id": "30009561",
@@ -6447,6 +6471,139 @@
     ]
    },
    {
+    "id": "30009678",
+    "name": "Accessoires",
+    "slugs": [
+     "mode-accessoires",
+     "accessoires"
+    ]
+   },
+   {
+    "id": "30009683",
+    "name": "Casquettes & chapeaux",
+    "slugs": [
+     "mode-accessoires",
+     "accessoires",
+     "casquettes-chapeaux"
+    ]
+   }
+  ],
+  "description": "Migros Essentials · Set polaire pour femme",
+  "gtins": [
+   "7621361676616"
+  ],
+  "imageTransparent": {
+   "cdn": "rokka",
+   "url": "https://image.migros.ch/d/{stack}/a67cd5e9fc4993a88ae29d2cd00285a310c14b52/migros-essentials-set-polaire-pour-femme.png"
+  },
+  "images": [
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/a67cd5e9fc4993a88ae29d2cd00285a310c14b52/migros-essentials-set-polaire-pour-femme.jpg"
+   },
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/2a964717312229c94aa0a356e71e5153f748714c.jpg"
+   },
+   {
+    "cdn": "rokka",
+    "url": "https://image.migros.ch/d/{stack}/889bcf5a334d24e8319b697d31ffa6fd983ad1a1.jpg"
+   }
+  ],
+  "isConsignmentProduct": false,
+  "isMgbCompatible": true,
+  "migrosId": "863930500020",
+  "name": "Set polaire pour femme",
+  "offer": {
+   "badges": [
+    {
+     "description": "Hit",
+     "enrichedDescription": "Hit",
+     "rawDescription": "Hit",
+     "type": "HIT_PROMOTION"
+    }
+   ],
+   "channel": {
+    "offerType": "OFFLINE",
+    "region": "national"
+   },
+   "displayPrice": true,
+   "isNewOffer": false,
+   "isNotMorningDeliverable": false,
+   "isVariableWeight": false,
+   "maxOrderableQuantityV2": 96,
+   "price": {
+    "advertisedDisplayValue": "14.95",
+    "advertisedValue": 14.95,
+    "displayUnitPrice": false,
+    "effectiveDisplayValue": "14.95",
+    "effectiveValue": 14.95,
+    "multiplier": 1
+   },
+   "priceInsteadOfLabel": "au lieu de",
+   "promotionDateRange": {
+    "endDate": "2027-01-06",
+    "startDate": "2026-11-12"
+   },
+   "promotionPrice": {
+    "advertisedDisplayValue": "14.95",
+    "advertisedValue": 14.95,
+    "displayUnitPrice": false,
+    "effectiveDisplayValue": "14.95",
+    "effectiveValue": 14.95,
+    "multiplier": 1
+   },
+   "quantity": "1 pièce",
+   "type": "STANDARD"
+  },
+  "productAvailability": "INSTORE_ONLY",
+  "productRange": "VARIANT",
+  "productUrls": "https://www.migros.ch/fr/product/863930500020",
+  "title": "Migros Essentials · Set polaire pour femme",
+  "uid": 100230132,
+  "variants": {
+   "baseProductMigrosId": "863930500000",
+   "declinations": [
+    {
+     "declinationOptions": {
+      "size": "one size",
+      "color": "noir"
+     },
+     "migrosId": "863930500020"
+    }
+   ],
+   "mainVariantMigrosId": "863930500020",
+   "variantOptions": [
+    {
+     "currentValue": "noir",
+     "dimensionKey": "color",
+     "dimensionName": "Couleur",
+     "options": [
+      "noir"
+     ]
+    },
+    {
+     "currentValue": "one size",
+     "dimensionKey": "size",
+     "dimensionName": "Taille",
+     "options": [
+      "one size"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "brand": "Migros Essentials",
+  "breadcrumb": [
+   {
+    "id": "30009644",
+    "name": "Mode & accessoires",
+    "slugs": [
+     "mode-accessoires"
+    ]
+   },
+   {
     "id": "30009645",
     "name": "Vêtements femme",
     "slugs": [
@@ -6604,306 +6761,6 @@
   }
  },
  {
-  "brand": "Migros Essentials",
-  "breadcrumb": [
-   {
-    "id": "30009644",
-    "name": "Mode & accessoires",
-    "slugs": [
-     "mode-accessoires"
-    ]
-   },
-   {
-    "id": "30009678",
-    "name": "Accessoires",
-    "slugs": [
-     "mode-accessoires",
-     "accessoires"
-    ]
-   },
-   {
-    "id": "30009683",
-    "name": "Casquettes & chapeaux",
-    "slugs": [
-     "mode-accessoires",
-     "accessoires",
-     "casquettes-chapeaux"
-    ]
-   }
-  ],
-  "description": "Migros Essentials · Set polaire pour femme",
-  "gtins": [
-   "7621361676616"
-  ],
-  "imageTransparent": {
-   "cdn": "rokka",
-   "url": "https://image.migros.ch/d/{stack}/a67cd5e9fc4993a88ae29d2cd00285a310c14b52/migros-essentials-set-polaire-pour-femme.png"
-  },
-  "images": [
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/a67cd5e9fc4993a88ae29d2cd00285a310c14b52/migros-essentials-set-polaire-pour-femme.jpg"
-   },
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/2a964717312229c94aa0a356e71e5153f748714c.jpg"
-   },
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/889bcf5a334d24e8319b697d31ffa6fd983ad1a1.jpg"
-   }
-  ],
-  "isConsignmentProduct": false,
-  "isMgbCompatible": true,
-  "migrosId": "863930500020",
-  "name": "Set polaire pour femme",
-  "offer": {
-   "badges": [
-    {
-     "description": "Hit",
-     "enrichedDescription": "Hit",
-     "rawDescription": "Hit",
-     "type": "HIT_PROMOTION"
-    }
-   ],
-   "channel": {
-    "offerType": "OFFLINE",
-    "region": "national"
-   },
-   "displayPrice": true,
-   "isNewOffer": false,
-   "isNotMorningDeliverable": false,
-   "isVariableWeight": false,
-   "maxOrderableQuantityV2": 96,
-   "price": {
-    "advertisedDisplayValue": "14.95",
-    "advertisedValue": 14.95,
-    "displayUnitPrice": false,
-    "effectiveDisplayValue": "14.95",
-    "effectiveValue": 14.95,
-    "multiplier": 1
-   },
-   "priceInsteadOfLabel": "au lieu de",
-   "promotionDateRange": {
-    "endDate": "2027-01-06",
-    "startDate": "2026-11-12"
-   },
-   "promotionPrice": {
-    "advertisedDisplayValue": "14.95",
-    "advertisedValue": 14.95,
-    "displayUnitPrice": false,
-    "effectiveDisplayValue": "14.95",
-    "effectiveValue": 14.95,
-    "multiplier": 1
-   },
-   "quantity": "1 pièce",
-   "type": "STANDARD"
-  },
-  "productAvailability": "INSTORE_ONLY",
-  "productRange": "VARIANT",
-  "productUrls": "https://www.migros.ch/fr/product/863930500020",
-  "title": "Migros Essentials · Set polaire pour femme",
-  "uid": 100230132,
-  "variants": {
-   "baseProductMigrosId": "863930500000",
-   "declinations": [
-    {
-     "declinationOptions": {
-      "color": "noir",
-      "size": "one size"
-     },
-     "migrosId": "863930500020"
-    }
-   ],
-   "mainVariantMigrosId": "863930500020",
-   "variantOptions": [
-    {
-     "currentValue": "noir",
-     "dimensionKey": "color",
-     "dimensionName": "Couleur",
-     "options": [
-      "noir"
-     ]
-    },
-    {
-     "currentValue": "one size",
-     "dimensionKey": "size",
-     "dimensionName": "Taille",
-     "options": [
-      "one size"
-     ]
-    }
-   ]
-  }
- },
- {
-  "brand": "Migros Essentials",
-  "breadcrumb": [
-   {
-    "id": "30009644",
-    "name": "Mode & accessoires",
-    "slugs": [
-     "mode-accessoires"
-    ]
-   },
-   {
-    "id": "30009664",
-    "name": "Vêtements homme",
-    "slugs": [
-     "mode-accessoires",
-     "vetements-homme"
-    ]
-   },
-   {
-    "id": "30009665",
-    "name": "Sous-vêtements & pyjamas",
-    "slugs": [
-     "mode-accessoires",
-     "vetements-homme",
-     "sous-vetements-pyjamas"
-    ]
-   },
-   {
-    "id": "30009668",
-    "name": "Pyjamas & vêtements d'intérieur",
-    "slugs": [
-     "mode-accessoires",
-     "vetements-homme",
-     "sous-vetements-pyjamas",
-     "pyjamas-vetements-dinterieur"
-    ]
-   }
-  ],
-  "description": "Migros Essentials · Pyjama pour homme · Better Cotton",
-  "gtins": [
-   "7621361671383"
-  ],
-  "imageTransparent": {
-   "cdn": "rokka",
-   "url": "https://image.migros.ch/d/{stack}/1e6a7730906462cdaffecca8caf7e861fb1951fa/migros-essentials-better-cotton-pyjama-pour-homme.png"
-  },
-  "images": [
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/1e6a7730906462cdaffecca8caf7e861fb1951fa/migros-essentials-better-cotton-pyjama-pour-homme.jpg"
-   }
-  ],
-  "isConsignmentProduct": false,
-  "isMgbCompatible": true,
-  "migrosId": "822810200680",
-  "name": "Pyjama pour homme",
-  "offer": {
-   "badges": [
-    {
-     "description": "Hit",
-     "enrichedDescription": "Hit",
-     "rawDescription": "Hit",
-     "type": "HIT_PROMOTION"
-    }
-   ],
-   "channel": {
-    "offerType": "OFFLINE",
-    "region": "national"
-   },
-   "displayPrice": true,
-   "isNewOffer": false,
-   "isNotMorningDeliverable": false,
-   "isVariableWeight": false,
-   "maxOrderableQuantityV2": 96,
-   "price": {
-    "advertisedDisplayValue": "29.95",
-    "advertisedValue": 29.95,
-    "displayUnitPrice": false,
-    "effectiveDisplayValue": "29.95",
-    "effectiveValue": 29.95,
-    "multiplier": 1
-   },
-   "priceInsteadOfLabel": "au lieu de",
-   "promotionDateRange": {
-    "endDate": "2026-12-23",
-    "startDate": "2026-10-29"
-   },
-   "promotionPrice": {
-    "advertisedDisplayValue": "29.95",
-    "advertisedValue": 29.95,
-    "displayUnitPrice": false,
-    "effectiveDisplayValue": "29.95",
-    "effectiveValue": 29.95,
-    "multiplier": 1
-   },
-   "quantity": "1 pièce",
-   "type": "STANDARD"
-  },
-  "productAvailability": "INSTORE_ONLY",
-  "productRange": "VARIANT",
-  "productUrls": "https://www.migros.ch/fr/product/822810200680",
-  "title": "Migros Essentials · Pyjama pour homme · Better Cotton",
-  "uid": 100229190,
-  "variants": {
-   "baseProductMigrosId": "822810200000",
-   "declinations": [
-    {
-     "declinationOptions": {
-      "color": "gris",
-      "size": "S"
-     },
-     "migrosId": "822810200680"
-    },
-    {
-     "declinationOptions": {
-      "color": "gris",
-      "size": "M"
-     },
-     "migrosId": "822810200780"
-    },
-    {
-     "declinationOptions": {
-      "color": "gris",
-      "size": "L"
-     },
-     "migrosId": "822810200880"
-    },
-    {
-     "declinationOptions": {
-      "color": "gris",
-      "size": "XL"
-     },
-     "migrosId": "822810200980"
-    },
-    {
-     "declinationOptions": {
-      "color": "gris",
-      "size": "XXL"
-     },
-     "migrosId": "822810201080"
-    }
-   ],
-   "mainVariantMigrosId": "822810200680",
-   "variantOptions": [
-    {
-     "currentValue": "gris",
-     "dimensionKey": "color",
-     "dimensionName": "Couleur",
-     "options": [
-      "gris"
-     ]
-    },
-    {
-     "currentValue": "S",
-     "dimensionKey": "size",
-     "dimensionName": "Taille",
-     "options": [
-      "S",
-      "M",
-      "L",
-      "XL",
-      "XXL"
-     ]
-    }
-   ]
-  }
- },
- {
   "brand": "Sloggi",
   "breadcrumb": [
    {
@@ -7019,57 +6876,57 @@
    "declinations": [
     {
      "declinationOptions": {
-      "color": "blanc",
-      "size": "38"
+      "size": "38",
+      "color": "blanc"
      },
      "migrosId": "815537503810"
     },
     {
      "declinationOptions": {
-      "color": "noir",
-      "size": "38"
+      "size": "38",
+      "color": "noir"
      },
      "migrosId": "815537503820"
     },
     {
      "declinationOptions": {
-      "color": "blanc",
-      "size": "40"
+      "size": "40",
+      "color": "blanc"
      },
      "migrosId": "815537504010"
     },
     {
      "declinationOptions": {
-      "color": "noir",
-      "size": "40"
+      "size": "40",
+      "color": "noir"
      },
      "migrosId": "815537504020"
     },
     {
      "declinationOptions": {
-      "color": "blanc",
-      "size": "42"
+      "size": "42",
+      "color": "blanc"
      },
      "migrosId": "815537504210"
     },
     {
      "declinationOptions": {
-      "color": "noir",
-      "size": "42"
+      "size": "42",
+      "color": "noir"
      },
      "migrosId": "815537504220"
     },
     {
      "declinationOptions": {
-      "color": "blanc",
-      "size": "44"
+      "size": "44",
+      "color": "blanc"
      },
      "migrosId": "815537504410"
     },
     {
      "declinationOptions": {
-      "color": "noir",
-      "size": "44"
+      "size": "44",
+      "color": "noir"
      },
      "migrosId": "815537504420"
     }
@@ -7207,36 +7064,36 @@
    "declinations": [
     {
      "declinationOptions": {
-      "color": "bleu marine",
-      "size": "S"
+      "size": "S",
+      "color": "bleu marine"
      },
      "migrosId": "822810300643"
     },
     {
      "declinationOptions": {
-      "color": "bleu marine",
-      "size": "M"
+      "size": "M",
+      "color": "bleu marine"
      },
      "migrosId": "822810300743"
     },
     {
      "declinationOptions": {
-      "color": "bleu marine",
-      "size": "L"
+      "size": "L",
+      "color": "bleu marine"
      },
      "migrosId": "822810300843"
     },
     {
      "declinationOptions": {
-      "color": "bleu marine",
-      "size": "XL"
+      "size": "XL",
+      "color": "bleu marine"
      },
      "migrosId": "822810300943"
     },
     {
      "declinationOptions": {
-      "color": "bleu marine",
-      "size": "XXL"
+      "size": "XXL",
+      "color": "bleu marine"
      },
      "migrosId": "822810301043"
     }
@@ -7372,8 +7229,8 @@
    "declinations": [
     {
      "declinationOptions": {
-      "color": "noir",
-      "size": "one size"
+      "size": "one size",
+      "color": "noir"
      },
      "migrosId": "879401700020"
     }
@@ -7588,84 +7445,6 @@
     }
    ]
   }
- },
- {
-  "brand": "Migros Home",
-  "description": "Migros Home · Allume-gaz · noir",
-  "gtins": [
-   "7628871325188"
-  ],
-  "imageTransparent": {
-   "cdn": "rokka",
-   "url": "https://image.migros.ch/d/{stack}/09daf7668f59057e2ed3a30861be3af9df4bf8c8/migros-home-allume-gaz-noir.png"
-  },
-  "images": [
-   {
-    "cdn": "rokka",
-    "url": "https://image.migros.ch/d/{stack}/o-af-1-t.clr-fff/09daf7668f59057e2ed3a30861be3af9df4bf8c8/migros-home-allume-gaz-noir.jpg"
-   }
-  ],
-  "isConsignmentProduct": false,
-  "isMgbCompatible": true,
-  "migrosId": "724288800000",
-  "name": "Allume-gaz",
-  "offer": {
-   "badges": [
-    {
-     "description": "50%",
-     "enrichedDescription": "50%",
-     "rawDescription": "50%",
-     "type": "PERCENTAGE_PROMOTION"
-    }
-   ],
-   "channel": {
-    "offerType": "OFFLINE",
-    "region": "national"
-   },
-   "displayPrice": true,
-   "isNewOffer": false,
-   "isNotMorningDeliverable": false,
-   "isVariableWeight": false,
-   "maxOrderableQuantityV2": 96,
-   "price": {
-    "advertisedDisplayValue": "11.90",
-    "advertisedValue": 11.9,
-    "displayUnitPrice": false,
-    "effectiveDisplayValue": "11.90",
-    "effectiveValue": 11.9,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "piece",
-     "value": 5.96
-    }
-   },
-   "priceInsteadOfLabel": "au lieu de",
-   "promotionDateRange": {
-    "endDate": "2026-12-24",
-    "startDate": "2026-10-29"
-   },
-   "promotionPrice": {
-    "advertisedDisplayValue": "5.95",
-    "advertisedValue": 5.95,
-    "displayUnitPrice": true,
-    "effectiveDisplayValue": "5.95",
-    "effectiveValue": 5.95,
-    "multiplier": 1,
-    "unitPrice": {
-     "unit": "piece",
-     "value": 2.98
-    }
-   },
-   "quantity": "1 pièce",
-   "quantityPrice": "2.98/pièce",
-   "type": "STANDARD"
-  },
-  "productAvailability": "INSTORE_ONLY",
-  "productRange": "STANDARD",
-  "productUrls": "https://www.migros.ch/fr/product/724288800000",
-  "title": "Migros Home · Allume-gaz · noir",
-  "uid": 100146572,
-  "versioning": "noir"
  },
  {
   "description": "Bouquet premium de Noël",

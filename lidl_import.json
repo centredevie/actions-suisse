@@ -1,209 +1,605 @@
 [
   {
     "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Présentoir à étages pour 7.99 CHF - SILVERCREST",
+    "cat": "Fruits et légumes",
+    "name": "Clémentines pour 1.65 CHF - Clémentines",
     "qty": "",
-    "price": 7.99,
-    "old": null,
-    "valid": "20.12. - 22.12."
+    "price": 1.65,
+    "old": 2.09,
+    "valid": "23.12. - 29.12."
   },
   {
     "store": "lidl",
     "cat": "Fruits et légumes",
-    "name": "Set pour cocktails, 3 pcs. pour 12.99 CHF - SILVERCREST",
+    "name": "Clémentines - Avec Lidl Plus",
     "qty": "",
-    "price": 12.99,
-    "old": null,
-    "valid": "20.12. - 22.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Moule(s) à glaçons, la pièce/set de 2/sous-verre, set de 3 pour 2.99 CHF - SILVERCREST",
-    "qty": "",
-    "price": 2.99,
-    "old": null,
-    "valid": "20.12. - 22.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Planche(s) à découper pour 2.99 CHF - SILVERCREST",
-    "qty": "",
-    "price": 2.99,
-    "old": null,
-    "valid": "20.12. - 22.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Boissons et vins",
-    "name": "Bouteilles de rechange «Gaia», set de 2 pour 12.99 CHF - SODASTREAM",
-    "qty": "",
-    "price": 12.99,
-    "old": null,
-    "valid": "20.12. - 22.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Boissons et vins",
-    "name": "Machine à eau gazeuse «Gaia», 3 pcs. pour 39.9 CHF - SODASTREAM",
-    "qty": "",
-    "price": 39.9,
-    "old": 49.95,
-    "valid": "20.12. - 22.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Verres, set de 6 pour 7.99 - TOGNANA",
-    "qty": "Volume utile: 420 ml chacun",
-    "price": 7.99,
-    "old": 9.99,
-    "valid": "20.12. - 26.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "TOGNANA - Bol",
-    "qty": "",
-    "price": 2.99,
-    "old": null,
-    "valid": "20.12. - 22.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Carafe universelle pour 12.99 CHF - LEONARDO",
-    "qty": "Capacité: 1,2 l",
-    "price": 12.99,
-    "old": null,
-    "valid": "20.12. - 22.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Verres à mousseux, set de 4 pour 12.99 CHF - LEONARDO",
-    "qty": "Capacité: 240 ml chacun",
-    "price": 12.99,
-    "old": null,
-    "valid": "20.12. - 22.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Boissons et vins",
-    "name": "Verres à vin, set de 4 pour 12.99 CHF - LEONARDO",
-    "qty": "Capacité: 500 ml chacun",
-    "price": 12.99,
-    "old": null,
-    "valid": "20.12. - 22.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Brûleur à flamber avec recharge de gaz pour 9.99 CHF - GRILLMEISTER",
-    "qty": "Recharge de gaz: 100 ml",
-    "price": 9.99,
-    "old": null,
-    "valid": "20.12. - 22.12."
+    "price": 1.45,
+    "old": 2.09,
+    "valid": "23.12. - 29.12."
   },
   {
     "store": "lidl",
     "cat": "Fruits et légumes",
-    "name": "Robe en maille pour 12.99 CHF - ESMARA",
+    "name": "Oranges",
     "qty": "",
-    "price": 12.99,
-    "old": null,
-    "valid": "20.12. - 22.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "ESMARA - Pull 1",
-    "qty": "",
-    "price": 4.99,
-    "old": null,
-    "valid": "20.12. - 22.12."
+    "price": 1.19,
+    "old": 1.95,
+    "valid": "23.12. - 29.12."
   },
   {
     "store": "lidl",
     "cat": "Fruits et légumes",
-    "name": "Pull en maille pour 9.99 CHF - ESMARA",
+    "name": "Oranges - Avec Lidl Plus",
     "qty": "",
-    "price": 9.99,
-    "old": null,
-    "valid": "20.12. - 22.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Veste aspect fourrure pour 19.99 CHF - ESMARA",
-    "qty": "",
-    "price": 19.99,
-    "old": null,
-    "valid": "20.12. - 22.12."
+    "price": 0.99,
+    "old": 1.95,
+    "valid": "23.12. - 29.12."
   },
   {
     "store": "lidl",
     "cat": "Fruits et légumes",
-    "name": "Blazer en maille bouclette pour 19.99 CHF - ESMARA",
+    "name": "Mangue",
     "qty": "",
-    "price": 19.99,
-    "old": null,
-    "valid": "20.12. - 22.12."
+    "price": 1.19,
+    "old": 1.49,
+    "valid": "23.12. - 29.12."
   },
   {
     "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Pantalon coupe large pour 9.99 CHF - ESMARA",
+    "cat": "Fruits et légumes",
+    "name": "Mangue - Avec Lidl Plus",
     "qty": "",
-    "price": 9.99,
-    "old": null,
-    "valid": "20.12. - 22.12."
+    "price": 0.99,
+    "old": 1.49,
+    "valid": "23.12. - 29.12."
   },
   {
     "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Jean à jambes larges pour 14.99 CHF - ESMARA",
+    "cat": "Fruits et légumes",
+    "name": "Mix de carottes suisses bio pour 1.59 CHF - Mix de carottes suisses bio",
     "qty": "",
-    "price": 14.99,
-    "old": null,
-    "valid": "20.12. - 22.12."
+    "price": 1.59,
+    "old": 2.39,
+    "valid": "23.12. - 29.12."
   },
   {
     "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Body sculptant pour 5.99 CHF - ESMARA",
+    "cat": "Fruits et légumes",
+    "name": "Kiwi gold",
+    "qty": "",
+    "price": 2.49,
+    "old": 3.49,
+    "valid": "23.12. - 29.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Boulangerie",
+    "name": "Pain multicéréales pour 2.29 - QUALITÉ SUISSE",
+    "qty": "",
+    "price": 2.29,
+    "old": 2.79,
+    "valid": "23.12. - 29.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Viande et poisson",
+    "name": "Racks d’agneau pour 4.19 CHF - DELUXE",
+    "qty": "",
+    "price": 4.19,
+    "old": null,
+    "valid": "dès le 23.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Viande et poisson",
+    "name": "Filets de fausse limande du Pacifique MSC pour 8.99 CHF - FISHER'S CHOICE",
+    "qty": "",
+    "price": 8.99,
+    "old": null,
+    "valid": "dès le 23.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Hamburger premium, pack de 2 pour 11.99 CHF - QUALITÉ SUISSE",
+    "qty": "",
+    "price": 11.99,
+    "old": null,
+    "valid": "dès le 23.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Viande et poisson",
+    "name": "Faux-filet de porc pour 1.59 CHF - QUALITÉ SUISSE",
+    "qty": "",
+    "price": 1.59,
+    "old": null,
+    "valid": "dès le 23.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Viande et poisson",
+    "name": "Jarret de bœuf pour 1.69 CHF - QUALITÉ SUISSE",
+    "qty": "",
+    "price": 1.69,
+    "old": null,
+    "valid": "dès le 23.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Viande et poisson",
+    "name": "Steaks au cognac pour 5.99 - QUALITÉ SUISSE",
     "qty": "",
     "price": 5.99,
     "old": 7.99,
-    "valid": "20.12. - 22.12."
+    "valid": "23.12. - 29.12."
   },
   {
     "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Slip/string sculptant pour 3.99 CHF - ESMARA",
+    "cat": "Viande et poisson",
+    "name": "Cou de porc à la pièce pour 1.19 CHF - QUALITÉ SUISSE",
     "qty": "",
-    "price": 3.99,
+    "price": 1.19,
     "old": null,
-    "valid": "20.12. - 22.12."
+    "valid": "dès le 23.12."
   },
   {
     "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Panty sculptant pour 3.99 CHF - ESMARA",
+    "cat": "Viande et poisson",
+    "name": "Filet mignon de bœuf Black Angus à la pièce pour 3.85 CHF - CARNESI",
     "qty": "",
-    "price": 3.99,
+    "price": 3.85,
     "old": null,
-    "valid": "20.12. - 22.12."
+    "valid": "dès le 23.12."
   },
   {
     "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Collants fins, set de 2 pour 3.99 CHF - ESMARA",
+    "cat": "Viande et poisson",
+    "name": "Jambon de derrière pour 2.29 CHF - QUALITÉ SUISSE",
+    "qty": "",
+    "price": 2.29,
+    "old": 3.29,
+    "valid": "23.12. - 29.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "QUALITÉ SUISSE",
     "qty": "",
     "price": 3.99,
     "old": null,
-    "valid": "20.12. - 22.12."
+    "valid": "dès le 23.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "QUALITÉ SUISSE",
+    "qty": "",
+    "price": 1.15,
+    "old": 1.89,
+    "valid": "23.12. - 29.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Edam en tranches pour 2.45 CHF - MILBONA",
+    "qty": "",
+    "price": 2.45,
+    "old": 2.95,
+    "valid": "23.12. - 29.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Produits laitiers",
+    "name": "Tranches de fromage pour 4.65 CHF - FOL EPI",
+    "qty": "",
+    "price": 4.65,
+    "old": null,
+    "valid": "dès le 23.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "QUALITÉ SUISSE",
+    "qty": "",
+    "price": 3.79,
+    "old": 4.99,
+    "valid": "23.12. - 29.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "QUALITÉ SUISSE",
+    "qty": "",
+    "price": 2.85,
+    "old": 3.85,
+    "valid": "23.12. - 29.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Caprice des Dieux pour 4.75 CHF - Caprice des Dieux",
+    "qty": "",
+    "price": 4.75,
+    "old": 5.95,
+    "valid": "23.12. - 29.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Produits laitiers",
+    "name": "Fondue toute prête à la truffe pour 3.99 CHF - Fondue toute prête à la truffe",
+    "qty": "",
+    "price": 3.99,
+    "old": 4.99,
+    "valid": "23.12. - 29.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Produits laitiers",
+    "name": "Fromage frais aux herbes pour 2.15 - PHILADELPHIA",
+    "qty": "",
+    "price": 2.15,
+    "old": 2.75,
+    "valid": "23.12. - 29.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Produits laitiers",
+    "name": "Fromage frais Balance nature pour 2.15 CHF - PHILADELPHIA",
+    "qty": "",
+    "price": 2.15,
+    "old": null,
+    "valid": "dès le 23.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Produits laitiers",
+    "name": "RAMA - Au beurre",
+    "qty": "",
+    "price": 3.69,
+    "old": null,
+    "valid": "dès le 23.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "TRATTORIA ALFREDO",
+    "qty": "",
+    "price": 4.15,
+    "old": 5.19,
+    "valid": "23.12. - 29.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "CHEF SELECT",
+    "qty": "",
+    "price": 1.45,
+    "old": 1.65,
+    "valid": "23.12. - 29.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "CHEF SELECT",
+    "qty": "",
+    "price": 1.25,
+    "old": 1.39,
+    "valid": "23.12. - 29.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Produits laitiers",
+    "name": "Crème entière 35% pour 3.39 CHF - QUALITÉ SUISSE",
+    "qty": "",
+    "price": 3.39,
+    "old": null,
+    "valid": "dès le 23.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Produits laitiers",
+    "name": "Lait de coco pour 1.89 CHF - REAL THAI",
+    "qty": "",
+    "price": 1.89,
+    "old": 2.49,
+    "valid": "23.12. - 29.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Fruits et légumes",
+    "name": "Confiture de fraises pour 0.99 - MARIBEL",
+    "qty": "",
+    "price": 1.19,
+    "old": null,
+    "valid": "23.12. - 29.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Marmelade/confiture pour 1.35 - MARIBEL",
+    "qty": "",
+    "price": 1.35,
+    "old": 1.69,
+    "valid": "23.12. - 29.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "SONDEY",
+    "qty": "",
+    "price": 2.99,
+    "old": 3.99,
+    "valid": "23.12. - 29.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Amandes naturelles pour 2.49 CHF - ALESTO",
+    "qty": "",
+    "price": 2.49,
+    "old": 2.65,
+    "valid": "23.12. - 29.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Amandes naturelles pour 2.19 - ALESTO",
+    "qty": "",
+    "price": 2.19,
+    "old": 2.65,
+    "valid": "23.12. - 29.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Noix de cajou pour 2.69 CHF - ALESTO",
+    "qty": "",
+    "price": 2.69,
+    "old": 2.99,
+    "valid": "23.12. - 29.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Goldfish au chocolat, pack de 3 pour 8.79 CHF - KAMBLY",
+    "qty": "",
+    "price": 8.79,
+    "old": null,
+    "valid": "dès le 23.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Fruits et légumes",
+    "name": "Multifruits pour 3.29 CHF - SOLEVITA",
+    "qty": "",
+    "price": 3.29,
+    "old": 3.49,
+    "valid": "23.12. - 29.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Fruits et légumes",
+    "name": "SOLEVITA - Multifruits",
+    "qty": "",
+    "price": 2.79,
+    "old": 3.49,
+    "valid": "23.12. - 29.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Boissons et vins",
+    "name": "LC1 - Boisson",
+    "qty": "",
+    "price": 5.85,
+    "old": null,
+    "valid": "dès le 23.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Boissons et vins",
+    "name": "Gold de Luxe pour 15.95 CHF - NESCAFÉ",
+    "qty": "",
+    "price": 15.95,
+    "old": null,
+    "valid": "dès le 23.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Boissons et vins",
+    "name": "Sachet de recharge Red Cup pour 10.95 CHF - NESCAFÉ",
+    "qty": "",
+    "price": 10.95,
+    "old": null,
+    "valid": "dès le 23.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Boissons et vins",
+    "name": "ARIZONA - Thé froid",
+    "qty": "",
+    "price": 0.99,
+    "old": null,
+    "valid": "dès le 23.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Boissons et vins",
+    "name": "Coca-Cola",
+    "qty": "",
+    "price": 9.89,
+    "old": null,
+    "valid": "dès le 23.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Boissons et vins",
+    "name": "Boisson énergisante pour 5.99 CHF - RED BULL",
+    "qty": "",
+    "price": 5.99,
+    "old": null,
+    "valid": "dès le 23.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Fendant du Valais AOC pour 4.45 CHF - Fendant du Valais AOC",
+    "qty": "",
+    "price": 4.45,
+    "old": 5.99,
+    "valid": "23.12. - 29.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Villette Lavaux AOC pour 8.99 CHF - TREIZE-VENTS",
+    "qty": "",
+    "price": 8.99,
+    "old": null,
+    "valid": "dès le 23.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Hygiène et maison",
+    "name": "Papier toilette pour 16.95 CHF - HAKLE",
+    "qty": "",
+    "price": 16.95,
+    "old": null,
+    "valid": "dès le 23.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Animaux",
+    "name": "Friandises pour chat Party Mix pour 11.7 CHF - FELIX",
+    "qty": "",
+    "price": 11.7,
+    "old": 17.55,
+    "valid": "23.12. - 29.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Animaux",
+    "name": "Aliment sec pour chats pour 16.9 CHF - FELIX",
+    "qty": "",
+    "price": 16.9,
+    "old": 25.35,
+    "valid": "dès le 23.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Fruits et légumes",
+    "name": "Tomates",
+    "qty": "",
+    "price": 1.69,
+    "old": 2.49,
+    "valid": "23.12. - 26.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Fruits et légumes",
+    "name": "Pain PurÉpeautre bio cuit au feu de bois pour 3.39 CHF - DELUXE",
+    "qty": "",
+    "price": 3.39,
+    "old": 3.99,
+    "valid": "23.12. - 26.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Fruits et légumes",
+    "name": "Pain PurÉpeautre bio cuit au feu de bois pour 2.79 - DELUXE",
+    "qty": "",
+    "price": 2.79,
+    "old": 3.99,
+    "valid": "23.12. - 26.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Viande et poisson",
+    "name": "Filet de saumon avec peau ASC pour 1.79 CHF - FISHER'S CHOICE",
+    "qty": "",
+    "price": 1.79,
+    "old": null,
+    "valid": "23.12. - 26.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Viande et poisson",
+    "name": "Saumon fumé GGN pour 13.25 CHF - NAUTICA",
+    "qty": "",
+    "price": 13.25,
+    "old": null,
+    "valid": "23.12. - 26.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Dorade rosée GGN pour 1.79 CHF - FISHER'S CHOICE",
+    "qty": "",
+    "price": 1.79,
+    "old": null,
+    "valid": "23.12. - 26.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Viande et poisson",
+    "name": "Crevettes géantes ASC pour 6.49 CHF - OCEAN SEA",
+    "qty": "",
+    "price": 6.49,
+    "old": 7.25,
+    "valid": "23.12. - 26.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Viande et poisson",
+    "name": "Crevettes géantes ASC pour 5.55 - OCEAN SEA",
+    "qty": "",
+    "price": 5.55,
+    "old": 7.25,
+    "valid": "23.12. - 26.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "DELUXE",
+    "qty": "",
+    "price": 2.99,
+    "old": 3.98,
+    "valid": "23.12. - 26.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "DOLCEZZE QUOTIDIANE",
+    "qty": "",
+    "price": 3.99,
+    "old": 4.99,
+    "valid": "23.12. - 26.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Cacahuètes enrobées et croustillantes pour 0.99 CHF - ALESTO",
+    "qty": "",
+    "price": 1.49,
+    "old": null,
+    "valid": "23.12. - 26.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "MORETTI",
+    "qty": "",
+    "price": 11.75,
+    "old": 14.69,
+    "valid": "23.12. - 26.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Rosé Mateus pour 4.29 CHF - Rosé Mateus",
+    "qty": "",
+    "price": 4.29,
+    "old": 6.15,
+    "valid": "23.12. - 26.12."
   }
 ]

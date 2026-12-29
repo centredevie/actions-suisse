@@ -1,24 +1,6 @@
 [
   {
     "store": "denner",
-    "cat": "Épicerie",
-    "name": "Antipasto mélangé La Felinese",
-    "qty": "",
-    "price": 6.9,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Viande et poisson",
-    "name": "Beignets de poulet Mmmh",
-    "qty": "",
-    "price": 6.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
     "cat": "Viande et poisson",
     "name": "Saumon fumé Trio Ancora",
     "qty": "",
@@ -59,15 +41,6 @@
     "name": "Mozzarella Galbani",
     "qty": "",
     "price": 5.25,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Produits laitiers",
-    "name": "Yogourt Hirz",
-    "qty": "",
-    "price": 4.8,
     "old": null,
     "valid": ""
   },
@@ -479,7 +452,7 @@
   {
     "store": "denner",
     "cat": "Boulangerie",
-    "name": "Pain de mie sandwich protéiné Ölz",
+    "name": "Pain de mie protéiné Ölz",
     "qty": "",
     "price": 2.95,
     "old": null,
@@ -605,42 +578,6 @@
   {
     "store": "denner",
     "cat": "Épicerie",
-    "name": "Pringles Chips Paprika",
-    "qty": "",
-    "price": 2.6,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Boissons et vins",
-    "name": "Pringles Chips Original",
-    "qty": "",
-    "price": 2.6,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Boissons et vins",
-    "name": "Pringles Chips Salt & Vinegar",
-    "qty": "",
-    "price": 2.6,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Pringles Chips Sour Cream & Onion",
-    "qty": "",
-    "price": 2.6,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
     "name": "Bretzeli Classic Roland",
     "qty": "",
     "price": 5.1,
@@ -685,236 +622,128 @@
   },
   {
     "store": "denner",
-    "cat": "Boissons et vins",
-    "name": "Bodegas Laturce Reserva Rioja DOCa",
-    "qty": "",
-    "price": 52.5,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Boissons et vins",
-    "name": "Carpineto Vino Nobile di Montepulciano DOCG Riserva",
-    "qty": "",
-    "price": 65.7,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Diablo Dark Red",
-    "qty": "",
-    "price": 44.7,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Boissons et vins",
-    "name": "Château La Tour Goubing Cuvée Prestige Rouge Fleur de Clos AOC Valais",
-    "qty": "",
-    "price": 104.7,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Boissons et vins",
-    "name": "Château Beauvillage Médoc AOC Cru Bourgois",
-    "qty": "",
-    "price": 59.7,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Boissons et vins",
-    "name": "Condado de Haza Crianza Ribera del Duero DO",
-    "qty": "",
-    "price": 77.7,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Boissons et vins",
-    "name": "Cuvée Dissenay Pinot Noir Pays d’Oc IGP",
-    "qty": "",
-    "price": 41.7,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Boissons et vins",
-    "name": "Faustino V Reserva Rioja DOCa",
-    "qty": "",
-    "price": 59.7,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Gloire du Rhône Dôle du Valais AOC",
-    "qty": "",
-    "price": 39.0,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Goldsiegel Cuvée Rouge AOC Schaffhausen",
-    "qty": "",
-    "price": 89.7,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Nardelli Diamond Primitivo di Manduria DOP",
-    "qty": "",
-    "price": 68.7,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Noirillon Assemblage de cépages rouges AOC Vaud",
-    "qty": "",
-    "price": 28.5,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Tenuta Poggio ai Mandorli Chianti Classico Riserva DOCG",
-    "qty": "",
-    "price": 53.7,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Terroir La Baume Saint-Paul Fitou AOP",
-    "qty": "",
-    "price": 59.7,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Boissons et vins",
-    "name": "Trapiche Vineyards Malbec",
-    "qty": "",
-    "price": 41.4,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Villa Antinori Rosso Toscana IGT",
-    "qty": "",
-    "price": 73.5,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
     "cat": "Épicerie",
     "name": "Home - Actions actuelles",
-    "qty": "24 x 33 cl",
-    "price": 24.12,
-    "old": 27.12,
+    "qty": "Espagne, 1 kg",
+    "price": 1.55,
+    "old": 30.12,
     "valid": ""
   },
   {
     "store": "denner",
-    "cat": "Viande et poisson",
-    "name": "Romsteck de bœuf Black Angus - Pièce entière, Uruguay/Argentine, env. 800 g, les 100 g",
-    "qty": "24 x 33 cl",
-    "price": 2.99,
-    "old": 5.9,
+    "cat": "Boulangerie",
+    "name": "20% à partir de 2 pièces sur toutes les Toasts IP-SUISSE* - * Également sur les prix promotionnels! Non cumulable avec d’autres bons et rabais spéciaux.",
+    "qty": "Espagne, 1 kg",
+    "price": 1.55,
+    "old": 1.95,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Fruits et légumes",
+    "name": "Mandarines",
+    "qty": "Espagne, 1 kg",
+    "price": 1.55,
+    "old": 1.95,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL - Pâté vaudois Rapelli",
+    "qty": "130 g",
+    "price": 3.5,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "SPECIAL",
+    "qty": "",
+    "price": 3.5,
+    "old": null,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Produits laitiers",
+    "name": "Yogourt Hirz - Stracciatella, Birchermuesli, Cocos Choco, 6 x 180 g",
+    "qty": "",
+    "price": 4.8,
+    "old": 6.6,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Fruits et légumes",
+    "name": "Yogourt Hirz - Baies des bois, Limette, Fraises, 6 x 180 g",
+    "qty": "",
+    "price": 4.8,
+    "old": 6.6,
+    "valid": ""
+  },
+  {
+    "store": "denner",
+    "cat": "Épicerie",
+    "name": "Pringles Chips Paprika - 185 g",
+    "qty": "dès 2 pièces",
+    "price": 2.6,
+    "old": 3.3,
     "valid": ""
   },
   {
     "store": "denner",
     "cat": "Boissons et vins",
-    "name": "au lieu de 34.– - Huile d’olive Extra Vergine Originale Bertolli",
-    "qty": "",
-    "price": 21.95,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "au lieu de 34.–",
-    "qty": "",
-    "price": 21.95,
-    "old": null,
+    "name": "Pringles Chips Original - 185 g",
+    "qty": "dès 2 pièces",
+    "price": 2.6,
+    "old": 3.3,
     "valid": ""
   },
   {
     "store": "denner",
     "cat": "Boissons et vins",
-    "name": "Bière Super Bock",
-    "qty": "24 x 33 cl",
-    "price": 17.95,
-    "old": 31.8,
+    "name": "Pringles Chips Salt & Vinegar - 185 g",
+    "qty": "dès 2 pièces",
+    "price": 2.6,
+    "old": 3.3,
     "valid": ""
   },
   {
     "store": "denner",
     "cat": "Épicerie",
-    "name": "Schweppes Indian Tonic",
-    "qty": "6 x 1 litre",
-    "price": 10.95,
-    "old": 18.9,
+    "name": "Pringles Chips Sour Cream & Onion - 185 g",
+    "qty": "dès 2 pièces",
+    "price": 2.6,
+    "old": 3.3,
     "valid": ""
   },
   {
     "store": "denner",
-    "cat": "Épicerie",
-    "name": "Schweppes Bitter Lemon",
-    "qty": "6 x 1 litre",
-    "price": 10.95,
-    "old": 18.9,
+    "cat": "Boissons et vins",
+    "name": "Nescafé Gold Finesse - * Comparaison concurrentielle",
+    "qty": "2 x 200 g",
+    "price": 17.9,
+    "old": 29.9,
     "valid": ""
   },
   {
     "store": "denner",
-    "cat": "Épicerie",
-    "name": "Schweppes Wild Berry",
-    "qty": "6 x 1 litre",
-    "price": 10.95,
-    "old": 18.9,
+    "cat": "Boissons et vins",
+    "name": "Nescafé Gold All’italiana - * Comparaison concurrentielle",
+    "qty": "2 x 200 g",
+    "price": 17.9,
+    "old": 29.9,
     "valid": ""
   },
   {
     "store": "denner",
-    "cat": "Épicerie",
-    "name": "33.– - Bouteille: 5.50 au lieu de 9.95",
-    "qty": "",
-    "price": 59.7,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "33.–",
-    "qty": "",
-    "price": 59.7,
-    "old": null,
+    "cat": "Boissons et vins",
+    "name": "Nescafé Gold De Luxe - * Comparaison concurrentielle",
+    "qty": "2 x 200 g",
+    "price": 17.9,
+    "old": 29.9,
     "valid": ""
   },
   {
@@ -933,15 +762,6 @@
     "qty": "",
     "price": 1.39,
     "old": 2.25,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Boissons et vins",
-    "name": "Bouteille: 7.95 au lieu de 9.95 - Epicuro Bianco Chardonnay/Fiano Puglia IGP",
-    "qty": "",
-    "price": 47.7,
-    "old": 59.7,
     "valid": ""
   },
   {
@@ -987,15 +807,6 @@
     "qty": "",
     "price": 3.3,
     "old": 6.6,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "Mandarines",
-    "qty": "Espagne, 1 kg",
-    "price": 1.55,
-    "old": 1.95,
     "valid": ""
   },
   {
@@ -1225,6 +1036,15 @@
   },
   {
     "store": "denner",
+    "cat": "Viande et poisson",
+    "name": "Beignets de poulet Mmmh",
+    "qty": "400 g",
+    "price": 6.95,
+    "old": 9.5,
+    "valid": ""
+  },
+  {
+    "store": "denner",
     "cat": "Épicerie",
     "name": "Burrata Casa Azzurra - * Comparaison concurrentielle",
     "qty": "à la truffe d'été, 125 g",
@@ -1257,24 +1077,6 @@
     "qty": "",
     "price": 6.95,
     "old": 8.7,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Produits laitiers",
-    "name": "Yogourt Hirz - Stracciatella, Birchermuesli, Cocos Choco, 6 x 180 g",
-    "qty": "",
-    "price": 4.8,
-    "old": 6.6,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Fruits et légumes",
-    "name": "Yogourt Hirz - Baies des bois, Limette, Fraises, 6 x 180 g",
-    "qty": "",
-    "price": 4.8,
-    "old": 6.6,
     "valid": ""
   },
   {
@@ -1631,7 +1433,7 @@
   {
     "store": "denner",
     "cat": "Boulangerie",
-    "name": "SPECIAL - Pain de mie sandwich protéiné Ölz",
+    "name": "SPECIAL - Pain de mie protéiné Ölz",
     "qty": "400 g",
     "price": 2.95,
     "old": null,
@@ -1685,42 +1487,6 @@
   {
     "store": "denner",
     "cat": "Épicerie",
-    "name": "Pringles Chips Paprika - 185 g",
-    "qty": "dès 2 pièces",
-    "price": 2.6,
-    "old": 3.3,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Boissons et vins",
-    "name": "Pringles Chips Original - 185 g",
-    "qty": "dès 2 pièces",
-    "price": 2.6,
-    "old": 3.3,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Boissons et vins",
-    "name": "Pringles Chips Salt & Vinegar - 185 g",
-    "qty": "dès 2 pièces",
-    "price": 2.6,
-    "old": 3.3,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Pringles Chips Sour Cream & Onion - 185 g",
-    "qty": "dès 2 pièces",
-    "price": 2.6,
-    "old": 3.3,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
     "name": "Bretzeli Classic Roland - * Comparaison concurrentielle",
     "qty": "3 x 100 g",
     "price": 5.1,
@@ -1734,186 +1500,6 @@
     "qty": "3 x 200 g",
     "price": 7.3,
     "old": 10.95,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "½ PRIX - au lieu de 105.–*",
-    "qty": "",
-    "price": 52.5,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Boissons et vins",
-    "name": "Bouteille: 10.95 au lieu de 17.95 - Carpineto Vino Nobile di Montepulciano DOCG Riserva",
-    "qty": "",
-    "price": 65.7,
-    "old": 107.7,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "½ PRIX - Bouteille: 7.45 au lieu de 14.95",
-    "qty": "",
-    "price": 44.7,
-    "old": 89.7,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "½ PRIX",
-    "qty": "",
-    "price": 44.7,
-    "old": 89.7,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Boissons et vins",
-    "name": "Bouteille: 17.45 au lieu de 24.95* - Château La Tour Goubing Cuvée Prestige Rouge Fleur de Clos AOC Valais",
-    "qty": "",
-    "price": 104.7,
-    "old": 149.7,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Boissons et vins",
-    "name": "Bouteille: 9.95 au lieu de 14.95 - Château Beauvillage Médoc AOC Cru Bourgois",
-    "qty": "",
-    "price": 59.7,
-    "old": 89.7,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Boissons et vins",
-    "name": "Bouteille: 12.95 au lieu de 19.80* - Condado de Haza Crianza Ribera del Duero DO",
-    "qty": "",
-    "price": 77.7,
-    "old": 118.8,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Boissons et vins",
-    "name": "Bouteille: 6.95 au lieu de 8.95 - Cuvée Dissenay Pinot Noir Pays d’Oc IGP",
-    "qty": "",
-    "price": 41.7,
-    "old": 53.7,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Boissons et vins",
-    "name": "Bouteille: 9.95 au lieu de 15.80 - Faustino V Reserva Rioja DOCa",
-    "qty": "",
-    "price": 59.7,
-    "old": 94.8,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "39.– - Bouteille: 6.50 au lieu de 9.75",
-    "qty": "",
-    "price": 58.5,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "39.–",
-    "qty": "",
-    "price": 58.5,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Bouteille: 14.95 au lieu de 19.95* - Goldsiegel Cuvée Rouge AOC Schaffhausen",
-    "qty": "",
-    "price": 89.7,
-    "old": 119.7,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Bouteille: 11.45 au lieu de 15.95* - Nardelli Diamond Primitivo di Manduria DOP",
-    "qty": "",
-    "price": 68.7,
-    "old": 95.7,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "au lieu de 39.–* - Bouteille: 4.75 au lieu de 6.50*",
-    "qty": "",
-    "price": 28.5,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "au lieu de 39.–*",
-    "qty": "",
-    "price": 28.5,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Bouteille: 8.95 au lieu de 14.95* - Tenuta Poggio ai Mandorli Chianti Classico Riserva DOCG",
-    "qty": "",
-    "price": 53.7,
-    "old": 89.7,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "Bouteille: 9.95 au lieu de 14.95* - Terroir La Baume Saint-Paul Fitou AOP",
-    "qty": "",
-    "price": 59.7,
-    "old": 89.7,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Boissons et vins",
-    "name": "Bouteille: 6.90 au lieu de 9.90 - Trapiche Vineyards Malbec",
-    "qty": "",
-    "price": 41.4,
-    "old": 59.4,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "au lieu de 111.–* - Bouteille: 12.25 au lieu de 18.50*",
-    "qty": "",
-    "price": 73.5,
-    "old": null,
-    "valid": ""
-  },
-  {
-    "store": "denner",
-    "cat": "Épicerie",
-    "name": "au lieu de 111.–*",
-    "qty": "",
-    "price": 73.5,
-    "old": null,
     "valid": ""
   }
 ]

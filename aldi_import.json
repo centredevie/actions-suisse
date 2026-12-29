@@ -1,498 +1,12 @@
 [
   {
     "store": "aldi",
-    "cat": "Produits laitiers",
-    "name": "KINDER - Œufs surprise",
-    "qty": "60 g",
-    "price": 5.82,
-    "old": null,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "STORCK - Toffifee",
-    "qty": "625 g",
-    "price": 7.89,
-    "old": null,
-    "valid": "(CHF 12.62/1 kg)"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "OVOMALTINE - Biscuits Crunchy",
-    "qty": "750 g",
-    "price": 9.69,
-    "old": null,
-    "valid": "(CHF 12.92/1 kg)"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "Au rayon frais - LEERDAMMER",
-    "qty": "350 g",
-    "price": 1.68,
-    "old": 5.89,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "BARILLA - Sauce Bolognaise",
-    "qty": "1,2 kg",
-    "price": 6.66,
-    "old": 7.99,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "Au rayon frais - MINI BABYBEL",
-    "qty": "528 g",
-    "price": 1.51,
-    "old": 7.95,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "BARILLA - Pesto genovese",
-    "qty": "570 g",
-    "price": 1.23,
-    "old": 6.99,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "BARILLA - Spaghettoni",
-    "qty": "2,5 kg",
-    "price": 2.2,
-    "old": 5.49,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Boissons et vins",
-    "name": "EVIAN - Eau minérale naturelle",
-    "qty": "500 ml",
-    "price": 1.0,
-    "old": null,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "TASSIMO - Big Pack XL, Crema Classico",
-    "qty": "24 Pièce",
-    "price": 0.35,
-    "old": 8.49,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Boissons et vins",
-    "name": "Café de Paris litchi",
-    "qty": "750 ml",
-    "price": 7.93,
-    "old": null,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Boissons et vins",
-    "name": "COCA-COLA - Cola Original",
-    "qty": "6 l",
-    "price": 2.07,
-    "old": null,
-    "valid": "CHF 12.39¹"
-  },
-  {
-    "store": "aldi",
-    "cat": "Boissons et vins",
-    "name": "COCA-COLA - Cola Zero",
-    "qty": "6 l",
-    "price": 2.07,
-    "old": null,
-    "valid": "CHF 12.39¹"
-  },
-  {
-    "store": "aldi",
-    "cat": "Fruits et légumes",
-    "name": "GRANINI - Jus d'orange",
-    "qty": "",
-    "price": 2.15,
-    "old": null,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Fruits et légumes",
-    "name": "GRANINI - Cocktail de fruits",
-    "qty": "",
-    "price": 2.15,
-    "old": null,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Produits laitiers",
-    "name": "FONZIES - Snack au maïs et au fromage, original",
-    "qty": "100 g",
-    "price": 1.95,
-    "old": null,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "VASELINE - Original",
-    "qty": "200 g",
-    "price": 2.5,
-    "old": 4.99,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "TWIX - TWIX",
-    "qty": "500 g",
-    "price": 1.0,
-    "old": 4.99,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "SNICKERS - SNICKERS",
-    "qty": "500 g",
-    "price": 0.99,
-    "old": 4.95,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "Au rayon frais - DANONE",
-    "qty": "600 g",
-    "price": 5.98,
-    "old": null,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "KÄGI - Fret Mini",
-    "qty": "384 g",
-    "price": 2.0,
-    "old": 7.69,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "STORCK - Knoppers Barres aux noix, grand paquet",
-    "qty": "400 g",
-    "price": 1.24,
-    "old": 4.95,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Surgelés",
-    "name": "Au rayon surgelés - FINDUS",
-    "qty": "380 g",
-    "price": 1.58,
-    "old": 5.99,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "SWIFFER - Recharge serpillères humides",
-    "qty": "",
-    "price": 7.95,
-    "old": null,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "BEN'S ORIGINAL - Riz longs grains, en vrac",
-    "qty": "",
-    "price": 4.49,
-    "old": null,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "KAMBLY - Bretzeli",
-    "qty": "345 g",
-    "price": 2.23,
-    "old": 7.69,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Hygiène et maison",
-    "name": "KLEENEX - Boîte de mouchoirs",
-    "qty": "",
-    "price": 4.75,
-    "old": null,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "MONINI - Huile d’olive",
-    "qty": "750 ml",
-    "price": 8.99,
-    "old": null,
-    "valid": "(CHF 11.99/1 l)"
-  },
-  {
-    "store": "aldi",
-    "cat": "Produits laitiers",
-    "name": "NEUTROGENA - Crème pour les mains sans parfum",
-    "qty": "",
-    "price": 6.49,
-    "old": null,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "GILLETTE - Gel de rasage",
-    "qty": "400 ml",
-    "price": 1.25,
-    "old": 4.99,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "PLENTY - Short & Smart",
-    "qty": "74 Pièce",
-    "price": 0.14,
-    "old": 9.99,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Boissons et vins",
-    "name": "COCA-COLA - Original",
-    "qty": "7,92 l",
-    "price": 1.64,
-    "old": null,
-    "valid": "CHF 12.95¹"
-  },
-  {
-    "store": "aldi",
-    "cat": "Boissons et vins",
-    "name": "COCA-COLA - Zero",
-    "qty": "7,92 l",
-    "price": 1.64,
-    "old": null,
-    "valid": "CHF 12.95¹"
-  },
-  {
-    "store": "aldi",
-    "cat": "Produits laitiers",
-    "name": "Thai Kitchen Lait de noix de coco",
-    "qty": "750 ml",
-    "price": 7.72,
-    "old": null,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "GILLETTE - Lames pour rasoirs",
-    "qty": "12 Pièce",
-    "price": 2.5,
-    "old": null,
-    "valid": "CHF 29.95¹"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "GILLETTE VENUS - Lames pour rasoir Smooth",
-    "qty": "12 Pièce",
-    "price": 2.08,
-    "old": null,
-    "valid": "CHF 24.95¹"
-  },
-  {
-    "store": "aldi",
-    "cat": "Boissons et vins",
-    "name": "PAMPERS - Lingettes humides pour peaux sensibles",
-    "qty": "480 Pièce",
-    "price": 0.02,
-    "old": 9.99,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "KNORR - Sauce de rôti en tube",
-    "qty": "300 g",
-    "price": 2.0,
-    "old": 5.99,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "MILKY WAY - Milky Way",
-    "qty": "215 g",
-    "price": 2.3,
-    "old": 4.95,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "KINDER - Biscuits croustillants",
-    "qty": "272 g",
-    "price": 2.2,
-    "old": 5.99,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "RIVELLA - RIVELLA Rouge",
-    "qty": "1,5 l",
-    "price": 1.0,
-    "old": 1.5,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "RIVELLA - RIVELLA Bleu",
-    "qty": "1,5 l",
-    "price": 1.0,
-    "old": 1.5,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "CROFTON - Plaques à farce en acier inoxydable",
-    "qty": "",
-    "price": 7.99,
-    "old": null,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "HERO - Röstis bernois",
-    "qty": "1,5 kg",
-    "price": 6.39,
-    "old": 9.59,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "M&M'S - Pâte à biscuits",
-    "qty": "675 kg",
-    "price": 0.01,
-    "old": 9.49,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "PATISLOVE - Pâte à tartiner aux noisettes",
-    "qty": "330 g",
-    "price": 1.82,
-    "old": 5.99,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "L'OR - Concentré de caramel",
-    "qty": "485 ml",
-    "price": 1.13,
-    "old": 5.49,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "MALTESERS - Maxi pack",
-    "qty": "400 g",
-    "price": 1.74,
-    "old": 6.95,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "GILLETTE - GILLETTE Mousse à raser",
-    "qty": "500 ml",
-    "price": 7.98,
-    "old": null,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Hygiène et maison",
-    "name": "HAKLE - HAKLE Papier hygiénique humide",
-    "qty": "",
-    "price": 6.89,
-    "old": null,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "GILLETTE - Gillette Gel de rasage, satin care",
-    "qty": "200 ml",
-    "price": 1.5,
-    "old": 2.99,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "CAPRI-SUN - Multivitamines",
-    "qty": "2 l",
-    "price": 1.23,
-    "old": 2.45,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Épicerie",
-    "name": "ROBBY BUBBLE - Robby Bubble Pêche",
-    "qty": "750 ml",
-    "price": 3.99,
-    "old": null,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
-    "cat": "Fruits et légumes",
-    "name": "ROBBY BUBBLE - Robby Bubble Fruits rouges",
-    "qty": "750 ml",
-    "price": 3.99,
-    "old": null,
-    "valid": "Disponible depuis 21.12.2026"
-  },
-  {
-    "store": "aldi",
     "cat": "Épicerie",
     "name": "TUC - Crackers",
     "qty": "300 g",
     "price": 1.0,
     "old": 2.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -501,7 +15,7 @@
     "qty": "",
     "price": 8.99,
     "old": null,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -510,7 +24,7 @@
     "qty": "300 g",
     "price": 1.83,
     "old": 5.49,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -519,7 +33,7 @@
     "qty": "500 g",
     "price": 0.98,
     "old": 4.89,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -528,7 +42,7 @@
     "qty": "330 ml",
     "price": 3.79,
     "old": null,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -537,7 +51,7 @@
     "qty": "51 g",
     "price": 1.56,
     "old": 7.95,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -546,7 +60,7 @@
     "qty": "200 g",
     "price": 2.0,
     "old": 3.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -555,7 +69,7 @@
     "qty": "50 ml",
     "price": 1.0,
     "old": 4.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -564,7 +78,7 @@
     "qty": "160 g",
     "price": 1.24,
     "old": 1.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -573,7 +87,7 @@
     "qty": "330 ml",
     "price": 1.97,
     "old": null,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -582,7 +96,7 @@
     "qty": "500 g",
     "price": 1.0,
     "old": 4.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -591,7 +105,7 @@
     "qty": "462 g",
     "price": 1.07,
     "old": 4.95,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -600,7 +114,7 @@
     "qty": "750 ml",
     "price": 6.65,
     "old": null,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -609,7 +123,7 @@
     "qty": "500 g",
     "price": 1.16,
     "old": 5.79,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -618,7 +132,7 @@
     "qty": "500 g",
     "price": 1.06,
     "old": 5.29,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -627,7 +141,7 @@
     "qty": "500 g",
     "price": 1.1,
     "old": 5.49,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -636,7 +150,7 @@
     "qty": "500 g",
     "price": 0.8,
     "old": 3.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -645,7 +159,7 @@
     "qty": "240 g",
     "price": 1.04,
     "old": 2.49,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -672,7 +186,7 @@
     "qty": "400 g",
     "price": 1.12,
     "old": 4.49,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -681,7 +195,7 @@
     "qty": "210 g",
     "price": 1.42,
     "old": 2.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -690,7 +204,7 @@
     "qty": "400 g",
     "price": 1.0,
     "old": 3.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -699,7 +213,7 @@
     "qty": "340 g",
     "price": 1.47,
     "old": 4.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -708,7 +222,7 @@
     "qty": "360 g",
     "price": 1.04,
     "old": 3.75,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -717,7 +231,7 @@
     "qty": "1 l",
     "price": 1.08,
     "old": null,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -726,7 +240,7 @@
     "qty": "",
     "price": 1.49,
     "old": null,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -735,7 +249,7 @@
     "qty": "",
     "price": 7.99,
     "old": null,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -744,7 +258,7 @@
     "qty": "195 g",
     "price": 0.51,
     "old": 0.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -753,7 +267,7 @@
     "qty": "195 g",
     "price": 0.51,
     "old": 0.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -762,7 +276,7 @@
     "qty": "195 g",
     "price": 0.51,
     "old": 0.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -771,7 +285,7 @@
     "qty": "500 g",
     "price": 1.0,
     "old": 4.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -780,7 +294,7 @@
     "qty": "400 ml",
     "price": 0.75,
     "old": 2.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -789,7 +303,7 @@
     "qty": "500 ml",
     "price": 0.28,
     "old": 1.39,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -798,7 +312,7 @@
     "qty": "500 ml",
     "price": 0.28,
     "old": 1.39,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -807,7 +321,7 @@
     "qty": "400 ml",
     "price": 2.12,
     "old": 8.49,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -816,7 +330,7 @@
     "qty": "180 g",
     "price": 1.66,
     "old": 2.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -825,7 +339,7 @@
     "qty": "180 g",
     "price": 1.66,
     "old": 2.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -834,7 +348,7 @@
     "qty": "180 g",
     "price": 1.66,
     "old": 2.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -843,7 +357,7 @@
     "qty": "288 g",
     "price": 0.69,
     "old": 1.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -852,7 +366,7 @@
     "qty": "250 ml",
     "price": 0.8,
     "old": 1.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -861,7 +375,7 @@
     "qty": "250 ml",
     "price": 0.8,
     "old": 1.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -870,7 +384,7 @@
     "qty": "250 ml",
     "price": 0.8,
     "old": 1.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -879,7 +393,7 @@
     "qty": "250 ml",
     "price": 0.8,
     "old": 1.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -888,7 +402,7 @@
     "qty": "250 ml",
     "price": 0.8,
     "old": 1.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -897,7 +411,7 @@
     "qty": "250 ml",
     "price": 0.8,
     "old": 1.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -906,7 +420,7 @@
     "qty": "250 ml",
     "price": 0.8,
     "old": 1.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -915,7 +429,7 @@
     "qty": "55 g",
     "price": 0.36,
     "old": 1.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -924,7 +438,7 @@
     "qty": "55 g",
     "price": 0.36,
     "old": 1.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -933,7 +447,7 @@
     "qty": "55 g",
     "price": 0.36,
     "old": 1.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -942,7 +456,7 @@
     "qty": "330 g",
     "price": 1.21,
     "old": 3.99,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -951,7 +465,7 @@
     "qty": "130 g",
     "price": 1.76,
     "old": 2.29,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -960,7 +474,7 @@
     "qty": "140 g",
     "price": 1.64,
     "old": 2.29,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -969,7 +483,7 @@
     "qty": "200 g",
     "price": 2.65,
     "old": 5.29,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -978,7 +492,7 @@
     "qty": "200 g",
     "price": 2.65,
     "old": 5.29,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -987,7 +501,7 @@
     "qty": "675 ml",
     "price": 7.39,
     "old": null,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
   },
   {
     "store": "aldi",
@@ -996,6 +510,330 @@
     "qty": "",
     "price": 3.99,
     "old": null,
-    "valid": "Disponible à partir du 28.12.2026"
+    "valid": "Disponible depuis 28.12.2026"
+  },
+  {
+    "store": "aldi",
+    "cat": "Fruits et légumes",
+    "name": "FELDSCHLÖSSCHEN - Panaché, citron, sans alcool",
+    "qty": "500 ml",
+    "price": 2.82,
+    "old": null,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Boissons et vins",
+    "name": "FELDSCHLÖSSCHEN - Bière, lager, sans alcool",
+    "qty": "500 ml",
+    "price": 2.82,
+    "old": null,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "SCHÄR - Galettes sans gluten",
+    "qty": "180 g",
+    "price": 2.22,
+    "old": 3.99,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Fruits et légumes",
+    "name": "BIO - Barre aux fruits, banane-fruit de la passion",
+    "qty": "150 g",
+    "price": 1.86,
+    "old": 2.79,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Fruits et légumes",
+    "name": "BIO - Barre aux fruits, amande-banane",
+    "qty": "150 g",
+    "price": 1.86,
+    "old": 2.79,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Fruits et légumes",
+    "name": "BIO - Barre aux fruits, cranberry-cerise",
+    "qty": "150 g",
+    "price": 1.86,
+    "old": 2.79,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Bazar et loisirs",
+    "name": "CRANE - Veste de course pour femmes",
+    "qty": "",
+    "price": 6.99,
+    "old": null,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Bazar et loisirs",
+    "name": "CRANE - Veste de course pour hommes",
+    "qty": "",
+    "price": 6.99,
+    "old": null,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "NOVITESSE - Linge de bien-être ou kilt de sauna",
+    "qty": "",
+    "price": 7.99,
+    "old": null,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "NOVITESSE - Linge de bien-être ou kilt de sauna, kilt pour hommes, 60 x 140 cm, anthracite",
+    "qty": "",
+    "price": 7.99,
+    "old": null,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Bazar et loisirs",
+    "name": "CRANE - Pantalons de sport pour femmes",
+    "qty": "",
+    "price": 7.99,
+    "old": null,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Bazar et loisirs",
+    "name": "CRANE - Pantalons de sport pour hommes",
+    "qty": "",
+    "price": 7.99,
+    "old": null,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Bazar et loisirs",
+    "name": "CRANE - Veste de fitness pour femmes",
+    "qty": "",
+    "price": 9.99,
+    "old": null,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "CRANE - T-shirt à manches longues pour femmes",
+    "qty": "",
+    "price": 5.99,
+    "old": null,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "CRANE - Tapis de yoga",
+    "qty": "",
+    "price": 6.99,
+    "old": null,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Bazar et loisirs",
+    "name": "CRANE - Pantalon de course pour femmes",
+    "qty": "",
+    "price": 9.99,
+    "old": null,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "CRANE - Linge de sport ou de yoga",
+    "qty": "",
+    "price": 3.99,
+    "old": null,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "HARRY POTTER - HARRY POTTER Pyjama pour enfants",
+    "qty": "",
+    "price": 6.99,
+    "old": null,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "HARRY POTTER - Pyjama pour hommes",
+    "qty": "",
+    "price": 9.99,
+    "old": null,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "HARRY POTTER - Pyjama pour femmes",
+    "qty": "",
+    "price": 9.99,
+    "old": null,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "AMBIANO - Pèse-personne impédancemètre",
+    "qty": "",
+    "price": 7.99,
+    "old": null,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "CRANE - Kettlebell soft",
+    "qty": "",
+    "price": 9.99,
+    "old": null,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "CRANE - Haltères",
+    "qty": "",
+    "price": 6.99,
+    "old": null,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "CRANE - Bande de résistance pour le fitness",
+    "qty": "",
+    "price": 3.99,
+    "old": null,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "HARRY POTTER - Sweat-shirt pour femmes ou hommes",
+    "qty": "",
+    "price": 7.99,
+    "old": null,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "HARRY POTTER - Femmes ou hommes, sweat à capuche",
+    "qty": "",
+    "price": 7.99,
+    "old": null,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "CRANE - Accessoires de fitness",
+    "qty": "",
+    "price": 3.99,
+    "old": null,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "CRANE - Tapis de protection pour le sol",
+    "qty": "",
+    "price": 7.99,
+    "old": null,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "CRANE - Équipement pour le yoga ou le Pilates",
+    "qty": "",
+    "price": 3.99,
+    "old": null,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "TOYLINO - Circuit à billes",
+    "qty": "",
+    "price": 9.99,
+    "old": null,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "GRANDESSA - Confiture, abricot",
+    "qty": "240 g",
+    "price": 0.75,
+    "old": 1.79,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Fruits et légumes",
+    "name": "GRANDESSA - Confiture, fraise",
+    "qty": "240 g",
+    "price": 0.75,
+    "old": 1.79,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Épicerie",
+    "name": "HARRY POTTER Puzzle",
+    "qty": "",
+    "price": 3.99,
+    "old": null,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Fruits et légumes",
+    "name": "HENGSTENBERG - HENGSTENBERG Salade à emporter, salade de boulgour tomate",
+    "qty": "250 g",
+    "price": 1.2,
+    "old": 2.99,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Fruits et légumes",
+    "name": "HENGSTENBERG - HENGSTENBERG Salade à emporter, salade de couscous",
+    "qty": "250 g",
+    "price": 1.2,
+    "old": 2.99,
+    "valid": "Disponible à partir du 04.01.2027"
+  },
+  {
+    "store": "aldi",
+    "cat": "Fruits et légumes",
+    "name": "HENGSTENBERG - HENGSTENBERG Salade à emporter, salade de boulgour betterave",
+    "qty": "250 g",
+    "price": 1.2,
+    "old": 2.99,
+    "valid": "Disponible à partir du 04.01.2027"
   }
 ]

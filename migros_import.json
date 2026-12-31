@@ -128,15 +128,6 @@
  {
   "store": "migros",
   "cat": "Viande et poisson",
-  "name": "Mini-noix de jambon Quick fumée, cuite",
-  "qty": "100 g",
-  "price": 1.95,
-  "old": 2.95,
-  "valid": "12.11–30.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
   "name": "Migros Saumon sockeye Alaska",
   "qty": "280 g",
   "price": 8.8,
@@ -200,15 +191,6 @@
  {
   "store": "migros",
   "cat": "Viande et poisson",
-  "name": "Mini-palette Quick fumée, cuite",
-  "qty": "100 g",
-  "price": 1.65,
-  "old": 2.5,
-  "valid": "12.11–30.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
   "name": "Filet mignon de porc",
   "qty": "100 g",
   "price": 3.45,
@@ -245,38 +227,11 @@
  {
   "store": "migros",
   "cat": "Viande et poisson",
-  "name": "Noix de jambon Quick fumé, cuit",
-  "qty": "100 g",
-  "price": 1.95,
-  "old": 2.95,
-  "valid": "29.10–30.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
   "name": "Chipolatas",
   "qty": "2  ×  200g",
   "price": 5.5,
   "old": 7,
   "valid": "17.12–31.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "Palette Quick",
-  "qty": "100 g",
-  "price": 1.65,
-  "old": 2.5,
-  "valid": "29.10–30.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "Migros Filet d’agneau",
-  "qty": "100 g",
-  "price": 2.95,
-  "old": 3.7,
-  "valid": "03.12–30.12"
  },
  {
   "store": "migros",
@@ -322,15 +277,6 @@
   "price": 1.8,
   "old": 2.35,
   "valid": "25.12–31.12"
- },
- {
-  "store": "migros",
-  "cat": "Viande et poisson",
-  "name": "M-Classic Jambon roulé Quick",
-  "qty": "100 g",
-  "price": 1.6,
-  "old": 2.4,
-  "valid": "29.10–30.12"
  },
  {
   "store": "migros",

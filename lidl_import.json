@@ -2,298 +2,532 @@
   {
     "store": "lidl",
     "cat": "Épicerie",
-    "name": "Table à repasser pour 39.9 CHF - VILEDA",
-    "qty": "Surface de repassage: 114 x 34 cm",
-    "price": 39.9,
-    "old": null,
-    "valid": "28.12. - 29.12."
+    "name": "Pomelo",
+    "qty": "",
+    "price": 1.39,
+    "old": 1.79,
+    "valid": "30.12. - 6.1."
   },
   {
     "store": "lidl",
     "cat": "Épicerie",
-    "name": "Set de nettoyage pour sols «Ultramax ONE» pour 24.9 CHF - VILEDA",
+    "name": "Pomelo - Avec Lidl Plus",
     "qty": "",
-    "price": 24.9,
-    "old": null,
-    "valid": "28.12. - 29.12."
+    "price": 1.19,
+    "old": 1.79,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Fruits et légumes",
+    "name": "Mélange de tomates pour 1.99 CHF - Mélange de tomates",
+    "qty": "",
+    "price": 1.99,
+    "old": 2.95,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Fruits et légumes",
+    "name": "Mélange de tomates pour 1.79 - Mélange de tomates",
+    "qty": "",
+    "price": 1.79,
+    "old": 2.95,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Fruits et légumes",
+    "name": "Oranges bio pour 1.69 CHF - Oranges bio",
+    "qty": "",
+    "price": 1.69,
+    "old": 2.29,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Fruits et légumes",
+    "name": "Oranges bio - Avec Lidl Plus",
+    "qty": "",
+    "price": 1.49,
+    "old": 2.29,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Fruits et légumes",
+    "name": "Pommes de terre à chair ferme suisses bio pour 2.25 CHF - Pommes de terre à chair ferme suisses bio",
+    "qty": "",
+    "price": 2.25,
+    "old": 2.85,
+    "valid": "30.12. - 6.1."
   },
   {
     "store": "lidl",
     "cat": "Épicerie",
-    "name": "Housse de rechange «Ultramax» pour 5.99 CHF - VILEDA",
+    "name": "QUALITÉ SUISSE - Chou blanc",
     "qty": "",
-    "price": 5.99,
-    "old": null,
-    "valid": "28.12. - 29.12."
+    "price": 1.49,
+    "old": 1.99,
+    "valid": "30.12. - 6.1."
   },
   {
     "store": "lidl",
     "cat": "Boissons et vins",
-    "name": "Set plumeau «Flex & Catch» pour 6.99 CHF - VILEDA",
+    "name": "Gâteau des rois pour 3.99 CHF - Gâteau des rois",
     "qty": "",
-    "price": 6.99,
+    "price": 3.99,
     "old": null,
-    "valid": "28.12. - 29.12."
+    "valid": "dès le 30.12."
   },
   {
     "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Housses de rechange «Flex & Catch», 5 pcs. pour 6.99 CHF - VILEDA",
+    "cat": "Boissons et vins",
+    "name": "Gâteau des rois au chocolat pour 3.99 CHF - Gâteau des rois au chocolat",
     "qty": "",
-    "price": 6.99,
+    "price": 3.99,
     "old": null,
-    "valid": "28.12. - 29.12."
+    "valid": "dès le 30.12."
   },
   {
     "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Set de chiffons en microfibre, 14 pcs. pour 9.99 CHF - VILEDA",
+    "cat": "Boissons et vins",
+    "name": "Gâteau des rois au chocolat pour 2.69 CHF - Gâteau des rois au chocolat",
     "qty": "",
-    "price": 9.99,
+    "price": 2.69,
     "old": null,
-    "valid": "28.12. - 29.12."
+    "valid": "dès le 30.12."
   },
   {
     "store": "lidl",
     "cat": "Épicerie",
-    "name": "Set de chiffons en microfibre, 4 pcs. pour 4.99 CHF - VILEDA",
-    "qty": "34 x 36 cm",
-    "price": 4.99,
-    "old": null,
-    "valid": "28.12. - 29.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Set balai lave-sol «Turbo ONE» pour 24.9 - VILEDA",
-    "qty": "Seau de 6 l",
-    "price": 24.9,
-    "old": 29.9,
-    "valid": "28.12. - 2.1."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Housse de rechange «Turbo ONE» pour 4.99 CHF - VILEDA",
+    "name": "MAITRE JEAN-PIERRE",
     "qty": "",
-    "price": 4.99,
+    "price": 3.99,
     "old": null,
-    "valid": "28.12. - 29.12."
+    "valid": "dès le 30.12."
   },
   {
     "store": "lidl",
     "cat": "Épicerie",
-    "name": "Étendoir à linge «Universal» pour 19.99 CHF - VILEDA",
+    "name": "Cheese Twist pour 0.99 CHF - Cheese Twist",
     "qty": "",
-    "price": 19.99,
+    "price": 1.59,
     "old": null,
-    "valid": "28.12. - 29.12."
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Produits laitiers",
+    "name": "Bretzel au beurre Terra Natura pour 1.15 CHF - QUALITÉ SUISSE",
+    "qty": "",
+    "price": 1.15,
+    "old": 1.65,
+    "valid": "30.12. - 6.1."
   },
   {
     "store": "lidl",
     "cat": "Épicerie",
-    "name": "Assortiment d’ustensiles de nettoyage pour 2.49 CHF - VILEDA",
+    "name": "QUALITÉ SUISSE",
+    "qty": "",
+    "price": 1.95,
+    "old": 2.99,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "FISHER'S CHOICE",
+    "qty": "",
+    "price": 7.99,
+    "old": 8.89,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Viande et poisson",
+    "name": "Jambon en tranches très fines pour 1.99 CHF - QUALITÉ SUISSE",
+    "qty": "",
+    "price": 1.99,
+    "old": 2.49,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Viande et poisson",
+    "name": "Lard à griller pour 2.09 CHF - QUALITÉ SUISSE",
+    "qty": "",
+    "price": 2.09,
+    "old": 3.29,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "DELUXE",
+    "qty": "",
+    "price": 2.39,
+    "old": 2.99,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "QUALITÉ SUISSE - -.99CHF*",
+    "qty": "",
+    "price": 1.49,
+    "old": null,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Produits laitiers",
+    "name": "Yogourt nature 3,5% pour 0.86 CHF - QUALITÉ SUISSE",
+    "qty": "",
+    "price": 1.15,
+    "old": null,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Fruits et légumes",
+    "name": "Skyr aux fruits pour 1.65 CHF - MILBONA",
+    "qty": "",
+    "price": 1.65,
+    "old": 2.35,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Fruits et légumes",
+    "name": "MILBONA - Fruit King",
+    "qty": "",
+    "price": 1.49,
+    "old": 1.99,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Fruits et légumes",
+    "name": "Crème dessert pour 1.99 CHF - CAILLER",
+    "qty": "",
+    "price": 1.99,
+    "old": null,
+    "valid": "dès le 30.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Boissons et vins",
+    "name": "Boisson riche en protéines pour 0.99 CHF - MILBONA",
+    "qty": "",
+    "price": 1.35,
+    "old": null,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Céréales Lion pour 6.29 CHF - NESTLE",
+    "qty": "",
+    "price": 6.29,
+    "old": null,
+    "valid": "dès le 30.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Mélange de céréales, pack de 2 pour 5.99 CHF - NESTLÉ",
+    "qty": "",
+    "price": 5.99,
+    "old": null,
+    "valid": "dès le 30.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Viande et poisson",
+    "name": "Croissants au jambon pour 5.89 CHF - QUALITÉ SUISSE",
+    "qty": "",
+    "price": 5.89,
+    "old": null,
+    "valid": "dès le 30.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "CERTOSSA",
+    "qty": "",
+    "price": 2.39,
+    "old": 2.79,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "CERTOSSA - Avec Lidl Plus",
+    "qty": "",
+    "price": 1.99,
+    "old": 2.79,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "MARIBEL - Confiture bio",
+    "qty": "",
+    "price": 0.99,
+    "old": 1.55,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Fruits et légumes",
+    "name": "Miel de fleurs bio pour 2.35 - MARIBEL",
+    "qty": "",
+    "price": 2.35,
+    "old": 2.75,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Sauces Suprême, pack de 3 pour 8.99 CHF - KNORR",
+    "qty": "",
+    "price": 8.99,
+    "old": null,
+    "valid": "dès le 30.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Soupe à l’orge des Grisons pour 2.49 CHF - KNORR",
     "qty": "",
     "price": 2.49,
     "old": null,
-    "valid": "28.12. - 29.12."
+    "valid": "dès le 30.12."
   },
   {
     "store": "lidl",
     "cat": "Épicerie",
-    "name": "Assortiment d’ustensiles de nettoyage pour 2.99 CHF - VILEDA",
+    "name": "KNORR - Minestrone",
+    "qty": "",
+    "price": 2.49,
+    "old": null,
+    "valid": "dès le 30.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Soupe aux grains d’avoine pour 2.49 CHF - KNORR",
+    "qty": "",
+    "price": 2.49,
+    "old": null,
+    "valid": "dès le 30.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Sauce Original pour 2.49 CHF - UNCLE BEN’S",
+    "qty": "",
+    "price": 2.49,
+    "old": null,
+    "valid": "dès le 30.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Fruits et légumes",
+    "name": "MAILLE",
+    "qty": "",
+    "price": 2.79,
+    "old": 3.49,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Fruits et légumes",
+    "name": "Napolitains pour 19.95 CHF - CAILLER",
+    "qty": "",
+    "price": 19.95,
+    "old": null,
+    "valid": "dès le 30.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Fruits et légumes",
+    "name": "Tablettes de chocolat XXL pour 31.95 CHF - CAILLER",
+    "qty": "2 kg",
+    "price": 31.95,
+    "old": null,
+    "valid": "dès le 30.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Chocolat noir, pack de 3 pour 5.89 CHF - MIKADO",
+    "qty": "",
+    "price": 5.89,
+    "old": null,
+    "valid": "dès le 30.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Produits laitiers",
+    "name": "Chocolat au lait, pack de 3 pour 5.89 CHF - MIKADO",
+    "qty": "",
+    "price": 5.89,
+    "old": null,
+    "valid": "dès le 30.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Épicerie",
+    "name": "Chocolat blanc, pack de 3 pour 5.89 CHF - MIKADO",
+    "qty": "",
+    "price": 5.89,
+    "old": null,
+    "valid": "dès le 30.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Boulangerie",
+    "name": "BAULI - Croissants",
+    "qty": "",
+    "price": 3.95,
+    "old": null,
+    "valid": "dès le 30.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Boissons et vins",
+    "name": "Gold de Luxe, avec tasse pour 8.95 CHF - NESCAFÉ",
+    "qty": "",
+    "price": 8.95,
+    "old": null,
+    "valid": "dès le 30.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Boissons et vins",
+    "name": "Capsules de café pour 10.95 CHF - JACOBS",
+    "qty": "",
+    "price": 10.95,
+    "old": null,
+    "valid": "dès le 30.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Boissons et vins",
+    "name": "COCA-COLA - Original/Zéro",
+    "qty": "",
+    "price": 5.95,
+    "old": 8.69,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Boissons et vins",
+    "name": "Eau minérale pour 3.55 CHF - VALSER",
+    "qty": "",
+    "price": 3.55,
+    "old": null,
+    "valid": "dès le 30.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Boissons et vins",
+    "name": "Bière Original pour 12.49 CHF - FELDSCHLÖSSCHEN",
+    "qty": "",
+    "price": 12.49,
+    "old": null,
+    "valid": "dès le 30.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Boissons et vins",
+    "name": "SUPER BOCK - Bière",
+    "qty": "",
+    "price": 23.95,
+    "old": null,
+    "valid": "dès le 30.12."
+  },
+  {
+    "store": "lidl",
+    "cat": "Animaux",
+    "name": "Aliments secs pour chat pour 6.49 CHF - PURINA ONE",
+    "qty": "",
+    "price": 6.49,
+    "old": 7.89,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Boissons et vins",
+    "name": "Korean Beauty Face Care pour 3.99 CHF - CIEN",
+    "qty": "",
+    "price": 3.99,
+    "old": 5.99,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Bazar et loisirs",
+    "name": "Veste softshell thermorégulatrice pour 12.99 - CRIVIT",
+    "qty": "",
+    "price": 12.99,
+    "old": 14.99,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Bazar et loisirs",
+    "name": "Collants fonctionnels thermorégulateurs pour 9.99 CHF - CRIVIT",
+    "qty": "",
+    "price": 9.99,
+    "old": null,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Bazar et loisirs",
+    "name": "Pantalon fonctionnel thermorégulateur pour 12.99 CHF - CRIVIT",
+    "qty": "",
+    "price": 12.99,
+    "old": 14.99,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Bazar et loisirs",
+    "name": "Bottes à lacets/bottes thermorégulatrices premium pour 19.99 CHF - ESMARA",
+    "qty": "",
+    "price": 19.99,
+    "old": null,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Bazar et loisirs",
+    "name": "Chauffe-mains pour l’extérieur pour 9.99 - CRIVIT",
+    "qty": "",
+    "price": 9.99,
+    "old": 12.99,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Bazar et loisirs",
+    "name": "Jumelles à zoom pour 24.9 CHF - CRIVIT",
+    "qty": "",
+    "price": 24.9,
+    "old": null,
+    "valid": "30.12. - 6.1."
+  },
+  {
+    "store": "lidl",
+    "cat": "Bazar et loisirs",
+    "name": "Lampe frontale pour 2.99 CHF - CRIVIT",
     "qty": "",
     "price": 2.99,
     "old": null,
-    "valid": "28.12. - 29.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Pyjama, 2 pcs. pour 7.99 CHF - ESMARA",
-    "qty": "",
-    "price": 7.99,
-    "old": null,
-    "valid": "28.12. - 29.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Pyjama, 2 pcs. pour 7.99 CHF - ESMARA MEN",
-    "qty": "",
-    "price": 7.99,
-    "old": null,
-    "valid": "28.12. - 29.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Tenue d’intérieur en polaire, 2 pcs. pour 11.99 CHF - ESMARA",
-    "qty": "",
-    "price": 11.99,
-    "old": 14.99,
-    "valid": "28.12. - 29.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Chaussettes douillettes, set de 2 paires pour 1.99 CHF - ESMARA MEN",
-    "qty": "",
-    "price": 1.99,
-    "old": 2.99,
-    "valid": "28.12. - 29.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Chaussettes douillettes, set de 2 paires pour 1.99 CHF - ESMARA",
-    "qty": "",
-    "price": 1.99,
-    "old": 2.99,
-    "valid": "28.12. - 29.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Viande et poisson",
-    "name": "Pantoufles en peau d’agneau pour 14.99 CHF - ESMARA",
-    "qty": "",
-    "price": 14.99,
-    "old": null,
-    "valid": "28.12. - 29.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Viande et poisson",
-    "name": "Pantoufles en peau d’agneau pour 14.99 CHF - ESMARA MEN",
-    "qty": "",
-    "price": 14.99,
-    "old": null,
-    "valid": "28.12. - 29.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Bazar et loisirs",
-    "name": "Lunettes de lecture pliables avec étui pour 2.49 CHF - ESMARA",
-    "qty": "",
-    "price": 2.49,
-    "old": null,
-    "valid": "28.12. - 29.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Parure de lit en coton renforcé, 2 pcs. pour 9.99 CHF - LIVARNO",
-    "qty": "160 x 210 + 100 x 65 cm",
-    "price": 9.99,
-    "old": null,
-    "valid": "28.12. - 29.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Parure de lit en coton renforcé, 3 pcs. pour 19.99 CHF - LIVARNO",
-    "qty": "240 x 240 + 2x 100 x 65 cm",
-    "price": 19.99,
-    "old": null,
-    "valid": "28.12. - 29.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Drap-housse en jersey pour 3.99 CHF - LIVARNO",
-    "qty": "90 – 100 x 200 cm",
-    "price": 3.99,
-    "old": 4.49,
-    "valid": "28.12. - 29.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Drap-housse en jersey pour 4.99 CHF - LIVARNO",
-    "qty": "140 – 160 x 200 cm",
-    "price": 4.99,
-    "old": 5.49,
-    "valid": "28.12. - 29.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Drap-housse en jersey pour 5.99 CHF - LIVARNO",
-    "qty": "180 – 200 x 200 cm",
-    "price": 5.99,
-    "old": 6.99,
-    "valid": "28.12. - 29.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Oreiller de soutien cervical premium pour 14.99 CHF - LIVARNO",
-    "qty": "",
-    "price": 14.99,
-    "old": null,
-    "valid": "28.12. - 29.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Surmatelas en mousse à froid pour 49.9 CHF - LIVARNO",
-    "qty": "90 x 200 cm",
-    "price": 49.9,
-    "old": null,
-    "valid": "28.12. - 29.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Surmatelas en mousse à froid pour 69.9 CHF - LIVARNO",
-    "qty": "140 x 200 cm",
-    "price": 69.9,
-    "old": null,
-    "valid": "28.12. - 29.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Surmatelas en mousse à froid pour 79.9 CHF - LIVARNO",
-    "qty": "160 x 200 cm",
-    "price": 79.9,
-    "old": null,
-    "valid": "28.12. - 29.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "LIVARNO - Couvre-lit",
-    "qty": "200 x 220 cm",
-    "price": 14.99,
-    "old": 17.99,
-    "valid": "28.12. - 2.1."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "LIVARNO - Plaid",
-    "qty": "150 x 200 cm",
-    "price": 7.99,
-    "old": null,
-    "valid": "28.12. - 29.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Oreiller lavable à température élevée pour 9.99 CHF - LIVARNO",
-    "qty": "",
-    "price": 9.99,
-    "old": null,
-    "valid": "28.12. - 29.12."
-  },
-  {
-    "store": "lidl",
-    "cat": "Épicerie",
-    "name": "Couette lavable à température élevée pour 14.99 CHF - LIVARNO",
-    "qty": "",
-    "price": 14.99,
-    "old": null,
-    "valid": "28.12. - 29.12."
+    "valid": "30.12. - 6.1."
   }
 ]

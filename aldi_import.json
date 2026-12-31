@@ -427,8 +427,8 @@
     "cat": "Épicerie",
     "name": "CHIEFS - Barre protéinée, cookie croustillant",
     "qty": "55 g",
-    "price": 0.36,
-    "old": 1.99,
+    "price": 0.45,
+    "old": 2.45,
     "valid": "Disponible depuis 28.12.2026"
   },
   {
@@ -436,8 +436,8 @@
     "cat": "Épicerie",
     "name": "CHIEFS - Barre protéinée, caramel salé",
     "qty": "55 g",
-    "price": 0.36,
-    "old": 1.99,
+    "price": 0.45,
+    "old": 2.45,
     "valid": "Disponible depuis 28.12.2026"
   },
   {
@@ -445,8 +445,8 @@
     "cat": "Épicerie",
     "name": "CHIEFS - Barre protéinée, double chocolat",
     "qty": "55 g",
-    "price": 0.36,
-    "old": 1.99,
+    "price": 0.45,
+    "old": 2.45,
     "valid": "Disponible depuis 28.12.2026"
   },
   {
@@ -812,7 +812,7 @@
   {
     "store": "aldi",
     "cat": "Fruits et légumes",
-    "name": "HENGSTENBERG - HENGSTENBERG Salade à emporter, salade de boulgour tomate",
+    "name": "HENGSTENBERG - Salade à emporter, salade de boulgour tomate",
     "qty": "250 g",
     "price": 1.2,
     "old": 2.99,
@@ -821,7 +821,7 @@
   {
     "store": "aldi",
     "cat": "Fruits et légumes",
-    "name": "HENGSTENBERG - HENGSTENBERG Salade à emporter, salade de couscous",
+    "name": "HENGSTENBERG - Salade à emporter, salade de couscous",
     "qty": "250 g",
     "price": 1.2,
     "old": 2.99,
@@ -830,7 +830,7 @@
   {
     "store": "aldi",
     "cat": "Fruits et légumes",
-    "name": "HENGSTENBERG - HENGSTENBERG Salade à emporter, salade de boulgour betterave",
+    "name": "HENGSTENBERG - Salade à emporter, salade de boulgour betterave",
     "qty": "250 g",
     "price": 1.2,
     "old": 2.99,
